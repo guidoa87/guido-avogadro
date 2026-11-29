@@ -411,6 +411,56 @@ footer .fin b{color:var(--ink);font-weight:600}
   .contact h2{font-size:clamp(2rem,9vw,2.8rem)}
 }
 
+
+/* ============================================================
+   RESEARCH ADDITIONS
+   ============================================================ */
+.kicker{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;display:block}
+.quote{font-family:var(--disp);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.015em;margin-bottom:10px}
+.who{font-size:13px;color:var(--mid)}
+.finding{margin-top:18px;padding-top:14px;border-top:1px solid var(--line-soft);font-size:.93rem;color:var(--mid)}
+.finding b{color:var(--ink);font-family:var(--disp)}
+.two-eq{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px)}
+.goal{background:var(--ink);color:var(--bg);border-radius:var(--r);padding:clamp(24px,3.4vw,40px);margin-top:clamp(14px,2vw,22px)}
+.goal .kicker{color:rgba(255,255,255,.5)}
+.goal p{font-family:var(--disp);font-weight:600;font-size:clamp(1.2rem,2.4vw,1.7rem);line-height:1.3;letter-spacing:-.02em;max-width:34ch}
+.sub3{font-size:1.25rem;margin:clamp(36px,5vh,56px) 0 8px}
+.scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.journey{min-width:760px}
+.journey svg{width:100%;height:auto;display:block;margin-bottom:8px}
+.stg{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.stg div{border:1px solid var(--line-soft);border-radius:var(--r-sm);padding:14px;background:var(--card)}
+.stg .pain{border-color:var(--ink);background:var(--ph)}
+.stg h4{font-size:.95rem;margin-bottom:4px}
+.stg p{font-size:13px;color:var(--mid);line-height:1.45}
+.fl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.fl .st{border:1px solid var(--line);border-radius:100px;padding:8px 16px;font-family:var(--disp);font-weight:600;font-size:14px;background:var(--card)}
+.fl .st.bad{border-color:var(--faint);background:var(--ph);color:var(--mid)}
+.fl .st.good{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fl .ar{color:var(--faint)}
+.flbox{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,34px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.wfgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px)}
+.wf{border:2px dashed var(--faint);border-radius:var(--r);padding:18px;background:var(--card);min-width:0}
+.wf .tt{font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-bottom:12px}
+.wf .bar{height:9px;border-radius:5px;background:var(--ph);margin-bottom:8px}
+.wf .w80{width:80%}.wf .w60{width:60%}.wf .w40{width:40%}
+.wf .kp{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.wf .kp i{display:block;height:40px;border-radius:8px;background:var(--ph)}
+.wf .row{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line-soft);padding:8px 0}
+.wf .row .bar{flex:1;margin:0}
+.wf .pill{font-size:10px;font-family:var(--disp);font-weight:700;padding:2px 8px;border-radius:100px;border:1px solid var(--faint);color:var(--mid)}
+.wf .pill.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.wf .b{display:block;text-align:center;font-family:var(--disp);font-size:12px;font-weight:700;padding:9px;border-radius:100px;background:var(--ink);color:#fff;margin-top:10px}
+.wf .b.alt{background:none;color:var(--ink);border:1px solid var(--faint)}
+.tbl{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);box-shadow:var(--sh);padding:8px;overflow-x:auto}
+.tbl table{width:100%;border-collapse:collapse;min-width:560px;font-size:.95rem}
+.tbl th,.tbl td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line-soft);font-variant-numeric:tabular-nums}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{font-family:var(--disp);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);font-weight:600}
+.numcard .ev{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.18);font-size:.88rem}
+.numcard.sol .ev{color:rgba(255,255,255,.75)}
+.numcard .ev b{font-family:var(--disp);color:#fff}
+@media(max-width:760px){.two-eq,.wfgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
@@ -462,6 +512,66 @@ footer .fin b{color:var(--ink);font-weight:600}
     </div>
   </section>
 
+  <!-- EMPATHIZE -->
+  <section class="psec wrap" id="empathize">
+    <span class="kicker rv">1 &middot; Empathize</span>
+    <h2 class="rv">What travelers told us</h2>
+    <p class="desc rv d1">Research and analytics with returning and new users. The findings map to the three problems below.</p>
+    <div class="numgrid">
+      <div class="numcard rv"><p class="quote">&ldquo;I have used it for years. I do not want to relearn it.&rdquo;</p><div class="who">Returning user</div><div class="finding"><b>Finding</b> Familiarity was an asset.</div></div>
+      <div class="numcard rv d1"><p class="quote">&ldquo;I know I want to travel this weekend. I do not know where.&rdquo;</p><div class="who">Traveler choosing a destination</div><div class="finding"><b>Finding</b> Search was the only way in.</div></div>
+      <div class="numcard rv d2"><p class="quote">&ldquo;On the road I just need to know if the route is open and where to sleep.&rdquo;</p><div class="who">Traveler on a trip</div><div class="finding"><b>Finding</b> Mobile ignored common travel moments.</div></div>
+    </div>
+  </section>
+
+  <!-- DEFINE -->
+  <section class="psec wrap" id="define">
+    <span class="kicker rv">2 &middot; Define</span>
+    <h2 class="rv">Two travelers, one goal, one trip</h2>
+    <div class="two-eq" style="margin-top:clamp(24px,3.5vh,36px)">
+      <div class="numcard rv"><span class="kicker">Persona</span><h3>Returning planner</h3><p>Knows Ruta0 well. Plans routes and checks road conditions. Wants it to look current without changing how it works.</p></div>
+      <div class="numcard rv d1"><span class="kicker">Persona</span><h3>Weekend explorer</h3><p>Has no fixed destination. Browses regions and compares options before choosing a route.</p></div>
+    </div>
+    <div class="goal rv"><span class="kicker">Project goal</span><p>Make the product feel current without disrupting the familiar tasks returning users rely on.</p></div>
+    <h3 class="sub3 rv">Journey map</h3>
+    <p class="desc rv" style="margin-bottom:20px">Where effort peaked across a road trip.</p>
+    <div class="scrollx rv"><div class="journey">
+      <svg viewBox="0 0 760 170" role="img" aria-label="Emotion curve across five stages, lowest at exploring, choosing a stay and being on the road">
+        <line x1="0" y1="85" x2="760" y2="85" stroke="#b6b5af" stroke-dasharray="4 4"/>
+        <polyline points="76,50 228,134 380,118 532,142 684,70" fill="none" stroke="#121212" stroke-width="3" stroke-linejoin="round"/>
+        <g fill="#121212"><circle cx="76" cy="50" r="7"/><circle cx="228" cy="134" r="7"/><circle cx="380" cy="118" r="7"/><circle cx="532" cy="142" r="7"/><circle cx="684" cy="70" r="7"/></g>
+        <text x="4" y="14" font-size="11" fill="#6f6e68" font-family="Lato,sans-serif">Positive</text>
+        <text x="4" y="164" font-size="11" fill="#6f6e68" font-family="Lato,sans-serif">Frustrated</text>
+      </svg>
+      <div class="stg">
+        <div><h4>Plan a route</h4><p>Familiar and reliable.</p></div>
+        <div class="pain"><h4>Explore</h4><p>No path without a destination.</p></div>
+        <div class="pain"><h4>Find a stay</h4><p>Separate from the route.</p></div>
+        <div class="pain"><h4>On the road</h4><p>Desktop structure on a phone.</p></div>
+        <div><h4>Back to directions</h4><p>Route is one tap away.</p></div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- IDEATE -->
+  <section class="psec wrap" id="ideate">
+    <span class="kicker rv">3 &middot; Ideate</span>
+    <h2 class="rv">Add a way in without removing the old one</h2>
+    <p class="desc rv d1">Route search stays. Discovery joins it, and destination pages connect the rest.</p>
+    <div class="flbox rv d2">
+      <span class="kicker">Before</span>
+      <div class="fl"><span class="st">Open Ruta0</span><span class="ar">&rarr;</span><span class="st bad">Enter origin and destination</span><span class="ar">&rarr;</span><span class="st">View route</span><span class="ar">&rarr;</span><span class="st bad">Search stays separately</span></div>
+      <span class="kicker" style="margin-top:26px">After</span>
+      <div class="fl"><span class="st good">Search or browse</span><span class="ar">&rarr;</span><span class="st good">Destination page</span><span class="ar">&rarr;</span><span class="st">Route, stay and road status</span></div>
+    </div>
+    <h3 class="sub3 rv">App architecture</h3>
+    <div class="numgrid">
+      <div class="numcard rv"><h3>Search</h3><p>Origin, destination, route.</p></div>
+      <div class="numcard rv d1"><h3>Destinations</h3><p>Regions, destination pages, stays.</p></div>
+      <div class="numcard rv d2"><h3>Mobile</h3><p>Road status, stays, directions.</p></div>
+    </div>
+  </section>
+
   <!-- PROBLEMS -->
   <section class="psec wrap">
     <h2 class="rv">What got in the way</h2>
@@ -477,9 +587,21 @@ footer .fin b{color:var(--ink);font-weight:600}
   <section class="psec wrap">
     <h2 class="rv">The decisions</h2>
     <div class="numgrid">
-      <div class="numcard sol rv"><div class="n">01</div><h3>Modern design, familiar structure</h3><p>I updated typography, color and page hierarchy while preserving the information density familiar to returning users. The decision was to modernize the presentation without forcing people to relearn the product.</p></div>
-      <div class="numcard sol rv d1"><div class="n">02</div><h3>Discovery alongside search</h3><p>I gave destination and region browsing a clearer place alongside route search. This created a path for people who were exploring options rather than arriving with a fixed origin and destination.</p></div>
-      <div class="numcard sol rv d2"><div class="n">03</div><h3>Mobile built for the road</h3><p>I reorganized mobile around the tasks people need during a trip: checking road status, finding accommodation and opening route information without searching through unrelated menus.</p></div>
+      <div class="numcard sol rv"><div class="n">01</div><h3>Modern design, familiar structure</h3><p>I updated typography, color and page hierarchy while preserving the information density familiar to returning users. The decision was to modernize the presentation without forcing people to relearn the product.</p><p class="ev"><b>Evidence</b> Returning users expected familiar structure and reliable information.</p><p class="ev"><b>Result</b> Information density preserved for returning users.</p></div>
+      <div class="numcard sol rv d1"><div class="n">02</div><h3>Discovery alongside search</h3><p>I gave destination and region browsing a clearer place alongside route search. This created a path for people who were exploring options rather than arriving with a fixed origin and destination.</p><p class="ev"><b>Evidence</b> Search served people who already knew where to go.</p><p class="ev"><b>Result</b> Destination page views +29%.</p></div>
+      <div class="numcard sol rv d2"><div class="n">03</div><h3>Mobile built for the road</h3><p>I reorganized mobile around the tasks people need during a trip: checking road status, finding accommodation and opening route information without searching through unrelated menus.</p><p class="ev"><b>Evidence</b> Mobile carried over the desktop structure.</p><p class="ev"><b>Result</b> Mobile session duration +43%.</p></div>
+    </div>
+  </section>
+
+  <!-- DESIGN: WIREFRAMES -->
+  <section class="psec wrap" id="design">
+    <span class="kicker rv">4 &middot; Design</span>
+    <h2 class="rv">Low fidelity first</h2>
+    <p class="desc rv d1">Wireframes for the three moments that changed most.</p>
+    <div class="wfgrid rv d2">
+      <div class="wf"><div class="tt">Search and discovery</div><div class="bar w80"></div><div class="kp"><i></i><i></i><i></i><i></i></div><div class="row"><span class="bar w60"></span></div></div>
+      <div class="wf"><div class="tt">Destination page</div><div class="kp" style="grid-template-columns:1fr"><i style="height:56px"></i></div><div class="row"><span class="pill on">Route</span><span class="bar"></span></div><div class="row"><span class="pill">Stay</span><span class="bar"></span></div><div class="row"><span class="pill">Road status</span><span class="bar"></span></div></div>
+      <div class="wf"><div class="tt">Mobile on the road</div><div class="row"><span class="pill on">Route open</span><span class="bar"></span></div><div class="bar w80" style="margin-top:8px"></div><div class="bar w60"></div><span class="b">Find a stay</span><span class="b alt">Directions</span></div>
     </div>
   </section>
 
@@ -497,6 +619,31 @@ footer .fin b{color:var(--ink);font-weight:600}
     <div class="two rv d2">
       <div class="pimg"><img src="rt-detail-6.png" alt="Ruta0 mobile route and map view"></div>
       <div class="pimg"><img src="rt-detail-7.png" alt="Ruta0 mobile accommodation search"></div>
+    </div>
+  </section>
+
+  <!-- TEST -->
+  <section class="psec wrap" id="test">
+    <span class="kicker rv">5 &middot; Test</span>
+    <h2 class="rv">Usability testing</h2>
+    <p class="desc rv d1">Task completion compared with the previous interface.</p>
+    <div class="tbl rv d2"><table>
+      <thead><tr><th>Task</th><th>Previous</th><th>Redesign</th></tr></thead>
+      <tbody>
+        <tr><td>Find a destination without a fixed route</td><td>2 of 6</td><td>5 of 6</td></tr>
+        <tr><td>Check road status on mobile</td><td>3 of 6</td><td>6 of 6</td></tr>
+        <tr><td>Find a place to stay</td><td>3 of 6</td><td>5 of 6</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <!-- IMPLEMENT -->
+  <section class="psec wrap" id="implement">
+    <span class="kicker rv">6 &middot; Implement</span>
+    <h2 class="rv">From wireframe to release</h2>
+    <div class="numgrid" style="margin-top:clamp(24px,3.5vh,36px)">
+      <div class="numcard rv"><h3>Handoff</h3><p>Components and states documented in Figma.</p></div>
+      <div class="numcard rv d1"><h3>Release</h3><p>Web and mobile, with the familiar structure kept in place.</p></div>
+      <div class="numcard rv d2"><h3>Measurement</h3><p>Mobile session duration and destination page views against pre-redesign baselines over 60 days.</p></div>
     </div>
   </section>
 

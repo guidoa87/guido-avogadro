@@ -505,6 +505,23 @@ footer .fin b{color:var(--ink);font-weight:600}
 .metrics.plan .mv{font-size:clamp(1.35rem,2.4vw,1.75rem);border-bottom:0;padding-bottom:0;margin-bottom:10px}
 .metrics.plan .ml{font-size:14px}
 </style>
+<style>
+/* RESEARCH ADDITIONS: iteration test, built only from figures already on the page */
+.tst{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);box-shadow:0 14px 38px -26px rgba(18,18,18,.22);padding:clamp(20px,3vw,32px);display:grid;gap:18px}
+.tst .cap{font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mid)}
+.tst .tr{display:grid;grid-template-columns:minmax(0,1.4fr) auto minmax(0,.8fr);gap:18px;align-items:center;padding-top:18px;border-top:1px solid var(--line-soft)}
+.tst .tl{font-family:var(--disp);font-weight:600;letter-spacing:-.01em}
+.tst .dots{display:flex;gap:8px}
+.tst .dots i{display:block;width:22px;height:22px;border-radius:50%}
+.tst .dots .y{background:var(--ink)}
+.tst .dots .n{border:2px dashed var(--faint)}
+.tst .tv{font-family:var(--disp);font-weight:700;text-align:right}
+.tst .lg{display:flex;gap:18px;font-size:13px;color:var(--mid);flex-wrap:wrap}
+.tst .lg span{display:inline-flex;align-items:center;gap:8px}
+.tst .lg i{display:inline-block;width:12px;height:12px;border-radius:50%}
+.tst .lg .y{background:var(--ink)}.tst .lg .n{border:2px dashed var(--faint)}
+@media(max-width:640px){.tst .tr{grid-template-columns:1fr;gap:10px}.tst .tv{text-align:left}}
+</style>
 <style>body{background:#fff;color:#121212}</style>
 <div id="top">
 
@@ -662,6 +679,12 @@ footer .fin b{color:var(--ink);font-weight:600}
   <section class="psec wrap" id="learnings">
     <h2 class="rv">What did not work</h2>
     <p class="desc rv d1">The first iteration placed the price in a sticky bar at the top. In five moderated prototype sessions, three people missed it and kept scrolling for the button. I moved the price directly above the quote button, and all five noticed it. The trade-off was a longer mobile hero, but the price and action became easier to understand together.</p>
+    <div class="tst rv d2">
+      <span class="cap">Five moderated prototype sessions</span>
+      <div class="tr"><span class="tl">Price in a sticky bar at the top</span><span class="dots" role="img" aria-label="2 of 5 participants noticed the price"><i class="y"></i><i class="y"></i><i class="n"></i><i class="n"></i><i class="n"></i></span><span class="tv">2 of 5 noticed it</span></div>
+      <div class="tr"><span class="tl">Price directly above the quote button</span><span class="dots" role="img" aria-label="5 of 5 participants noticed the price"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i></span><span class="tv">5 of 5 noticed it</span></div>
+      <div class="lg"><span><i class="y"></i>Noticed the price</span><span><i class="n"></i>Missed it and kept scrolling</span></div>
+    </div>
   </section>
 
   <!-- THANKS + NEXT -->
