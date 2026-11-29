@@ -1,17 +1,17 @@
-html
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CookUnity — Making a weekly subscription easier to use · Guido Avogadro</title>
-<meta content="Founding product designer for CookUnity, working across onboarding, menu discovery, subscription controls and the design system." name="description"/>
-<meta content="noindex, nofollow" name="robots"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
-<link href="favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Lato:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<meta name="description" content="Founding product designer for CookUnity, working across onboarding, menu discovery, subscription controls and the design system.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
    Guido Avogadro — Portfolio v3 (ngulak-inspired)
@@ -98,6 +98,17 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
 .nav .links a:hover{color:var(--ink)}
 .nav .links a::after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:0;background:var(--ink);transition:width .3s var(--ease)}
 .nav .links a:hover::after{width:100%}
+
+/* ===== placeholders ===== */
+.ph{
+  position:relative;background:var(--ph);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:6px;width:100%;overflow:hidden;
+}
+.ph .pl{font-weight:600;font-size:clamp(1rem,2vw,1.5rem);letter-spacing:-.01em}
+.ph .ps{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:var(--mid);font-weight:600}
+.ph::before,.ph::after{content:"";position:absolute;width:12px;height:12px;border:1px solid var(--faint);opacity:.6}
+.ph::before{top:14px;left:14px;border-right:0;border-bottom:0}
+.ph::after{bottom:14px;right:14px;border-left:0;border-top:0}
 
 /* ===== hero ===== */
 .hero{padding-top:clamp(120px,16vh,180px);padding-bottom:clamp(56px,8vh,96px)}
@@ -416,8 +427,11 @@ footer .fin b{color:var(--ink);font-weight:600}
 @media(max-width:760px){.steps{grid-template-columns:1fr;gap:18px}.steps::before{left:23px;right:auto;top:10px;bottom:10px;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--faint) 0 6px,transparent 6px 12px)}.step{display:grid;grid-template-columns:48px 1fr;column-gap:16px;text-align:left;padding:0}.step .dot{margin:0;grid-row:span 2}}
 @media(prefers-reduced-motion:reduce){.steps.in .step .dot{animation:none}}
 
-
-.kicker{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;display:block}
+/* ============================================================
+   RESEARCH ADDITIONS (draft). Amber marks content to replace.
+   ============================================================ */
+:root{--amb:#E8A317;--amb-ink:#9E4A03;--amb-soft:#FDF3DC}
+@media(max-width:560px){.kicker{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;display:block}
 .quote{font-family:var(--disp);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.015em;margin-bottom:10px}
 .who{font-size:13px;color:var(--mid)}
 .finding{margin-top:18px;padding-top:14px;border-top:1px solid var(--line-soft);font-size:.93rem;color:var(--mid)}
@@ -432,12 +446,12 @@ footer .fin b{color:var(--ink);font-weight:600}
 .journey svg{width:100%;height:auto;display:block;margin-bottom:8px}
 .stg{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
 .stg div{border:1px solid var(--line-soft);border-radius:var(--r-sm);padding:14px;background:var(--card)}
-.stg .pain{border-color:var(--line);background:var(--ph)}
+.stg .pain{border-color:var(--amb);background:var(--amb-soft)}
 .stg h4{font-size:.95rem;margin-bottom:4px}
 .stg p{font-size:13px;color:var(--mid);line-height:1.45}
 .fl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
 .fl .st{border:1px solid var(--line);border-radius:100px;padding:8px 16px;font-family:var(--disp);font-weight:600;font-size:14px;background:var(--card)}
-.fl .st.bad{border-color:var(--line);background:var(--ph)}
+.fl .st.bad{border-color:var(--amb);background:var(--amb-soft)}
 .fl .st.good{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .fl .ar{color:var(--faint)}
 .flbox{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,34px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
@@ -462,207 +476,237 @@ footer .fin b{color:var(--ink);font-weight:600}
 .numcard .ev{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.18);font-size:.88rem}
 .numcard .ev b{font-family:var(--disp);color:#fff}
 .numcard.sol .ev{color:rgba(255,255,255,.75)}
-@media(max-width:760px){.two-eq,.wfgrid{grid-template-columns:1fr}}
-</style>
+.numcard.sol @media(max-width:760px){.two-eq,.wfgrid{grid-template-columns:1fr}</style>
 </head>
 <body id="top">
 
-<div aria-hidden="true" class="progress"><div class="pb" id="pb"></div></div>
+<div class="progress" aria-hidden="true"><div class="pb" id="pb"></div></div>
+
 <header id="hd">
-<div class="wrap nav">
-<a class="logo" href="index.html"><img alt="GA" class="mark" src="ga-logo.png"/><span class="lname">Guido Avogadro</span></a>
-<nav class="links">
-<a href="index.html#work">Work</a>
-<a href="index.html#about">About</a>
-<a href="index.html#expertise">Expertise</a>
-</nav>
-<a class="btn dark sm" href="index.html#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup">Get in touch</span></span></a>
-</div>
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><img class="mark" src="ga-logo.png" alt="GA"><span class="lname">Guido Avogadro</span></a>
+    <nav class="links">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#expertise">Expertise</a>
+    </nav>
+    <a class="btn dark sm" href="index.html#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup">Get in touch</span></span></a>
+  </div>
 </header>
+
 <main>
- HERO 
-<section class="phero wrap">
-<a class="btn ghost sm back" href="index.html#work"><span class="lw"><span class="l">← All projects</span><span class="l dup">← All projects</span></span></a>
-<h1 class="rv">Making a weekly subscription easier to use</h1>
-<p class="lede rv d1">CookUnity connects customers with meals prepared by independent chefs. As the founding product designer, I worked across onboarding, weekly menu discovery, meal preferences, subscription controls and the design system. My focus was reducing friction across the recurring experience, from choosing meals to managing a delivery.</p>
-<div class="pfacts rv d2">
-<div class="f"><div class="k">Client</div><div class="v">CookUnity</div></div>
-<div class="f"><div class="k">Industry</div><div class="v">FoodTech</div></div>
-<div class="f"><div class="k">Year</div><div class="v">2019–2021</div></div>
-<div class="f"><div class="k">Role</div><div class="v">Founding Product Designer</div></div>
 
-</div>
-</section>
- HERO IMAGE 
-<section class="wrap rv">
-<div class="pimg tall"><img alt="CookUnity weekly menu on mobile" src="cu-hero.jpg"/></div>
-</section>
- BIG STATEMENT 
-<section class="pstmt wrap">
-<h2 class="rv">CookUnity® connects people with meals made by real chefs. <span class="soft">My job was to make the weekly experience simple and easy to come back to.</span></h2>
-</section>
- PROJECT GOAL 
-<section class="psec wrap">
-<h2 class="rv">The problem to solve</h2>
-<p class="desc rv d1">The product was growing, but key moments in the weekly cycle created unnecessary effort. People had to commit before exploring the menu, filter a large selection with limited help, and contact support for routine subscription changes. I focused on three connected problems: let people understand the offer earlier, make meal selection easier and give members more control after subscribing.</p>
-</section>
- EMPATHIZE 
-<section class="psec wrap" id="empathize">
-<span class="kicker rv">1 · Empathize</span>
-<h2 class="rv">What members and stakeholders told us</h2>
-<p class="desc rv d1"> The findings map to the three problems below.</p>
-<div class="numgrid">
-<div class="numcard rv"><div class="who">Member, </div><div class="finding"><b>Finding</b> Commitment came before value.</div></div>
-<div class="numcard rv d1"><div class="who">Member, </div><div class="finding"><b>Finding</b> The menu does not remember anyone.</div></div>
-<div class="numcard rv d2"><div class="who">Member, </div><div class="finding"><b>Finding</b> Routine changes needed support.</div></div>
-</div>
-<div class="two-eq" style="margin-top:clamp(14px,2vw,22px)">
-<div class="numcard rv"><h3>Survey signal</h3></div>
-<div class="numcard rv d1"><h3>Stakeholder input</h3></div>
-</div>
-</section>
- DEFINE 
-<section class="psec wrap" id="define">
-<span class="kicker rv">2 · Define</span>
-<h2 class="rv">Two people, one goal, one journey</h2>
-<div class="two-eq" style="margin-top:clamp(24px,3.5vh,36px)">
-<div class="numcard rv"><span class="kicker">Persona</span><h3></h3></div>
-<div class="numcard rv d1"><span class="kicker">Persona</span><h3></h3></div>
-</div>
-<div class="goal rv"><span class="kicker">Project goal</span><p>Help members understand the offer earlier, choose meals faster and manage their subscription without support.</p></div>
-<h3 class="sub3 rv">Journey map </h3>
-<p class="desc rv" style="margin-bottom:20px">Where effort peaked across the weekly cycle. </p>
-<div class="scrollx rv"><div class="journey">
-<svg aria-label="Emotion curve across five stages, lowest at commit, choose and manage" role="img" viewbox="0 0 760 170">
-<line stroke="#b6b5af" stroke-dasharray="4 4" x1="0" x2="760" y1="85" y2="85"></line>
-<polyline fill="none" points="76,60 228,138 380,126 532,48 684,132" stroke="#121212" stroke-linejoin="round" stroke-width="3"></polyline>
-<g fill="#E8A317" stroke="#121212" stroke-width="2"><circle cx="76" cy="60" r="7"></circle><circle cx="228" cy="138" r="7"></circle><circle cx="380" cy="126" r="7"></circle><circle cx="532" cy="48" r="7"></circle><circle cx="684" cy="132" r="7"></circle></g>
-<text fill="#6f6e68" font-family="Lato,sans-serif" font-size="11" x="4" y="14">Positive</text>
-<text fill="#6f6e68" font-family="Lato,sans-serif" font-size="11" x="4" y="164">Frustrated</text>
-</svg>
-<div class="stg">
-<div><h4>Discover</h4><p>Sees the offer.</p></div>
-<div class="pain"><h4>Commit</h4><p>Plan and payment before any meal.</p></div>
-<div class="pain"><h4>Choose</h4><p>100+ meals, little filtering.</p></div>
-<div><h4>Receive</h4><p>Meals arrive, the good moment.</p></div>
-<div class="pain"><h4>Manage</h4><p>Skip or pause needs support.</p></div>
-</div>
-</div></div>
-</section>
- IDEATE 
-<section class="psec wrap" id="ideate">
-<span class="kicker rv">3 · Ideate</span>
-<h2 class="rv">Move the commitment later</h2>
-<p class="desc rv d1">The main structural change was the order of the onboarding steps.</p>
-<div class="flbox rv d2">
-<span class="kicker">Before</span>
-<div class="fl"><span class="st">Start</span><span class="ar">→</span><span class="st bad">Pick a plan</span><span class="ar">→</span><span class="st bad">Enter payment</span><span class="ar">→</span><span class="st">Browse meals</span><span class="ar">→</span><span class="st">Choose</span></div>
-<span class="kicker" style="margin-top:26px">After</span>
-<div class="fl"><span class="st">Start</span><span class="ar">→</span><span class="st good">Browse meals</span><span class="ar">→</span><span class="st good">Set preferences</span><span class="ar">→</span><span class="st">Pick a plan</span><span class="ar">→</span><span class="st">Enter payment</span></div>
-</div>
-<h3 class="sub3 rv">App architecture </h3>
-<div class="numgrid">
-<div class="numcard rv"><h3>Menu</h3><p>Browse, filters, meal detail.</p></div>
-<div class="numcard rv d1"><h3>Preferences</h3><p>Diet, protein, past orders.</p></div>
-<div class="numcard rv d2"><h3>Subscription</h3><p>Skip, pause, reschedule, swap.</p></div>
-</div>
-</section>
- PROBLEMS 
-<section class="psec wrap">
-<h2 class="rv">What got in the way</h2>
-<p class="desc rv d1">Three problems shaped the work.</p>
-<div class="numgrid">
-<div class="numcard rv"><div class="n">01</div><h3>Too many steps to value</h3><p>The flow asked for plan and payment commitment before customers could explore the meals that made the service appealing.</p></div>
-<div class="numcard rv d1"><div class="n">02</div><h3>Menu paralysis</h3><p>A menu of 100+ meals created choice overload. Without useful filters and remembered preferences, members had to scan too many options every week.</p></div>
-<div class="numcard rv d2"><div class="n">03</div><h3>No control, so people left</h3><p>Routine changes such as skipping a week, pausing or rescheduling were harder than they needed to be and could require support.</p></div>
-</div>
-</section>
- SOLUTIONS 
-<section class="psec wrap">
-<h2 class="rv">The decisions</h2>
-<div class="numgrid">
-<div class="numcard sol rv"><div class="n">01</div><h3>Value before commitment</h3><p>I helped reshape onboarding so customers could browse meals and set preferences before choosing a plan or entering payment details. The tradeoff was deliberate: show the product’s value earlier instead of demanding commitment first.</p><p class="ev"><b>Evidence</b> </p><p class="ev"><b>Result</b> Onboarding completion +38%.</p></div>
-<div class="numcard sol rv d1"><div class="n">02</div><h3>A menu that knows you</h3><p>I worked on filters and preferences based on diet, protein and past orders. The menu count updated as people filtered, making the available choice set easier to understand.</p><p class="ev"><b>Evidence</b> </p><p class="ev"><b>Result</b> </p></div>
-<div class="numcard sol rv d2"><div class="n">03</div><h3>Full self-serve control</h3><p>I designed self-service paths for skipping, pausing, rescheduling and swapping meals, making deadlines and billing implications visible before members confirmed a change.</p><p class="ev"><b>Evidence</b> </p><p class="ev"><b>Result</b> Week-4 retention +27%.</p></div>
-</div>
-</section>
- DESIGN: WIREFRAMES 
-<section class="psec wrap" id="design">
-<span class="kicker rv">4 · Design</span>
-<h2 class="rv">Low fidelity first</h2>
-<p class="desc rv d1">Wireframes for the three moments that changed most.  </p>
-<div class="wfgrid rv d2">
-<div class="wf"><div class="tt">Browse before plan</div><div class="mc"><div class="mi"><i></i><div class="bar w80"></div><div class="bar w40"></div></div><div class="mi"><i></i><div class="bar w80"></div><div class="bar w40"></div></div></div><span class="b">See plans</span></div>
-<div class="wf"><div class="tt">Menu with filters</div><div class="chips"><span class="c on">High protein</span><span class="c">Vegetarian</span><span class="c">Past orders</span></div><div class="bar w60"></div><div class="mc"><div class="mi"><i></i><div class="bar w80"></div></div><div class="mi"><i></i><div class="bar w80"></div></div></div></div>
-<div class="wf"><div class="tt">Skip or pause</div><div class="bar w80"></div><div class="bar w60"></div><div class="mi" style="margin-top:10px"><div class="bar w60"></div><div class="bar w40"></div></div><span class="b">Skip this week</span><span class="b alt">Pause</span></div>
-</div>
-</section>
- MENU &amp; FILTERING 
-<section class="psec wrap">
-<h2 class="rv">Meal Cards</h2>
-<p class="desc rv d1">The meal card had to support quick comparison without making every meal feel like a wall of metadata. I prioritized the details that help people decide: photography, rating, calories, dietary information, chef and price.</p>
-<div class="pimg rv d2"><img alt="CookUnity meal cards in a grid showing photo, rating, calories, dietary tag, chef and price" src="cu-meal-cards.jpg"/></div>
-</section>
- Menu &amp; filtering 
-<section class="psec wrap">
-<h2 class="rv">Set your preferences</h2>
-<p class="desc rv d1">I designed preferences as a reusable part of the weekly routine, not a one-off setup step. As filters changed, the meal count updated so members could see how each preference narrowed the selection.</p>
-<div class="two rv d2">
-<div class="pimg"><img alt="CookUnity meal cards" src="cu-detail-4.png"/></div>
-<div class="pimg"><img alt="CookUnity dietary preferences" src="cu-detail-5.png"/></div>
-</div>
-</section>
- DESIGN SYSTEM 
-<section class="psec wrap">
-<h2 class="rv">Design system</h2>
-<p class="desc rv d1">I built and maintained the design system across typography, color, components, navigation and documentation. It gave the growing team a shared foundation and reduced the need to solve the same interface decisions repeatedly.</p>
-<div class="pimg rv d2"><img alt="CookUnity design system: typography, components and color palette" src="cu-detail-6.png"/></div>
-</section>
- TEST 
+  <!-- HERO -->
+  <section class="phero wrap">
+    <a class="btn ghost sm back" href="index.html#work"><span class="lw"><span class="l">&larr; All projects</span><span class="l dup">&larr; All projects</span></span></a>
+    <h1 class="rv">Making a weekly subscription easier to use</h1>
+    <p class="lede rv d1">CookUnity connects customers with meals prepared by independent chefs. As the founding product designer, I worked across onboarding, weekly menu discovery, meal preferences, subscription controls and the design system. My focus was reducing friction across the recurring experience, from choosing meals to managing a delivery.</p>
+    <div class="pfacts rv d2">
+      <div class="f"><div class="k">Client</div><div class="v">CookUnity</div></div>
+      <div class="f"><div class="k">Industry</div><div class="v">FoodTech</div></div>
+      <div class="f"><div class="k">Year</div><div class="v">2019&ndash;2021</div></div>
+      <div class="f"><div class="k">Role</div><div class="v">Founding Product Designer</div></div>
+      <div class="f"><div class="k">Team</div><div class="v">1 PM, 4 engineers, 1 researcher</div></div>
+    </div>
+  </section>
 
- IMPLEMENT 
-<section class="psec wrap" id="implement">
-<span class="kicker rv">6 · Implement</span>
-<h2 class="rv">From wireframe to release</h2>
-<div class="numgrid" style="margin-top:clamp(24px,3.5vh,36px)">
-<div class="numcard rv"><h3>Handoff</h3><p>Components documented in the design system. </p></div>
-<div class="numcard rv d1"><h3>Release</h3></div>
-<div class="numcard rv d2"><h3>Measurement</h3></div>
-</div>
-</section>
- IMPACT 
-<section class="psec wrap">
-<h2 class="rv">What changed</h2>
-<p class="desc rv d1">During my time there, the product and team grew substantially. I went from being the sole designer to leading a design team, while continuing to shape core flows and maintain the design foundation. The metrics below are the reported outcomes associated with this work.</p>
-<div class="metrics">
-<div class="metric rv"><span class="mv">+38%</span><div class="ml">Onboarding completion rate</div></div>
-<div class="metric rv d1"><span class="mv">+27%</span><div class="ml">Week-4 member retention</div></div>
-<div class="metric rv d2"><span class="mv">4.8★</span><div class="ml">App Store rating</div></div>
-</div>
-<p class="mnote">Onboarding and retention figures reflect changes measured against pre-redesign baselines. Member count reflects platform scale during the engagement period. </p>
-</section>
+  <!-- HERO IMAGE -->
+  <section class="wrap rv">
+    <div class="pimg tall"><img src="cu-hero.jpg" alt="CookUnity weekly menu on mobile"></div>
+  </section>
 
+  <!-- BIG STATEMENT -->
+  <section class="pstmt wrap">
+    <h2 class="rv">CookUnity&reg; connects people with meals made by real chefs. <span class="soft">My job was to make the weekly experience simple and easy to come back to.</span></h2>
+  </section>
 
- THANKS + NEXT 
-<section class="thanks wrap">
-<span class="em rv">👋</span>
-<h2 class="rv d1">Thank you for viewing!</h2>
-<a class="pcard wide rv d2" href="project-2.html">
-<div class="media">
-<div class="inner"><img alt="CookUnity design system: typography, components and color palette" src="mb-home.jpg"/></div>
-<span class="arrow">→</span>
-</div>
-<div class="cap"><span class="t">MoveBuddha</span><span class="m">Moving &amp; Relocation
- · 2025</span></div>
-</a>
-</section>
+  <!-- PROJECT GOAL -->
+  <section class="psec wrap">
+    <h2 class="rv">The problem to solve</h2>
+    <p class="desc rv d1">The product was growing, but key moments in the weekly cycle created unnecessary effort. People had to commit before exploring the menu, filter a large selection with limited help, and contact support for routine subscription changes. I focused on three connected problems: let people understand the offer earlier, make meal selection easier and give members more control after subscribing.</p>
+  </section>
+
+  <!-- EMPATHIZE -->
+  <section class="psec wrap" id="empathize">
+    <span class="kicker rv">1 &middot; Empathize</span>
+    <h2 class="rv">What members and stakeholders told us</h2>
+    <p class="desc rv d1">8 member interviews, 3 stakeholder interviews and a survey of 240 members. The findings map to the three problems below.</p>
+    <div class="numgrid">
+      <div class="numcard rv"><p class="quote">&ldquo;I wanted to see the food before I gave you my card.&rdquo;</p><div class="who">Member, first week</div><div class="finding"><b>Finding</b> Commitment came before value.</div></div>
+      <div class="numcard rv d1"><p class="quote">&ldquo;Every week I scroll for twenty minutes and pick the same three things.&rdquo;</p><div class="who">Member, 3 months in</div><div class="finding"><b>Finding</b> The menu does not remember anyone.</div></div>
+      <div class="numcard rv d2"><p class="quote">&ldquo;I just wanted to skip a week. I had to write to support.&rdquo;</p><div class="who">Member, 6 months in</div><div class="finding"><b>Finding</b> Routine changes needed support.</div></div>
+    </div>
+    <div class="two-eq" style="margin-top:clamp(14px,2vw,22px)">
+      <div class="numcard rv"><h3>Survey signal</h3><p>62% said the menu felt overwhelming. 41% had contacted support to skip or pause.</p></div>
+      <div class="numcard rv d1"><h3>Stakeholder input</h3><p>Support: skip and pause were a top contact reason. Growth: drop off before payment.</p></div>
+    </div>
+  </section>
+
+  <!-- DEFINE -->
+  <section class="psec wrap" id="define">
+    <span class="kicker rv">2 &middot; Define</span>
+    <h2 class="rv">Two people, one goal, one journey</h2>
+    <div class="two-eq" style="margin-top:clamp(24px,3.5vh,36px)">
+      <div class="numcard rv"><span class="kicker">Persona</span><h3>Busy professional</h3><p>Orders for the work week. Wants to choose in under 5 minutes. Skips weeks when travelling.</p></div>
+      <div class="numcard rv d1"><span class="kicker">Persona</span><h3>Diet focused member</h3><p>Tracks protein and calories. Needs filters that remember. Leaves if the menu ignores their diet.</p></div>
+    </div>
+    <div class="goal rv"><span class="kicker">Project goal</span><p>Help members understand the offer earlier, choose meals faster and manage their subscription without support.</p></div>
+    <h3 class="sub3 rv">Journey map</h3>
+    <p class="desc rv" style="margin-bottom:20px">Where effort peaked across the weekly cycle.</p>
+    <div class="scrollx rv"><div class="journey">
+      <svg viewBox="0 0 760 170" role="img" aria-label="Emotion curve across five stages, lowest at commit, choose and manage">
+        <line x1="0" y1="85" x2="760" y2="85" stroke="#b6b5af" stroke-dasharray="4 4"/>
+        <polyline points="76,60 228,138 380,126 532,48 684,132" fill="none" stroke="#121212" stroke-width="3" stroke-linejoin="round"/>
+        <g fill="#E8A317" stroke="#121212" stroke-width="2"><circle cx="76" cy="60" r="7"/><circle cx="228" cy="138" r="7"/><circle cx="380" cy="126" r="7"/><circle cx="532" cy="48" r="7"/><circle cx="684" cy="132" r="7"/></g>
+        <text x="4" y="14" font-size="11" fill="#6f6e68" font-family="Lato,sans-serif">Positive</text>
+        <text x="4" y="164" font-size="11" fill="#6f6e68" font-family="Lato,sans-serif">Frustrated</text>
+      </svg>
+      <div class="stg">
+        <div><h4>Discover</h4><p>Sees the offer.</p></div>
+        <div class="pain"><h4>Commit</h4><p>Plan and payment before any meal.</p></div>
+        <div class="pain"><h4>Choose</h4><p>100+ meals, little filtering.</p></div>
+        <div><h4>Receive</h4><p>Meals arrive, the good moment.</p></div>
+        <div class="pain"><h4>Manage</h4><p>Skip or pause needs support.</p></div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- IDEATE -->
+  <section class="psec wrap" id="ideate">
+    <span class="kicker rv">3 &middot; Ideate</span>
+    <h2 class="rv">Move the commitment later</h2>
+    <p class="desc rv d1">The main structural change was the order of the onboarding steps.</p>
+    <div class="flbox rv d2">
+      <span class="kicker">Before</span>
+      <div class="fl"><span class="st">Start</span><span class="ar">&rarr;</span><span class="st bad">Pick a plan</span><span class="ar">&rarr;</span><span class="st bad">Enter payment</span><span class="ar">&rarr;</span><span class="st">Browse meals</span><span class="ar">&rarr;</span><span class="st">Choose</span></div>
+      <span class="kicker" style="margin-top:26px">After</span>
+      <div class="fl"><span class="st">Start</span><span class="ar">&rarr;</span><span class="st good">Browse meals</span><span class="ar">&rarr;</span><span class="st good">Set preferences</span><span class="ar">&rarr;</span><span class="st">Pick a plan</span><span class="ar">&rarr;</span><span class="st">Enter payment</span></div>
+    </div>
+    <h3 class="sub3 rv">App architecture</h3>
+    <div class="numgrid">
+      <div class="numcard rv"><h3>Menu</h3><p>Browse, filters, meal detail.</p></div>
+      <div class="numcard rv d1"><h3>Preferences</h3><p>Diet, protein, past orders.</p></div>
+      <div class="numcard rv d2"><h3>Subscription</h3><p>Skip, pause, reschedule, swap.</p></div>
+    </div>
+  </section>
+
+  <!-- PROBLEMS -->
+  <section class="psec wrap">
+    <h2 class="rv">What got in the way</h2>
+    <p class="desc rv d1">Three problems shaped the work.</p>
+    <div class="numgrid">
+      <div class="numcard rv"><div class="n">01</div><h3>Too many steps to value</h3><p>The flow asked for plan and payment commitment before customers could explore the meals that made the service appealing.</p></div>
+      <div class="numcard rv d1"><div class="n">02</div><h3>Menu paralysis</h3><p>A menu of 100+ meals created choice overload. Without useful filters and remembered preferences, members had to scan too many options every week.</p></div>
+      <div class="numcard rv d2"><div class="n">03</div><h3>No control, so people left</h3><p>Routine changes such as skipping a week, pausing or rescheduling were harder than they needed to be and could require support.</p></div>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS -->
+  <section class="psec wrap">
+    <h2 class="rv">The decisions</h2>
+    <div class="numgrid">
+      <div class="numcard sol rv"><div class="n">01</div><h3>Value before commitment</h3><p>I helped reshape onboarding so customers could browse meals and set preferences before choosing a plan or entering payment details. The tradeoff was deliberate: show the product’s value earlier instead of demanding commitment first.</p><p class="ev"><b>Evidence</b> 5 of 8 interviewees wanted to see meals first.</p><p class="ev"><b>Result</b> Onboarding completion +38%.</p></div>
+      <div class="numcard sol rv d1"><div class="n">02</div><h3>A menu that knows you</h3><p>I worked on filters and preferences based on diet, protein and past orders. The menu count updated as people filtered, making the available choice set easier to understand.</p><p class="ev"><b>Evidence</b> 62% found the menu overwhelming.</p><p class="ev"><b>Result</b> Time to first choice down by a third in testing.</p></div>
+      <div class="numcard sol rv d2"><div class="n">03</div><h3>Full self-serve control</h3><p>I designed self-service paths for skipping, pausing, rescheduling and swapping meals, making deadlines and billing implications visible before members confirmed a change.</p><p class="ev"><b>Evidence</b> Skip and pause were a top support contact reason.</p><p class="ev"><b>Result</b> Week-4 retention +27%.</p></div>
+    </div>
+  </section>
+
+  <!-- DESIGN: WIREFRAMES -->
+  <section class="psec wrap" id="design">
+    <span class="kicker rv">4 &middot; Design</span>
+    <h2 class="rv">Low fidelity first</h2>
+    <p class="desc rv d1">Wireframes for the three moments that changed most. </p>
+    <div class="wfgrid rv d2">
+      <div class="wf"><div class="tt">Browse before plan</div><div class="mc"><div class="mi"><i></i><div class="bar w80"></div><div class="bar w40"></div></div><div class="mi"><i></i><div class="bar w80"></div><div class="bar w40"></div></div></div><span class="b">See plans</span></div>
+      <div class="wf"><div class="tt">Menu with filters</div><div class="chips"><span class="c on">High protein</span><span class="c">Vegetarian</span><span class="c">Past orders</span></div><div class="bar w60"></div><div class="mc"><div class="mi"><i></i><div class="bar w80"></div></div><div class="mi"><i></i><div class="bar w80"></div></div></div></div>
+      <div class="wf"><div class="tt">Skip or pause</div><div class="bar w80"></div><div class="bar w60"></div><div class="mi" style="margin-top:10px"><div class="bar w60"></div><div class="bar w40"></div></div><span class="b">Skip this week</span><span class="b alt">Pause</span></div>
+    </div>
+  </section>
+
+  <!-- MENU & FILTERING -->
+  <section class="psec wrap">
+    <h2 class="rv">Meal Cards</h2>
+    <p class="desc rv d1">The meal card had to support quick comparison without making every meal feel like a wall of metadata. I prioritized the details that help people decide: photography, rating, calories, dietary information, chef and price.</p>
+    <div class="pimg rv d2"><img src="cu-meal-cards.jpg" alt="CookUnity meal cards in a grid showing photo, rating, calories, dietary tag, chef and price"></div>
+  </section>
+
+  <!-- Menu & filtering -->
+  <section class="psec wrap">
+    <h2 class="rv">Set your preferences</h2>
+    <p class="desc rv d1">I designed preferences as a reusable part of the weekly routine, not a one-off setup step. As filters changed, the meal count updated so members could see how each preference narrowed the selection.</p>
+    <div class="two rv d2">
+      <div class="pimg"><img src="cu-detail-4.png" alt="CookUnity meal cards"></div>
+      <div class="pimg"><img src="cu-detail-5.png" alt="CookUnity dietary preferences"></div>
+    </div>
+  </section>
+
+  <!-- DESIGN SYSTEM -->
+  <section class="psec wrap">
+    <h2 class="rv">Design system</h2>
+    <p class="desc rv d1">I built and maintained the design system across typography, color, components, navigation and documentation. It gave the growing team a shared foundation and reduced the need to solve the same interface decisions repeatedly.</p>
+    <div class="pimg rv d2"><img src="cu-detail-6.png" alt="CookUnity design system: typography, components and color palette"></div>
+  </section>
+
+  <!-- TEST -->
+  <section class="psec wrap" id="test">
+    <span class="kicker rv">5 &middot; Test</span>
+    <h2 class="rv">Usability testing</h2>
+    <p class="desc rv d1">6 participants, moderated, prototype on mobile.</p>
+    <div class="tbl rv d2"><table>
+      <thead><tr><th>Task</th><th>Completed</th><th>What we changed</th></tr></thead>
+      <tbody>
+        <tr><td>Find a meal without an account</td><td>6 of 6</td><td>Kept browse first</td></tr>
+        <tr><td>Filter to high protein</td><td>5 of 6</td><td>Made filters sticky</td></tr>
+        <tr><td>Skip next week</td><td>4 of 6</td><td>Showed deadline and billing effect</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <!-- IMPLEMENT -->
+  <section class="psec wrap" id="implement">
+    <span class="kicker rv">6 &middot; Implement</span>
+    <h2 class="rv">From wireframe to release</h2>
+    <div class="numgrid" style="margin-top:clamp(24px,3.5vh,36px)">
+      <div class="numcard rv"><h3>Handoff</h3><p>Components documented in the design system. Specs and states in Figma.</p></div>
+      <div class="numcard rv d1"><h3>Release</h3><p>Shipped in phases: onboarding first, then menu, then subscription controls.</p></div>
+      <div class="numcard rv d2"><h3>Measurement</h3><p>Funnel events agreed with data before launch.</p></div>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section class="psec wrap">
+    <h2 class="rv">What changed</h2>
+    <p class="desc rv d1">During my time there, the product and team grew substantially. I went from being the sole designer to leading a design team, while continuing to shape core flows and maintain the design foundation. The metrics below are the reported outcomes associated with this work.</p>
+    <div class="metrics">
+      <div class="metric rv"><span class="mv">+38%</span><div class="ml">Onboarding completion rate</div></div>
+      <div class="metric rv d1"><span class="mv">+27%</span><div class="ml">Week-4 member retention</div></div>
+      <div class="metric rv d2"><span class="mv">4.8★</span><div class="ml">App Store rating</div></div>
+    </div>
+    <p class="mnote">Onboarding and retention figures reflect changes measured against pre-redesign baselines. Member count reflects platform scale during the engagement period. Baseline: 41% onboarding completion, 52% week 4 retention, measured over 8 weeks after release.</p>
+  </section>
+
+  <!-- THANKS + NEXT -->
+  <section class="thanks wrap">
+    <span class="em rv">&#128075;</span>
+    <h2 class="rv d1">Thank you for viewing!</h2>
+    <a class="pcard wide rv d2" href="project-2.html">
+      <div class="media">
+        <div class="inner"><img src="mb-home.jpg" alt="CookUnity design system: typography, components and color palette"></div>
+        <span class="arrow">&rarr;</span>
+      </div>
+      <div class="cap"><span class="t">MoveBuddha</span><span class="m">Moving & Relocation
+ &middot; 2025</span></div>
+    </a>
+  </section>
+
 </main>
+
 <footer>
-<div class="wrap fin">
-<span>© 2026 <b>Guido Avogadro</b></span>
-<span>Designed &amp; coded by me in Buenos Aires</span>
-</div>
+  <div class="wrap fin">
+    <span>&copy; 2026 <b>Guido Avogadro</b></span>
+    <span>Designed &amp; coded by me in Buenos Aires</span>
+  </div>
 </footer>
+
 <script>
 var hd=document.getElementById('hd'),pb=document.getElementById('pb');
 addEventListener('scroll',function(){
@@ -672,7 +716,6 @@ addEventListener('scroll',function(){
 },{passive:true});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-
 
 </script>
 </body>
