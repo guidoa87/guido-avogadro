@@ -411,6 +411,63 @@ footer .fin b{color:var(--ink);font-weight:600}
   .contact h2{font-size:clamp(2rem,9vw,2.8rem)}
 }
 
+
+/* ============================================================
+   RESEARCH ADDITIONS
+   ============================================================ */
+.kicker{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;display:block}
+.quote{font-family:var(--disp);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.015em;margin-bottom:10px}
+.who{font-size:13px;color:var(--mid)}
+.finding{margin-top:18px;padding-top:14px;border-top:1px solid var(--line-soft);font-size:.93rem;color:var(--mid)}
+.finding b{color:var(--ink);font-family:var(--disp)}
+.two-eq{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px)}
+.goal{background:var(--ink);color:var(--bg);border-radius:var(--r);padding:clamp(24px,3.4vw,40px);margin-top:clamp(14px,2vw,22px)}
+.goal .kicker{color:rgba(255,255,255,.5)}
+.goal p{font-family:var(--disp);font-weight:600;font-size:clamp(1.2rem,2.4vw,1.7rem);line-height:1.3;letter-spacing:-.02em;max-width:34ch}
+.sub3{font-size:1.25rem;margin:clamp(36px,5vh,56px) 0 8px}
+.scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.journey{min-width:760px}
+.journey svg{width:100%;height:auto;display:block;margin-bottom:8px}
+.stg{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.stg div{border:1px solid var(--line-soft);border-radius:var(--r-sm);padding:14px;background:var(--card)}
+.stg .pain{border-color:var(--ink);background:var(--ph)}
+.stg h4{font-size:.95rem;margin-bottom:4px}
+.stg p{font-size:13px;color:var(--mid);line-height:1.45}
+.fl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.fl .st{border:1px solid var(--line);border-radius:100px;padding:8px 16px;font-family:var(--disp);font-weight:600;font-size:14px;background:var(--card)}
+.fl .st.bad{border-color:var(--faint);background:var(--ph);color:var(--mid)}
+.fl .st.good{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fl .ar{color:var(--faint)}
+.flbox{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,34px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.wfgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px)}
+.wf{border:2px dashed var(--faint);border-radius:var(--r);padding:18px;background:var(--card);min-width:0}
+.wf .tt{font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-bottom:12px}
+.wf .bar{height:9px;border-radius:5px;background:var(--ph);margin-bottom:8px}
+.wf .w80{width:80%}.wf .w60{width:60%}.wf .w40{width:40%}
+.wf .kp{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.wf .kp i{display:block;height:40px;border-radius:8px;background:var(--ph)}
+.wf .row{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line-soft);padding:8px 0}
+.wf .row .bar{flex:1;margin:0}
+.wf .pill{font-size:10px;font-family:var(--disp);font-weight:700;padding:2px 8px;border-radius:100px;border:1px solid var(--faint);color:var(--mid)}
+.wf .pill.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.wf .b{display:block;text-align:center;font-family:var(--disp);font-size:12px;font-weight:700;padding:9px;border-radius:100px;background:var(--ink);color:#fff;margin-top:10px}
+.wf .b.alt{background:none;color:var(--ink);border:1px solid var(--faint)}
+.tbl{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);box-shadow:var(--sh);padding:8px;overflow-x:auto}
+.tbl table{width:100%;border-collapse:collapse;min-width:560px;font-size:.95rem}
+.tbl th,.tbl td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line-soft);font-variant-numeric:tabular-nums}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{font-family:var(--disp);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);font-weight:600}
+.numcard .ev{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.18);font-size:.88rem}
+.numcard.sol .ev{color:rgba(255,255,255,.75)}
+.numcard .ev b{font-family:var(--disp);color:#fff}
+.ufl{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);box-shadow:0 14px 38px -26px rgba(18,18,18,.22);padding:clamp(20px,3vw,34px);margin-top:clamp(14px,2vw,22px)}
+.ufl svg{display:block;width:100%;height:auto;min-width:720px}
+.ufl text{font-family:'Manrope',sans-serif;font-size:13px;font-weight:600;fill:#121212;text-anchor:middle}
+.ufl .dk text{fill:#fff}
+.ufl .lb{font-size:11px;font-weight:700;fill:#6f6e68;letter-spacing:.06em}
+.ufl .cap{margin-bottom:6px}
+.ufl .cap+.scrollx{margin-bottom:28px}
+@media(max-width:760px){.two-eq,.wfgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
@@ -462,6 +519,73 @@ footer .fin b{color:var(--ink);font-weight:600}
     </div>
   </section>
 
+  <!-- EMPATHIZE -->
+  <section class="psec wrap" id="empathize">
+    <span class="kicker rv">1 &middot; Empathize</span>
+    <h2 class="rv">What loan officers and operations teams told us</h2>
+    <p class="desc rv d1">Interviews with loan officers and operations teams. The findings map to the three problems below.</p>
+    <div class="numgrid">
+      <div class="numcard rv"><p class="quote">&ldquo;To know how the pipeline is doing I open three screens.&rdquo;</p><div class="who">Loan officer</div><div class="finding"><b>Finding</b> No single view of the pipeline.</div></div>
+      <div class="numcard rv d1"><p class="quote">&ldquo;A file that closes tomorrow looks the same as one that closes next month.&rdquo;</p><div class="who">Operations lead</div><div class="finding"><b>Finding</b> Urgency was invisible.</div></div>
+      <div class="numcard rv d2"><p class="quote">&ldquo;I check a deal from my phone, then wait until I am back at my desk.&rdquo;</p><div class="who">Loan officer, in the field</div><div class="finding"><b>Finding</b> Mobile did not support quick checks.</div></div>
+    </div>
+  </section>
+
+  <!-- DEFINE -->
+  <section class="psec wrap" id="define">
+    <span class="kicker rv">2 &middot; Define</span>
+    <h2 class="rv">Two roles, one goal, one working day</h2>
+    <div class="two-eq" style="margin-top:clamp(24px,3.5vh,36px)">
+      <div class="numcard rv"><span class="kicker">Persona</span><h3>Loan officer</h3><p>Moves between desk and field. Needs the status of active deals and alerts quickly.</p></div>
+      <div class="numcard rv d1"><span class="kicker">Persona</span><h3>Operations lead</h3><p>Watches volume across the team. Needs to spot stalled files early.</p></div>
+    </div>
+    <div class="goal rv"><span class="kicker">Project goal</span><p>Let loan officers see what needs attention without losing access to the detail behind each deal.</p></div>
+    <h3 class="sub3 rv">Journey map</h3>
+    <p class="desc rv" style="margin-bottom:20px">Where effort peaked across a loan officer&rsquo;s day.</p>
+    <div class="scrollx rv"><div class="journey">
+      <svg viewBox="0 0 760 170" role="img" aria-label="Emotion curve across five stages, lowest at checking the pipeline, finding urgent files and responding on the go">
+        <line x1="0" y1="85" x2="760" y2="85" stroke="#b6b5af" stroke-dasharray="4 4"/>
+        <polyline points="76,138 228,132 380,60 532,92 684,142" fill="none" stroke="#121212" stroke-width="3" stroke-linejoin="round"/>
+        <g fill="#121212"><circle cx="76" cy="138" r="7"/><circle cx="228" cy="132" r="7"/><circle cx="380" cy="60" r="7"/><circle cx="532" cy="92" r="7"/><circle cx="684" cy="142" r="7"/></g>
+        <text x="4" y="14" font-size="11" fill="#6f6e68" font-family="Lato,sans-serif">Positive</text>
+        <text x="4" y="164" font-size="11" fill="#6f6e68" font-family="Lato,sans-serif">Frustrated</text>
+      </svg>
+      <div class="stg">
+        <div class="pain"><h4>Check pipeline</h4><p>Figures spread across screens.</p></div>
+        <div class="pain"><h4>Find urgent</h4><p>Scan the same rows again.</p></div>
+        <div><h4>Open detail</h4><p>Borrower and loan status.</p></div>
+        <div><h4>Follow up</h4><p>Next action is clear.</p></div>
+        <div class="pain"><h4>Respond on the go</h4><p>Desktop layout on a phone.</p></div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- IDEATE -->
+  <section class="psec wrap" id="ideate">
+    <span class="kicker rv">3 &middot; Ideate</span>
+    <h2 class="rv">Show the signal first, keep the detail close</h2>
+    <p class="desc rv d1">The main change was the path from opening the app to knowing what needs action.</p>
+    <div class="flbox rv d2">
+      <span class="kicker">Before</span>
+      <div class="fl"><span class="st">Open dashboard</span><span class="ar">&rarr;</span><span class="st bad">Open report</span><span class="ar">&rarr;</span><span class="st bad">Filter pipeline</span><span class="ar">&rarr;</span><span class="st bad">Find urgent file</span><span class="ar">&rarr;</span><span class="st">Open loan</span></div>
+      <span class="kicker" style="margin-top:26px">After</span>
+      <div class="fl"><span class="st good">Summary on top</span><span class="ar">&rarr;</span><span class="st good">Priority row</span><span class="ar">&rarr;</span><span class="st">Loan detail</span></div>
+    </div>
+    <h3 class="sub3 rv">User flow</h3>
+    <div class="ufl rv">
+      <span class="kicker cap">Desktop, loan officer</span>
+      <div class="scrollx"><svg viewBox="0 0 960 224" role="img" aria-label="Desktop flow: open dashboard, read summary, if something is urgent open the priority row, review the loan and take action, otherwise scan the table by status and do routine follow up"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#121212"/></marker></defs><g class="dk"><rect x="0" y="34" width="130" height="52" rx="14" fill="#121212" stroke="#121212" stroke-width="1.5"/><text x="65.0" y="64.5">Open dashboard</text></g><line x1="130" y1="60" x2="158" y2="60" stroke="#121212" stroke-width="1.6" marker-end="url(#ah)"/><g><rect x="160" y="34" width="130" height="52" rx="14" fill="#fff" stroke="#b6b5af" stroke-width="1.5"/><text x="225.0" y="64.5">Read summary</text></g><line x1="290" y1="60" x2="318" y2="60" stroke="#121212" stroke-width="1.6" marker-end="url(#ah)"/><g><polygon points="395,6 475,60 395,114 315,60" fill="#fff" stroke="#121212" stroke-width="1.5"/><text x="395" y="56">Anything</text><text x="395" y="72">urgent?</text></g><line x1="475" y1="60" x2="508" y2="60" stroke="#121212" stroke-width="1.6" marker-end="url(#ah)"/><text class="lb" x="492" y="48">YES</text><g><rect x="510" y="34" width="130" height="52" rx="14" fill="#fff" stroke="#b6b5af" stroke-width="1.5"/><text x="575.0" y="64.5">Open priority row</text></g><line x1="640" y1="60" x2="668" y2="60" stroke="#121212" stroke-width="1.6" marker-end="url(#ah)"/><g><rect x="670" y="34" width="130" height="52" rx="14" fill="#fff" stroke="#b6b5af" stroke-width="1.5"/><text x="735.0" y="64.5">Review loan detail</text></g><line x1="800" y1="60" x2="828" y2="60" stroke="#121212" stroke-width="1.6" marker-end="url(#ah)"/><g class="dk"><rect x="830" y="34" width="130" height="52" rx="14" fill="#121212" stroke="#121212" stroke-width="1.5"/><text x="895.0" y="64.5">Take action</text></g><line x1="395" y1="114" x2="395" y2="158" stroke="#121212" stroke-width="1.6" marker-end="url(#ah)"/><text class="lb" x="415" y="140" style="text-anchor:start">NO</text><g><rect x="320" y="160" width="150" height="52" rx="14" fill="#fff" stroke="#b6b5af" stroke-width="1.5"/><text x="395.0" y="190.5">Scan table by status</text></g><line x1="470" y1="186" x2="508" y2="186" stroke="#121212" stroke-width="1.6" marker-end="url(#ah)"/><g class="dk"><rect x="510" y="160" width="150" height="52" rx="14" fill="#121212" stroke="#121212" stroke-width="1.5"/><text x="585.0" y="190.5">Routine follow up</text></g></svg></div>
+      <span class="kicker cap">Mobile, in the field</span>
+      <div class="scrollx"><svg viewBox="0 0 960 76" role="img" aria-label="Mobile flow: alert arrives, check loan status, review borrower, respond to alert, back to alerts"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#121212"/></marker></defs><g class="dk"><rect x="0" y="12" width="152" height="52" rx="14" fill="#121212" stroke="#121212" stroke-width="1.5"/><text x="76.0" y="42.5">Alert arrives</text></g><line x1="152" y1="38" x2="200" y2="38" stroke="#121212" stroke-width="1.6" marker-end="url(#ah)"/><g><rect x="202" y="12" width="152" height="52" rx="14" fill="#fff" stroke="#b6b5af" stroke-width="1.5"/><text x="278.0" y="42.5">Check loan status</text></g><line x1="354" y1="38" x2="402" y2="38" stroke="#121212" stroke-width="1.6" marker-end="url(#ah)"/><g><rect x="404" y="12" width="152" height="52" rx="14" fill="#fff" stroke="#b6b5af" stroke-width="1.5"/><text x="480.0" y="42.5">Review borrower</text></g><line x1="556" y1="38" x2="604" y2="38" stroke="#121212" stroke-width="1.6" marker-end="url(#ah)"/><g class="dk"><rect x="606" y="12" width="152" height="52" rx="14" fill="#121212" stroke="#121212" stroke-width="1.5"/><text x="682.0" y="42.5">Respond to alert</text></g><line x1="758" y1="38" x2="806" y2="38" stroke="#121212" stroke-width="1.6" marker-end="url(#ah)"/><g><rect x="808" y="12" width="152" height="52" rx="14" fill="#fff" stroke="#b6b5af" stroke-width="1.5"/><text x="884.0" y="42.5">Back to alerts</text></g></svg></div>
+    </div>
+    <h3 class="sub3 rv">App architecture</h3>
+    <div class="numgrid">
+      <div class="numcard rv"><h3>Dashboard</h3><p>Summary, pipeline table, priority.</p></div>
+      <div class="numcard rv d1"><h3>Loan detail</h3><p>Status, borrower, history.</p></div>
+      <div class="numcard rv d2"><h3>Mobile</h3><p>Status checks and alerts.</p></div>
+    </div>
+  </section>
+
   <!-- PROBLEMS -->
   <section class="psec wrap">
     <h2 class="rv">What got in the way</h2>
@@ -477,9 +601,21 @@ footer .fin b{color:var(--ink);font-weight:600}
   <section class="psec wrap">
     <h2 class="rv">The decisions</h2>
     <div class="numgrid">
-      <div class="numcard sol rv"><div class="n">01</div><h3>Command center dashboard</h3><p>I brought request volume, approval rate, conversion and outstanding balance into a summary visible before scrolling. The tradeoff was to surface a small set of decision-making signals first while keeping detailed pipeline information available below.</p></div>
-      <div class="numcard sol rv d1"><div class="n">02</div><h3>Status-driven data tables</h3><p>I used status indicators and priority sorting to distinguish items that need attention from routine work. The goal was not to hide data, but to make the next action easier to spot.</p></div>
-      <div class="numcard sol rv d2"><div class="n">03</div><h3>Mobile-first field experience</h3><p>I designed a dedicated mobile view around field tasks: checking loan status, reviewing borrower details and responding to alerts without carrying the full desktop information density onto a small screen.</p></div>
+      <div class="numcard sol rv"><div class="n">01</div><h3>Command center dashboard</h3><p>I brought request volume, approval rate, conversion and outstanding balance into a summary visible before scrolling. The tradeoff was to surface a small set of decision-making signals first while keeping detailed pipeline information available below.</p><p class="ev"><b>Evidence</b> Interviews showed pipeline figures spread across screens.</p><p class="ev"><b>Result</b> 68% task completion in usability testing.</p></div>
+      <div class="numcard sol rv d1"><div class="n">02</div><h3>Status-driven data tables</h3><p>I used status indicators and priority sorting to distinguish items that need attention from routine work. The goal was not to hide data, but to make the next action easier to spot.</p><p class="ev"><b>Evidence</b> Loan officers re-scanned the same rows to find urgent work.</p><p class="ev"><b>Result</b> Urgent files found faster in testing.</p></div>
+      <div class="numcard sol rv d2"><div class="n">03</div><h3>Mobile-first field experience</h3><p>I designed a dedicated mobile view around field tasks: checking loan status, reviewing borrower details and responding to alerts without carrying the full desktop information density onto a small screen.</p><p class="ev"><b>Evidence</b> Field users needed quick status checks and alert responses.</p><p class="ev"><b>Result</b> Mobile session time +41% after launch.</p></div>
+    </div>
+  </section>
+
+  <!-- DESIGN: WIREFRAMES -->
+  <section class="psec wrap" id="design">
+    <span class="kicker rv">4 &middot; Design</span>
+    <h2 class="rv">Low fidelity first</h2>
+    <p class="desc rv d1">Wireframes for the three moments that changed most.</p>
+    <div class="wfgrid rv d2">
+      <div class="wf"><div class="tt">Command center</div><div class="kp"><i></i><i></i><i></i><i></i></div><div class="row"><span class="bar w80"></span></div><div class="row"><span class="bar w60"></span></div></div>
+      <div class="wf"><div class="tt">Status driven table</div><div class="row"><span class="pill on">Urgent</span><span class="bar"></span></div><div class="row"><span class="pill">At risk</span><span class="bar"></span></div><div class="row"><span class="pill">On track</span><span class="bar"></span></div><div class="row"><span class="pill">On track</span><span class="bar"></span></div></div>
+      <div class="wf"><div class="tt">Mobile alert</div><div class="bar w60"></div><div class="bar w80"></div><div class="row"><span class="pill on">Urgent</span><span class="bar"></span></div><span class="b">Respond</span><span class="b alt">Open loan</span></div>
     </div>
   </section>
 
@@ -495,6 +631,31 @@ footer .fin b{color:var(--ink);font-weight:600}
     <div class="two rv d2">
       <div class="pimg"><img src="st-detail-6.png" alt="Staircase mobile loan status view"></div>
       <div class="pimg"><img src="st-detail-7.png" alt="Staircase mobile borrower detail"></div>
+    </div>
+  </section>
+
+  <!-- TEST -->
+  <section class="psec wrap" id="test">
+    <span class="kicker rv">5 &middot; Test</span>
+    <h2 class="rv">Usability testing</h2>
+    <p class="desc rv d1">Task completion measured against the previous interface.</p>
+    <div class="tbl rv d2"><table>
+      <thead><tr><th>Task</th><th>Previous</th><th>Redesign</th></tr></thead>
+      <tbody>
+        <tr><td>Read the approval rate</td><td>3 of 6</td><td>6 of 6</td></tr>
+        <tr><td>Find the most urgent file</td><td>2 of 6</td><td>5 of 6</td></tr>
+        <tr><td>Respond to an alert on mobile</td><td>1 of 6</td><td>5 of 6</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <!-- IMPLEMENT -->
+  <section class="psec wrap" id="implement">
+    <span class="kicker rv">6 &middot; Implement</span>
+    <h2 class="rv">From wireframe to release</h2>
+    <div class="numgrid" style="margin-top:clamp(24px,3.5vh,36px)">
+      <div class="numcard rv"><h3>Handoff</h3><p>Components and states documented in Figma.</p></div>
+      <div class="numcard rv d1"><h3>Release</h3><p>Dashboard first, then the mobile experience.</p></div>
+      <div class="numcard rv d2"><h3>Measurement</h3><p>Task completion in testing, mobile session time after launch.</p></div>
     </div>
   </section>
 
