@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>moveBuddha · Mover Profile (Variant)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: shipped product, moveBuddha mover profile, Variant of the A/B test
+   IDEA: a working replica of the page tested on real phones
+   PICTURE: the profile itself, trust and price before the ask
+   COLOUR and TYPE: moveBuddha navy, action blue, Inter + Merriweather
+   LAYOUT: mobile single column + sticky quote bar; desktop 650 main + 384 sticky price box in a 1120 container */
+:root{color-scheme:light;--navy:#121964;--hdr:#1a3bc1;--blue:#0076d1;--blue-d:#0062ad;--blue-dd:#00528f;--ink:#1d1f20;--mut:#6d655f;--line:#dddddd;--soft:#f5f5f5;--star:#f15a24;--ok:#008000;--bad:#d20000;--r:8px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:clip}
+a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}
+.u{text-decoration:underline;text-underline-offset:3px}
+.lnk{background:none;border:0;padding:0;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.lnk:hover,a.u:hover{color:var(--blue)}
+.serif{font-family:Merriweather,Georgia,serif}
+.wrap{max-width:1152px;margin:0 auto;padding:0 16px}
+h2{font-size:20px;line-height:1.3;font-weight:600;color:var(--navy);margin:0 0 20px}
+.ic{width:16px;height:16px;flex:none;vertical-align:middle}
+.info{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin:-4px 0;border:0;background:none;padding:0;border-radius:50%}
+.info:hover{color:var(--blue);background:#eef6fd}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.stars{color:var(--star);letter-spacing:1px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;border-radius:var(--r);font-weight:600;font-size:16px;border:1px solid var(--blue);text-decoration:none;width:100%;transition:background .15s,transform .1s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn.pri{background:var(--blue);color:#fff}.btn.pri:hover{background:var(--blue-d)}.btn.pri:active{background:var(--blue-dd)}
+.btn.sec{background:#fff;color:var(--blue)}.btn.sec:hover{background:#eef6fd}
+.btn.ghost{border-color:var(--navy);color:var(--navy);background:#fff;font-size:14px;min-height:40px}.btn.ghost:hover{background:#f1f2f9}
+.btn[disabled]{opacity:.6;pointer-events:none}
+.spin{width:18px;height:18px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+hr.sep{border:0;border-top:1px solid var(--line);margin:32px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.disc{display:block;width:100%;background:var(--navy);color:#fff;text-align:center;font-size:11px;padding:5px 0;border:0}
+.disc:hover{text-decoration:underline}
+.hdr{background:var(--hdr);color:#fff;position:relative;z-index:30}
+.hdr .wrap{display:flex;align-items:center;gap:32px;height:56px}
+.hdr nav{display:none;gap:4px;font-size:14px;height:100%}
+.dd{position:relative;display:flex;align-items:center}
+.dd>button,.dd>a{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;background:none;border:0;color:#fff;padding:0 12px;height:100%;text-decoration:none}
+.dd>button svg{transition:transform .2s}
+.dd .menu{position:absolute;top:100%;left:0;background:#fff;color:var(--ink);border-radius:var(--r);box-shadow:0 8px 24px rgba(0,0,0,.14);padding:8px;min-width:230px;opacity:0;visibility:hidden;transform:translateY(-4px);transition:.15s var(--ease)}
+.dd:hover .menu,.dd:focus-within .menu{opacity:1;visibility:visible;transform:none}
+.dd:hover>button svg,.dd:focus-within>button svg{transform:rotate(180deg)}
+.menu a{display:block;padding:10px 12px;border-radius:6px;text-decoration:none;font-size:14px}
+.menu a:hover{background:var(--soft);color:var(--blue)}
+.hdr .sp{flex:1}
+.hdr .adv{display:none;font-size:11px;background:none;border:0;color:#fff}
+.hb{background:none;border:0;color:#fff;width:44px;height:44px;display:grid;place-items:center;border-radius:var(--r)}
+.hb:hover{background:rgba(255,255,255,.12)}
+.crumbs{border-bottom:1px solid #e9e9e9}
+.crumbs .wrap{font-size:11px;padding-top:10px;padding-bottom:10px;color:var(--navy);display:flex;gap:8px;flex-wrap:wrap}
+.crumbs a{text-transform:uppercase}
+@media(min-width:900px){.disc{display:none}.hdr .wrap{height:64px}.hdr nav{display:flex}.hdr .adv{display:block}.mobi{display:none!important}}
+</style>
+<button class="disc" data-act="disclosure">Advertising disclosure</button>
+<header class="hdr"><div class="wrap">
+  <a href="#top" aria-label="moveBuddha home"><img src="assets/logo-light.png" alt="moveBuddha" width="118" height="16" style="display:block"></a>
+  <nav aria-label="Main">
+    <div class="dd"><a href="#top" data-act="toast" data-msg="Opens the moving cost calculator">moving cost calculator</a></div>
+    <div class="dd"><button aria-haspopup="true">moving companies <svg class="ic" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="menu"><a href="#top">Best local movers</a><a href="#top">Best long distance movers</a><a href="#top">Interstate movers</a><a href="#top">Movers by state</a></div></div>
+    <div class="dd"><button aria-haspopup="true">car shipping <svg class="ic" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="menu"><a href="#top">Car shipping cost calculator</a><a href="#top">Best car shipping companies</a><a href="#top">Open vs enclosed transport</a></div></div>
+    <div class="dd"><button aria-haspopup="true">about us <svg class="ic" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="menu"><a href="#top">Our team</a><a href="#top">How we rate movers</a><a href="#top">Contact us</a></div></div>
+  </nav>
+  <div class="sp"></div>
+  <button class="adv u" data-act="disclosure">Advertising Disclosure</button>
+  <button class="hb" data-act="search" aria-label="Search"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#fff" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <button class="hb mobi" data-act="menu" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div></header>
+<div class="crumbs"><div class="wrap"><a class="u" href="#top">Movers</a>·<a class="u" href="#top">Alabama</a>·<a class="u" href="#top">Huntsville, AL</a></div></div>
+
+<style>
+.grid{display:grid;gap:0 88px;padding-top:24px}
+.top{display:flex;gap:16px;align-items:center}
+.logo{width:64px;height:64px;border:1px solid var(--line);border-radius:var(--r);flex:none;background:#fff;overflow:hidden}
+.logo img{width:100%;height:100%;object-fit:contain;display:block}
+.name{font-size:24px;line-height:1.25;color:var(--navy);margin:0 0 6px}
+.rat{display:flex;align-items:center;gap:6px;font-size:14px;flex-wrap:wrap}
+.rat b{font-weight:600}.rat .mut{color:var(--mut)}
+.share{display:none;background:none;border:0;padding:8px 0;align-items:center;gap:8px;font-weight:600;font-size:16px;margin-left:auto;align-self:flex-start}
+.share:hover{color:var(--blue)}
+.scores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0 20px}
+.sc .lb{display:flex;align-items:center;gap:4px;font-size:12px}
+.sc .v{font-weight:600;font-size:14px;margin-top:4px}
+.bar{height:4px;background:#e2e2e2;border-radius:2px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--blue);width:0;transition:width .9s var(--ease)}
+.likes{display:grid;gap:10px;font-size:14px}
+.likes div{display:flex;gap:10px;align-items:center}
+.likes b{font-weight:600;width:34px}
+.box{display:grid;gap:10px;margin-top:24px}
+.pay{background:var(--soft);border-radius:var(--r);padding:14px 12px 16px;text-align:center;font-size:11px;font-weight:500;margin-top:6px}
+.pay img{display:block;margin:10px auto 0;width:100%;max-width:268px;height:auto}
+.checks{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px;font-size:12px}
+.checks li{display:flex;gap:8px;align-items:center}
+.price{display:none}
+.price .amt{font-size:20px;font-weight:600;line-height:1.3}
+.price .sub{font-size:12px;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+@media(min-width:900px){
+ .grid{grid-template-columns:minmax(0,650px) 384px;justify-content:space-between;padding-top:40px}
+ .head{grid-column:1/-1}
+ aside{grid-column:2;grid-row:2/span 2}
+ main>section{grid-column:1}
+ .box{position:sticky;top:24px;border:1px solid var(--line);border-radius:var(--r);padding:20px 13px 24px;box-shadow:0 8px 24px rgba(0,0,0,.08);margin-top:36px}
+ .price{display:block;padding:0 0 6px}
+ .logo{width:128px;height:128px}
+ .name{font-size:32px;margin:22px 0 10px}
+ .top{gap:24px;align-items:flex-start}
+ .share{display:flex;margin-top:22px}
+ .scores{gap:24px;margin:36px 0 36px}
+ .sc .lb{font-size:16px}.sc .row{display:flex;justify-content:space-between;align-items:center}
+ .sc .v{margin:0;font-size:16px}
+ .checks,.pay{margin-left:13px;margin-right:13px}
+}
+</style>
+<main class="wrap grid" id="top">
+  <div class="head">
+    <div class="top">
+      <div class="logo"><img src="assets/company.png" alt="Applewhite Movers logo"></div>
+      <div>
+        <h1 class="name serif">Applewhite Movers LLC</h1>
+        <div class="rat"><span class="stars">★</span><b>4.7</b><span class="mut">(28)</span>·<a class="u" href="#reviews" style="font-weight:500">View all reviews</a></div>
+      </div>
+      <button class="share u" data-act="share"><svg width="20" height="20" viewBox="0 0 16 16"><circle cx="12" cy="3.5" r="2" fill="none" stroke="currentColor"/><circle cx="4" cy="8" r="2" fill="none" stroke="currentColor"/><circle cx="12" cy="12.5" r="2" fill="none" stroke="currentColor"/><path d="M5.8 7l4.4-2.5M5.8 9l4.4 2.5" stroke="currentColor"/></svg>Share</button>
+    </div>
+  </div>
+
+  <section>
+    <div class="scores" id="scores"></div>
+    <div class="likes">
+      <div title="Share of reviews that mention this"><svg class="ic" viewBox="0 0 16 16"><path d="M5 7v7H2V7h3zm0 0l3-5c1.2 0 1.8.8 1.6 2L9 7h4c.9 0 1.5.8 1.3 1.6l-1.2 4.6c-.2.5-.6.8-1.1.8H5" fill="none" stroke="var(--ok)" stroke-width="1.3" stroke-linejoin="round"/></svg><b>37%</b><span>“Professional and polite staff”</span></div>
+      <div title="Share of reviews that mention this"><svg class="ic" viewBox="0 0 16 16"><path d="M5 9V2H2v7h3zm0 0l3 5c1.2 0 1.8-.8 1.6-2L9 9h4c.9 0 1.5-.8 1.3-1.6L13.1 2.8C12.9 2.3 12.5 2 12 2H5" fill="none" stroke="var(--bad)" stroke-width="1.3" stroke-linejoin="round"/></svg><b>18%</b><span>“Damage to items”</span></div>
+    </div>
+  </section>
+
+  <aside>
+    <div class="box" id="mainCta">
+      <div class="price"><div class="amt">$127</div><div class="sub">Average hourly rate in <button class="lnk" data-tip="rate" style="font-weight:500;font-size:12px">Alabama</button><button class="info" data-tip="rate" aria-label="About the average hourly rate"><svg class="ic" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor"/><path d="M8 7.2V11M8 5v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button></div></div>
+      <button class="btn pri" data-act="quote">Get a Quote</button>
+      <button class="btn sec" data-act="call"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" fill="currentColor"/></svg>Call: (256) 430-1198</button>
+      <div class="pay">Pay with any major credit card<img src="assets/cards.png" alt="Visa, Maestro, Mastercard, Diners, Discover, Amex" width="268" height="24"></div>
+      <ul class="checks"><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="var(--blue)" stroke-width="1.5"/></svg>No deposit required</li><li><svg class="ic" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="var(--blue)" stroke-width="1.5"/></svg>Special discounts and offers</li></ul>
+    </div>
+  </aside>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px;font-size:14px;margin-bottom:20px}
+.svc div{display:flex;gap:12px;align-items:center}
+.svc svg{width:22px;height:22px;flex:none}
+.svc .xs{display:none}.svc.open .xs{display:flex;animation:fi .25s var(--ease) both}
+@keyframes fi{from{opacity:0;transform:translateY(-4px)}}
+.hs{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:16px;margin:0 -16px;padding:0 16px 6px;scrollbar-width:none;overscroll-behavior-x:contain}
+.hs::-webkit-scrollbar{display:none}
+.hs>*{scroll-snap-align:start;flex:none}
+.ph button{border:0;padding:0;background:none;border-radius:var(--r);display:block}
+.ph img{width:175px;height:135px;object-fit:cover;border-radius:var(--r);border:1px solid #b6b2af;display:block;transition:filter .15s}
+.ph button:hover img{filter:brightness(.92)}
+.info-c{border:1px solid var(--line);border-radius:var(--r);padding:16px;width:175px;font-size:12px;background:#fff}
+.info-c .l{display:flex;align-items:center;gap:4px}
+.info-c b{display:block;font-size:14px;font-weight:600;margin-top:10px}
+.map{border-radius:var(--r);overflow:hidden;aspect-ratio:358/200;position:relative;display:block;border:0;padding:0;width:100%;background:#eee}
+.map img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s var(--ease)}
+.map:hover img{transform:scale(1.03)}
+.map span{position:absolute;right:10px;bottom:10px;background:#fff;border-radius:var(--r);padding:8px 12px;font-size:12px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.15);display:flex;gap:6px;align-items:center}
+.loc{display:flex;gap:12px;align-items:center;margin-top:16px;font-size:11px}
+.loc b{display:block;font-size:12px;font-weight:600}
+@media(min-width:900px){
+ .svc{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 16px}
+ .photos-sec{display:none}
+ .hs.ci{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0;padding:0;overflow:visible}
+ .info-c{width:auto}
+ .map{aspect-ratio:650/280}
+}
+</style>
+  <section>
+    <hr class="sep">
+    <h2>Services</h2>
+    <div class="svc" id="svc"></div>
+    <button class="lnk" id="svcBtn" aria-expanded="false" aria-controls="svc">Show more</button>
+
+    <div class="photos-sec">
+      <hr class="sep">
+      <h2>Photos</h2>
+      <div class="hs ph" id="ph"></div>
+      <button class="btn ghost" data-act="gallery" style="margin-top:24px">View all photos</button>
+    </div>
+
+    <hr class="sep">
+    <h2>Company Info</h2>
+    <div class="hs ci" id="ci"></div>
+
+    <hr class="sep">
+    <h2>Location</h2>
+    <button class="map" data-act="toast" data-msg="Opens directions in Google Maps"><img src="assets/map.jpg" alt="Map showing Applewhite Movers on Oakwood Rd NW, Huntsville"><span><svg class="ic" viewBox="0 0 16 16"><path d="M8 1l6 6-6 6-6-6z" fill="none" stroke="var(--blue)" stroke-width="1.4"/><path d="M6.5 8.5V7h3M8.5 5.5L10 7 8.5 8.5" fill="none" stroke="var(--blue)" stroke-width="1.2"/></svg>Get directions</span></button>
+    <div class="loc"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z" fill="var(--navy)"/></svg><div><b>Huntsville, AL · 1.99 mi</b>5640 Oakwood Road Northwest, AL 35806, US</div></div>
+  </section>
+</main>
+
+<style>
+.rev{background:var(--soft);margin-top:40px;padding:32px 0}
+.src{gap:8px}
+.src>button{background:#fff;border:1px solid var(--line);border-radius:var(--r);width:175px;height:86px;padding:14px 16px;position:relative;font-size:12px;text-align:left;transition:border-color .15s,box-shadow .15s}
+.src>button:hover{border-color:#b9b9b9;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.src>button.on{border:2px solid var(--blue);padding:13px 15px}
+.src img{height:24px;width:auto;display:block;margin-bottom:10px}
+.src .ext{position:absolute;right:10px;top:10px}
+.cards{margin-top:20px;gap:24px;padding-bottom:28px;margin-bottom:-8px}
+.rc{background:#fff;border-radius:var(--r);box-shadow:0 8px 24px rgba(0,0,0,.10);padding:22px 24px;width:300px}
+.rc h3{font-size:14px;font-weight:600;margin:0 0 6px}
+.rc .meta{font-size:11px;font-weight:600;display:flex;gap:6px;align-items:center}
+.rc p{margin:12px 0;font-size:13px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.rc.open p{-webkit-line-clamp:unset}
+.rc .lnk{font-size:13px}
+@media(min-width:900px){.rev{padding:48px 0 56px}.cards.hs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;margin:20px 0 0;padding:0 0 4px;gap:16px}.rc{width:auto}.rev .ghost{width:217px;min-height:50px}.src.hs{overflow:visible;margin:0;padding:0}}
+</style>
+<section class="rev" id="reviews"><div class="wrap">
+  <h2>Customer Reviews</h2>
+  <div class="hs src" role="tablist" aria-label="Review sources">
+    <button class="on" role="tab" aria-selected="true" data-src="mb"><img src="assets/mb-dark.png" alt="moveBuddha"><span class="stars">★</span> <b>4.7</b> <span style="color:var(--mut)">(28)</span></button>
+    <button role="tab" aria-selected="false" data-src="google"><img src="assets/google.png" alt="Google"><span class="stars">★</span> <b>4.6</b> <span style="color:var(--mut)">(115)</span><svg class="ext ic" viewBox="0 0 16 16"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4" fill="none" stroke="var(--navy)" stroke-width="1.4"/></svg></button>
+    <button role="tab" aria-selected="false" data-src="yelp"><img src="assets/yelp.png" alt="Yelp"><span class="stars">★</span> <b>4.3</b> <span style="color:var(--mut)">(13)</span><svg class="ext ic" viewBox="0 0 16 16"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4" fill="none" stroke="var(--navy)" stroke-width="1.4"/></svg></button>
+    <button role="tab" aria-selected="false" data-src="bbb"><img src="assets/bbb.png" alt="BBB Accredited Business"><b>A+ score</b><svg class="ext ic" viewBox="0 0 16 16"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4" fill="none" stroke="var(--navy)" stroke-width="1.4"/></svg></button>
+  </div>
+  <div class="hs cards" id="cards" role="tabpanel" aria-live="polite"></div>
+  <button class="btn ghost" id="allBtn" data-act="allreviews" style="margin-top:24px">Show all 28 reviews</button>
+</div></section>
+
+<style>
+.cmp{padding:32px 0 40px}
+.cl{display:grid;gap:16px}
+.cl>div{border:1px solid var(--line);border-radius:var(--r);padding:16px;min-height:72px;display:flex;align-items:center;gap:12px;transition:box-shadow .15s}
+.cl>div:hover{box-shadow:0 4px 14px rgba(0,0,0,.07)}
+.cl .n{flex:1}
+.cl .n b{display:block;font-size:14px;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cl .n span{font-size:12px}
+.cl .btn{width:113px;min-height:40px;font-size:14px;flex:none}
+.oos{margin-top:24px;background:rgba(0,118,209,.06);border-radius:var(--r);padding:20px;display:flex;align-items:center;gap:12px;border:0;width:100%;text-align:left;transition:background .15s}
+.oos:hover{background:rgba(0,118,209,.1)}
+.oos b{display:block;font-weight:600;font-size:16px;margin-bottom:6px}
+@media(min-width:900px){.cmp{padding:48px 0 80px}.cl{grid-template-columns:repeat(2,minmax(0,1fr))}.cl>div{min-height:98px;padding:16px 24px}.cl .btn{width:129px}.cl .n b{font-size:16px}}
+</style>
+<section class="cmp"><div class="wrap">
+  <h2>Compare with other Huntsville-area movers</h2>
+  <div class="cl" id="cl"></div>
+  <button class="oos" data-act="toast" data-msg="Opens: Best long distance movers in Alabama"><div style="flex:1"><b>Moving out of state?</b>Check out our list of the <span class="u" style="font-weight:600">best long distance movers in Alabama</span></div><svg class="ic" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+</div></section>
+
+<style>
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.10);padding:14px 16px calc(14px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:16px;transform:translateY(110%);transition:transform .25s var(--ease);z-index:20}
+.sticky.show{transform:none}
+.sticky .p{flex:1;font-size:11px;line-height:1.4}
+.sticky .p b{display:block;font-size:16px;font-weight:600}
+.sticky .btn{width:194px;flex:none;box-shadow:0 8px 16px rgba(0,118,209,.16)}
+@media(min-width:900px){.sticky{display:none}}
+.ov{position:fixed;inset:0;background:rgba(18,25,100,.35);display:none;align-items:flex-end;justify-content:center;z-index:50}
+.ov.on{display:flex;animation:fd .2s ease}
+@keyframes fd{from{opacity:0}}
+.dlg{background:#fff;width:100%;max-width:440px;border-radius:16px 16px 0 0;padding:20px 20px calc(24px + env(safe-area-inset-bottom));box-shadow:0 8px 30px rgba(0,0,0,.15);max-height:92vh;overflow:auto;animation:up .25s var(--ease)}
+.dlg.wide{max-width:960px}
+.dlg .grab{width:40px;height:4px;border-radius:2px;background:#ccc;margin:-6px auto 14px}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.dlg .hd{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.dlg h3{margin:0;font-size:18px;font-weight:600}
+.x{background:none;border:0;width:44px;height:44px;margin:-10px -12px -10px 0;display:grid;place-items:center;border-radius:50%;flex:none}
+.x:hover{background:var(--soft)}
+.dlg p{margin:0 0 18px;font-size:14px;line-height:1.65;color:#333}
+.dlg label{display:block;font-size:12px;font-weight:600;margin:0 0 6px}
+.dlg input,.dlg select{width:100%;font:inherit;font-size:16px;border:1px solid #c9c9c9;border-radius:var(--r);padding:10px 12px;background:#fff;transition:border-color .15s,box-shadow .15s}
+.dlg input:focus,.dlg select:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 3px rgba(0,118,209,.15)}
+.fld{margin-bottom:14px}
+.fld .err{display:none;color:var(--bad);font-size:12px;margin-top:4px}
+.fld.bad input{border-color:var(--bad)}.fld.bad .err{display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gap{display:grid;gap:10px}
+.ok{text-align:center;padding:8px 0}
+.ok .ck{width:56px;height:56px;border-radius:50%;background:#e6f4ea;display:grid;place-items:center;margin:0 auto 14px;animation:pop .35s var(--ease)}
+@keyframes pop{from{transform:scale(.5);opacity:0}}
+.steps{display:flex;gap:6px;margin:-2px 0 16px}.steps i{flex:1;height:4px;border-radius:2px;background:#e2e2e2}.steps i.on{background:var(--blue)}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.gal button{border:0;padding:0;background:none;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s var(--ease)}
+.gal button:hover img{transform:scale(1.04)}
+.gal button:first-child{grid-column:1/-1;aspect-ratio:16/9}
+.lbx{position:fixed;inset:0;background:#0d0f14;z-index:60;display:none;flex-direction:column;color:#fff}
+.lbx.on{display:flex;animation:fd .2s ease}
+.lbx .bar2{display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 16px;font-size:14px}
+.lbx .x{margin:0}.lbx .x path{stroke:#fff}.lbx .x:hover{background:rgba(255,255,255,.1)}
+.lbx .track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.lbx .track::-webkit-scrollbar{display:none}
+.lbx figure{flex:0 0 100%;scroll-snap-align:center;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 0 12px}
+.lbx figure img{max-width:100%;max-height:calc(100vh - 150px);object-fit:contain}
+.lbx figcaption{font-size:13px;opacity:.8;margin-top:12px;padding:0 16px;text-align:center}
+.lbx .nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);display:none;place-items:center}
+.lbx .nav:hover{background:rgba(255,255,255,.25)}
+.lbx .thumbs{display:flex;gap:6px;overflow-x:auto;padding:10px 16px 16px;justify-content:flex-start;scrollbar-width:none}
+.lbx .thumbs button{border:2px solid transparent;padding:0;background:none;border-radius:6px;flex:none;opacity:.55}
+.lbx .thumbs button.on{border-color:#fff;opacity:1}
+.lbx .thumbs img{width:56px;height:42px;object-fit:cover;border-radius:4px;display:block}
+.srcnote{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:18px;font-size:12px;color:var(--mut)}
+.srcnote[hidden]{display:none}
+.srcnote .sample{background:#fff;border:1px dashed #c7c7c7;border-radius:999px;padding:2px 10px;font-size:11px}
+.cards.swap{animation:fi .25s var(--ease)}
+.g-card,.y-card,.b-card{background:#fff;border-radius:var(--r);padding:20px;width:300px;box-shadow:0 8px 24px rgba(0,0,0,.10);font-family:Roboto,Arial,sans-serif}
+.g-card .who,.y-card .who{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:500;font-size:16px;flex:none}
+.y-card .av{border-radius:6px}
+.who b{display:block;font-size:14px;font-weight:500;color:#202124}
+.who small{font-size:12px;color:#70757a}
+.g-st{color:#fbbc04;letter-spacing:1px;font-size:14px}
+.g-meta{display:flex;gap:8px;align-items:center;font-size:12px;color:#70757a;margin-bottom:8px}
+.g-card p,.y-card p,.b-card p{font-size:13px;line-height:1.55;color:#3c4043;margin:0 0 10px;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.owner{background:#f1f3f4;border-radius:6px;padding:10px 12px;font-size:12px;color:#3c4043}
+.owner b{display:block;font-weight:500;margin-bottom:2px;color:#202124}
+.g-act{display:flex;gap:16px;font-size:12px;color:#70757a;margin-top:10px}
+.y-st{display:inline-flex;gap:2px;vertical-align:middle}
+.y-st i{width:16px;height:16px;border-radius:3px;background:#e0e0e0;display:grid;place-items:center;color:#fff;font-size:11px;font-style:normal}
+.y-meta{display:flex;gap:8px;align-items:center;font-size:12px;color:#6e7072;margin-bottom:8px}
+.y-card .who small{color:#6e7072}
+.y-re{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.y-re span{border:1px solid #d3d3d3;border-radius:4px;padding:3px 8px;font-size:11px;color:#2d2e2f}
+.b-card{font-family:Arial,sans-serif}
+.b-sum{width:300px;border-radius:var(--r);background:#015a75;color:#fff;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;font-family:Arial,sans-serif}
+.b-sum .big{font-size:56px;font-weight:700;line-height:1}
+.b-sum dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:0;font-size:12px}
+.b-sum dt{opacity:.75}.b-sum dd{margin:0;font-weight:700}
+.b-st{color:#015a75;letter-spacing:1px}
+.b-card h4{margin:0 0 4px;font-size:14px;color:#202124}
+.b-card .d{font-size:12px;color:#5f6368;margin-bottom:8px}
+.b-tag{display:inline-block;font-size:11px;background:#e7f3f6;color:#015a75;border-radius:4px;padding:2px 8px;margin-bottom:8px}
+@media(min-width:900px){.cards.hs>.g-card,.cards.hs>.y-card,.cards.hs>.b-card,.cards.hs>.b-sum{width:auto}}
+.vc{border-radius:14px;overflow:hidden;background:#f2f2f7;font-family:-apple-system,system-ui,sans-serif;margin:-4px 0 4px}
+.vc .bar3{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#f9f9fb;border-bottom:1px solid #e2e2e6;font-size:15px}
+.vc .bar3 button{background:none;border:0;color:#007aff;font-size:15px;padding:4px 2px;min-height:36px}
+.vc .bar3 button.dn{font-weight:600}
+.vc .hero{text-align:center;padding:18px 12px 12px}
+.vc .ph2{width:72px;height:72px;border-radius:50%;margin:0 auto 8px;background:#fff;overflow:hidden;border:1px solid #ddd}
+.vc .ph2 img{width:100%;height:100%;object-fit:contain}
+.vc .hero b{display:block;font-size:20px;font-weight:600}
+.vc .hero span{font-size:13px;color:#8e8e93}
+.vc .grp{background:#fff;border-radius:10px;margin:0 12px 12px;padding:0 14px}
+.vc .grp div{padding:10px 0;border-bottom:1px solid #ececf0;font-size:15px}
+.vc .grp div:last-child{border-bottom:0}
+.vc .grp small{display:block;font-size:12px;color:#8e8e93;margin-bottom:2px}
+.vc .grp a,.vc .grp .lk{color:#007aff;text-decoration:none}
+.callno{font-size:28px;font-weight:600;color:var(--navy);text-align:center;margin:4px 0 6px;letter-spacing:.5px}
+.rc .resp{background:var(--soft);border-radius:var(--r);padding:10px 12px;font-size:12px;line-height:1.5;margin:-2px 0 12px}
+.rc .resp b{display:block;font-weight:600;margin-bottom:2px;color:var(--navy)}
+.bsum .grade{font-size:48px;font-weight:700;color:var(--navy);line-height:1.1;margin:6px 0 14px}
+.bsum dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0;font-size:13px}
+.bsum dt{color:var(--mut)}.bsum dd{margin:0;font-weight:600}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:#1d1f20;color:#fff;padding:12px 16px;border-radius:var(--r);font-size:13px;opacity:0;pointer-events:none;transition:.25s var(--ease);z-index:70;max-width:calc(100vw - 32px);display:flex;gap:8px;align-items:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.pop{position:absolute;z-index:45;width:320px;background:#fff;border-radius:var(--r);box-shadow:0 8px 32px rgba(0,0,0,.16);padding:20px;display:none;animation:fi .18s var(--ease)}
+.pop.on{display:block}
+.pop h3{margin:0;font-size:16px;font-weight:600}
+.pop p{margin:10px 0 0;font-size:13px;line-height:1.6}
+.pop .btn{margin-top:16px}
+.drawer{position:fixed;inset:0 0 0 auto;width:min(320px,86vw);background:#fff;z-index:55;transform:translateX(100%);transition:transform .25s var(--ease);padding:12px 16px;box-shadow:-8px 0 30px rgba(0,0,0,.15)}
+.drawer.on{transform:none}
+.drawer a{display:flex;justify-content:space-between;padding:14px 4px;border-bottom:1px solid #eee;text-decoration:none;font-size:15px}
+.revlist .rc{width:auto;box-shadow:none;border:1px solid var(--line);margin-bottom:12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:13px;min-height:36px}
+.chips button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.note{font-size:12px;color:var(--mut);background:var(--soft);border-radius:var(--r);padding:10px 12px}
+.specbtn{position:fixed;left:12px;bottom:12px;z-index:25;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:12px;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.12);display:flex;gap:6px;align-items:center}
+.sticky.show~.specbtn{bottom:90px}
+.spec table{width:100%;border-collapse:collapse;font-size:12.5px}
+.spec td,.spec th{border-bottom:1px solid #eee;padding:8px 6px;text-align:left;vertical-align:top}
+.spec th{font-size:11px;color:var(--mut);font-weight:600}
+.spec h4{margin:18px 0 6px;font-size:13px;color:var(--navy)}
+@media(min-width:600px){.ov{align-items:center;padding:24px}.dlg{border-radius:12px}.dlg .grab{display:none}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.toast{bottom:32px}}
+@media(min-width:900px){.lbx .nav{display:grid}}
+</style>
+<div class="sticky mobi" id="sticky" aria-hidden="true">
+  <div class="p"><b>$127</b>Average hourly rate in<br><button class="lnk" data-tip="rate" style="font-weight:500;font-size:11px">Alabama</button> <button class="info" data-tip="rate" aria-label="About the average hourly rate"><svg class="ic" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor"/><path d="M8 7.2V11M8 5v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button></div>
+  <button class="btn pri" data-act="quote" tabindex="-1">Get a Quote</button>
+</div>
+<button class="specbtn" data-act="spec"><svg class="ic" viewBox="0 0 16 16"><rect x="2.5" y="1.5" width="11" height="13" rx="1.5" fill="none" stroke="currentColor"/><path d="M5 5h6M5 8h6M5 11h4" stroke="currentColor"/></svg>Design notes</button>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="dlg" id="dlg"></div></div>
+<div class="pop" id="pop" role="dialog" aria-labelledby="popT"></div>
+<div class="lbx" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"></div>
+<nav class="drawer" id="drawer" aria-label="Mobile menu"></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const IS=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const infoB=(k,l)=>`<button class="info" data-tip="${k}" aria-label="About ${l}"><svg class="ic" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor"/><path d="M8 7.2V11M8 5v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>`;
+const X='<button class="x" data-act="close" aria-label="Close"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15" stroke="#1d1f20" stroke-width="2" stroke-linecap="round"/></svg></button>';
+const isDesk=()=>matchMedia('(min-width:900px)').matches;
+
+/* data */
+const scores=[['Efficiency',4.9],['Pricing',4.5],['Reliability',4.7]];
+const svc=[['Local Moves','<path d="M12 21s-6-5.6-6-11a6 6 0 0112 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>'],['Intrastate moves','<path d="M7 4L4 20M17 4l3 16M12 5v2M12 10v2M12 15v2"/>'],['Interstate moves','<circle cx="12" cy="9" r="4"/><path d="M12 13v8M8 21h8"/>'],['Full-service packing','<rect x="4" y="6" width="16" height="13" rx="2"/><path d="M4 10h16M9 3h6v3H9z"/>'],['Office moves','<rect x="5" y="3" width="14" height="18"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/>'],['Custom crating','<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>'],
+ ['Loading & unloading','<path d="M3 17h13V7H3zM16 10h3l2 3v4h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/>'],['Short-term storage','<path d="M3 9l9-5 9 5v11H3z"/><path d="M8 20v-6h8v6"/>'],['Piano moving','<rect x="3" y="6" width="18" height="10" rx="1"/><path d="M7 6v6M11 6v6M15 6v6M5 16v3M19 16v3"/>'],['Furniture assembly','<path d="M14 7l3-3 3 3-3 3zM14 7l-9 9v3h3l9-9"/>'],['Senior moves','<circle cx="12" cy="6" r="2.5"/><path d="M12 9v6l-3 6M12 15l3 6M8 12h8"/>'],['Packing supplies','<path d="M4 8l8-4 8 4-8 4zM4 8v8l8 4 8-4V8M12 12v8"/>']];
+const ci=[['Years in Business','13'],['Dot #','2172780'],['FMCSA Rating','None','fmcsa'],['Number of drivers','1'],['Number of trucks','1'],['Miles Driven','25,000']];
+const photos=[['photo1','Crew carrying a headboard up the stairs'],['photo2','Moving a large wardrobe through a hallway'],['photo3','The Applewhite Movers team'],['photo2','Protecting walls while carrying furniture'],['photo3','Crew before a local move in Huntsville'],['photo1','Careful handling on stairs'],['photo3','Team photo at the office'],['photo1','Stair carry with two movers'],['photo2','Coordinated lift of a large item']];
+const revs=[['Scott Chapman','January 2025',5,'Highly recommend Applewhite Movers; each person we dealt with was professional, courteous, and efficient. All our furniture and especially our valuable breakables were packed with extreme care and arrived in perfect condition. A thank you to Claudia for setting everything up and packing our kitchen. And finally huge appreciation for Tyree and Cord for working from 8am to 9pm to get us moved. Obviously we will use Applewhite for our next move.'],['Jordan Strong','October 2024',5,'“I will highly recommend Applewhite Movers to anyone in this area. From the phone rep with Claudia and to the movers with Nado and his crew (I forgot the other two movers name) everything was professional and fast! Nothing was a hassle and smooth process with moving out. Thanks again Applewhite!”'],['Marshae Scott','July 2024',5,'After my recent experience, I\'m convinced there isn\'t a better moving service in Huntsville. Applewhite came into my apartment and started moving stuff so fast, I couldn\'t keep up. I had wrapped some of my furniture on my own, but they also wrapped some and double/triple checked to ensure everything would make it safely and in tact to the next location. They came earlier than their estimated time which was not expected but great nonetheless!']];
+const cmp=[['This Side Up Moving & Storage','4.7','103'],['Two Men and a Truck','4.7','27'],['Motivated Movers, Inc.','4.7','15'],['Black Tie Moving','4.4','125']];
+const tips={
+ efficiency:['Efficiency','MoveBuddha measures how quickly and effectively a moving service completes a job relative to its size. It’s calculated based on estimated time, crew size, and move volume, helping you compare options more accurately.'],
+ pricing:['Pricing','MoveBuddha shows the estimated cost of a moving service based on factors like distance, move size, and the chosen company. It helps you compare options and find the best value for your budget.'],
+ reliability:['Reliability','MoveBuddha measures a moving company\'s trustworthiness and consistency, based on customer reviews, service history, and on-time performance. It helps you choose a dependable service for your move.'],
+ fmcsa:['FMCSA Rating','The safety rating assigned to the carrier by the Federal Motor Carrier Safety Administration (FMCSA).'],
+ rate:['Avg. hourly rate in Alabama','You could pay more or less with Applewhite Movers LLC depending on the specific details of your move. For an estimate of your move costs you can use our <a class="u" href="#top" style="font-weight:600">Moving Cost Calculator</a>',1]
+};
+
+/* render */
+$('#scores').innerHTML=scores.map(([l,v])=>`<div class="sc"><div class="row"><span class="lb">${l} ${infoB(l.toLowerCase(),l)}</span><span class="v">${v}</span></div><div class="bar" role="meter" aria-valuemin="0" aria-valuemax="5" aria-valuenow="${v}" aria-label="${l} ${v} of 5"><i data-w="${v/5*100}"></i></div></div>`).join('');
+$('#svc').innerHTML=svc.map(([n,d],i)=>`<div class="${i>5?'xs':''}">${IS(d)}<span>${n}</span></div>`).join('');
+$('#ci').innerHTML=ci.map(([l,v,t])=>`<div class="info-c"><span class="l">${l}${t?' '+infoB(t,l):''}</span><b>${v}</b></div>`).join('');
+$('#ph').innerHTML=photos.slice(0,3).map(([f,a],i)=>`<button data-photo="${i}" aria-label="Open photo: ${esc(a)}"><img src="assets/${f}.jpg" alt="${esc(a)}"></button>`).join('');
+const card=([n,d,s,t])=>`<article class="rc"><h3>${n}</h3><div class="meta"><span class="stars" aria-label="${s} out of 5 stars">${'★'.repeat(s)}</span>·<span>${d}</span></div><p>${t}</p><button class="lnk" data-act="more" aria-expanded="false">Show more</button></article>`;
+$('#cards').innerHTML=revs.map(card).join('');
+$('#cl').innerHTML=cmp.map(([n,r,c])=>`<div><div class="n"><b class="serif">${esc(n)}</b><span><span class="stars">★</span> <strong style="font-weight:600">${r}</strong> <span style="color:var(--mut)">(${c})</span></span></div><button class="btn pri" data-act="quote" data-mover="${esc(n)}">Get a Quote</button></div>`).join('');
+
+
+const SRC={
+ google:{n:'Google',count:115,url:'Google',reviews:[
+  ['Denise R.','Local Guide · 31 reviews',5,'2 weeks ago','Called on a Tuesday and they had a crew at my place Thursday morning. Three guys, very careful with my grandmother’s china cabinet, and they wrapped everything without me asking. Price came in right around the estimate.','Thank you Denise! We’re glad the cabinet made it safe. Enjoy the new home!','#1a73e8',14],
+  ['Marcus T.','8 reviews',4,'a month ago','Good crew and fair price. They showed up about 45 minutes late because the previous job ran long, but they called ahead to let me know. Everything arrived in one piece.',null,'#e8710a',3],
+  ['Priya S.','Local Guide · 57 reviews',5,'3 months ago','Second time using Applewhite. Packing service is worth it if you’re short on time, they did a 2 bedroom kitchen in under two hours. Would hire again.','We appreciate you coming back, Priya!','#188038',9]]},
+ yelp:{n:'Yelp',count:13,reviews:[
+  ['Kevin L.','Huntsville, AL · 22 reviews',4,'Oct 12, 2025','Booked a last-minute local move. The team was friendly and quick, though one end table got a small scratch. They offered to cover the touch-up without me having to push for it.',['Helpful 4','Thanks 1','Love this 2']],
+  ['Ashley M.','Madison, AL · 7 reviews',5,'Aug 3, 2025','Moved from an apartment on the third floor with no elevator. These guys didn’t complain once. Clear pricing, no surprise fees at the end.',['Helpful 6','Thanks 2','Love this 3']],
+  ['Robert H.','Huntsville, AL · 41 reviews',3,'May 19, 2025','The move itself went fine, but it took a couple of calls to get a confirmed arrival window. Once they were here they worked hard.',['Helpful 2','Thanks 0','Oh no 1']]]},
+ bbb:{n:'BBB',count:6,reviews:[
+  ['Lisa W.','Nov 2025',5,'Very professional from the first call to the last box. The crew lead walked through the house with me before starting so nothing was missed.'],
+  ['James P.','Jun 2025',4,'Reasonable rates and good communication. Paperwork was clear and they explained the hourly billing upfront.'],['Tanya B.','Mar 2025',5,'They moved my mother out of her house of thirty years and treated every box like it mattered. Patient, kind and on time. I would not call anyone else.']]}
+};
+const mon={google:['November 2025','October 2025','August 2025'],yelp:['October 2025','August 2025','May 2025'],bbb:['November 2025','June 2025','March 2025']};
+const srcCard=(src,i,n,st,t)=>`<article class="rc"><h3>${n}</h3><div class="meta"><span class="stars" aria-label="${st} out of 5 stars">${'★'.repeat(st)}<span style="color:#d9d9d9">${'★'.repeat(5-st)}</span></span>·<span>${mon[src][i]}</span></div><p>${t}</p><button class="lnk" data-act="more" aria-expanded="false">Show more</button></article>`;
+function fitMore(){requestAnimationFrame(()=>document.querySelectorAll('#cards .rc').forEach(c=>{const p=c.querySelector('p'),b=c.querySelector('[data-act=more]');if(p&&b)b.hidden=!c.classList.contains('open')&&p.scrollHeight<=p.clientHeight+1;}));}
+addEventListener('resize',fitMore);
+let curSrc='mb';
+function showSrc(src){curSrc=src;document.querySelectorAll('.src [data-src]').forEach(b=>{const on=b.dataset.src===src;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);});
+ const c=$('#cards'),btn=$('#allBtn');c.classList.remove('swap');void c.offsetWidth;c.classList.add('swap');
+ if(src==='mb'){c.innerHTML=revs.map(card).join('');btn.textContent='Show all 28 reviews';btn.dataset.act='allreviews';delete btn.dataset.msg;fitMore();return;}
+ const S=SRC[src];
+ c.innerHTML=S.reviews.map((r,i)=>srcCard(src,i,r[0],r[2],src==='bbb'?r[3]:r[4])).join('');
+ btn.innerHTML=`Read all ${S.count} on ${S.n} <svg class="ic" viewBox="0 0 16 16"><path d="M9 2h5v5M14 2L7 9M12 10v4H2V4h4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>`;btn.dataset.act='toast';btn.dataset.msg=`Opens ${S.n} in a new tab`;
+ c.scrollLeft=0;fitMore();}
+
+fitMore();document.fonts&&document.fonts.ready.then(fitMore);
+/* score bars animate in */
+const bio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('i').forEach(i=>i.style.width=i.dataset.w+'%');bio.disconnect();}}),{threshold:.4});
+bio.observe($('#scores'));
+
+/* services toggle */
+$('#svcBtn').addEventListener('click',e=>{const s=$('#svc');const o=s.classList.toggle('open');e.currentTarget.textContent=o?'Show less':'Show more';e.currentTarget.setAttribute('aria-expanded',o);if(!o)s.scrollIntoView({block:'nearest',behavior:'smooth'});});
+
+/* toast */
+let tt;function toast(m){const t=$('#toast');t.innerHTML=`<svg class="ic" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#7ee08a" stroke-width="1.8"/></svg>${esc(m)}`;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2400);}
+
+/* modal */
+const ov=$('#ov'),dlg=$('#dlg');let last=null;
+function open(html,wide){closePop();last=document.activeElement;dlg.className='dlg'+(wide?' wide':'');dlg.innerHTML='<div class="grab"></div>'+html;ov.classList.add('on');document.body.style.overflow='hidden';setTimeout(()=>{const f=dlg.querySelector('input,select,.btn,.chips button')||dlg.querySelector('button');f&&f.focus();},30);}
+function close(){ov.classList.remove('on');document.body.style.overflow='';last&&last.focus&&last.focus();}
+ov.addEventListener('click',e=>{if(e.target===ov)close();});
+/* swipe down to close the sheet on mobile */
+let sy=null;dlg.addEventListener('touchstart',e=>{if(dlg.scrollTop<=0)sy=e.touches[0].clientY;},{passive:true});
+dlg.addEventListener('touchmove',e=>{if(sy===null)return;const dy=e.touches[0].clientY-sy;if(dy>0)dlg.style.transform=`translateY(${dy}px)`;},{passive:true});
+dlg.addEventListener('touchend',e=>{if(sy===null)return;const dy=e.changedTouches[0].clientY-sy;dlg.style.transform='';sy=null;if(dy>110)close();});
+
+/* tooltip: popover on desktop, sheet on mobile */
+const pop=$('#pop');let popFor=null;
+function closePop(){pop.classList.remove('on');popFor=null;}
+function tip(k,btn){const [h,b,q]=tips[k];const body=`<div class="hd" style="display:flex;justify-content:space-between;align-items:center;gap:12px"><h3 id="${isDesk()?'popT':'dlgT'}">${h}</h3>${X}</div><p>${b}</p>${q?'<button class="btn pri" data-act="quote">Get a Quote</button>':''}`;
+ if(!isDesk()){open(body);return;}
+ if(popFor===btn){closePop();return;}
+ pop.innerHTML=body;pop.classList.add('on');popFor=btn;const r=btn.getBoundingClientRect();let x=r.left+scrollX+r.width/2-160;x=Math.max(16,Math.min(x,document.documentElement.clientWidth-336));pop.style.left=x+'px';pop.style.top=(r.bottom+scrollY+10)+'px';pop.querySelector('.x').focus();}
+document.addEventListener('click',e=>{if(pop.classList.contains('on')&&!pop.contains(e.target)&&!e.target.closest('[data-tip]'))closePop();});
+
+/* quote flow: 2 steps, validation, loading, success */
+const Q={zf:'35806',zt:'',md:'',sz:'2 bedrooms',em:'',ph:''};
+function quote(mover){mover=mover||'Applewhite Movers LLC';step1();
+ function step1(){open(`<div class="hd"><h3 id="dlgT">Get a free quote</h3>${X}</div><div class="steps"><i class="on"></i><i></i></div><p style="margin-bottom:16px">${esc(mover)} · No deposit required</p><form id="f1" novalidate><div class="row2"><div class="fld"><label for="zf">Moving from (ZIP)</label><input id="zf" inputmode="numeric" maxlength="5" value="${Q.zf}"><div class="err">Enter a 5-digit ZIP</div></div><div class="fld"><label for="zt">Moving to (ZIP)</label><input id="zt" inputmode="numeric" maxlength="5" placeholder="35801" value="${Q.zt}"><div class="err">Enter a 5-digit ZIP</div></div></div><div class="fld"><label for="md">Move date</label><input id="md" type="date" value="${Q.md}"><div class="err">Pick a date from today on</div></div><div class="fld"><label for="sz">Move size</label><select id="sz">${['Studio','1 bedroom','2 bedrooms','3 bedrooms','4+ bedrooms'].map(o=>`<option${o===Q.sz?' selected':''}>${o}</option>`).join('')}</select></div><button class="btn pri" type="submit">Continue</button></form>`);
+  const md=$('#md');const t=new Date();md.min=`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`;
+  $('#f1').addEventListener('submit',e=>{e.preventDefault();let ok=true;const chk=(id,f)=>{const el=$('#'+id),good=f(el.value);el.closest('.fld').classList.toggle('bad',!good);el.setAttribute('aria-invalid',!good);if(!good&&ok){el.focus();ok=false;}};
+   chk('zf',v=>/^\d{5}$/.test(v));chk('zt',v=>/^\d{5}$/.test(v));chk('md',v=>v&&v>=md.min);
+   ['zf','zt','md','sz'].forEach(k=>Q[k]=$('#'+k).value);if(ok)step2();});}
+ function step2(){open(`<div class="hd"><h3 id="dlgT">Where should we send it?</h3>${X}</div><div class="steps"><i class="on"></i><i class="on"></i></div><p style="margin-bottom:16px">${esc(Q.sz)} · ${esc(Q.zf)} → ${esc(Q.zt)}</p><form id="f2" novalidate><div class="fld"><label for="em">Email</label><input id="em" type="email" autocomplete="email" placeholder="you@email.com" value="${esc(Q.em)}"><div class="err">Enter a valid email</div></div><div class="fld"><label for="pn">Phone (optional)</label><input id="pn" type="tel" autocomplete="tel" placeholder="(256) 555-0100" value="${esc(Q.ph)}"></div><div class="gap"><button class="btn pri" type="submit" id="sb">Request my quote</button><button class="btn sec" type="button" id="bk">Back</button></div></form>`);
+  $('#bk').addEventListener('click',()=>{Q.em=$('#em').value;step1();});
+  $('#f2').addEventListener('submit',e=>{e.preventDefault();const em=$('#em');Q.em=em.value;Q.ph=$('#pn').value;const good=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value);em.closest('.fld').classList.toggle('bad',!good);if(!good){em.focus();return;}
+   const b=$('#sb');b.disabled=true;b.innerHTML='<span class="spin"></span>Sending';setTimeout(done,1100);});}
+ function done(){dlg.innerHTML=`<div class="hd"><span></span>${X}</div><div class="ok"><div class="ck"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#008000" stroke-width="2.4"/></svg></div><h3 id="dlgT" style="margin-bottom:8px">Quote requested</h3><p>${esc(mover)} usually replies within one business day. We sent a copy to ${esc(Q.em)}.<br><span class="note" style="display:inline-block;margin-top:10px">Prototype: nothing was sent.</span></p><div class="gap">${isDesk()||saved?'':'<button class="btn sec" data-act="savecontact">Save their contact</button>'}<button class="btn pri" data-act="close">Done</button></div></div>`;dlg.querySelector('.btn').focus();}
+}
+
+/* call flow with save contact */
+let saved=false;
+const phoneIc='<svg width="16" height="16" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" fill="currentColor"/></svg>';
+function call(){
+ if(isDesk()){open(`<div class="hd"><h3 id="dlgT">Call Applewhite Movers</h3>${X}</div><div class="callno">(256) 430-1198</div><p style="text-align:center;font-size:13px;color:var(--mut)">Mon to Sat, 8am to 6pm CT · Mention moveBuddha for special offers</p><div class="gap"><button class="btn sec" id="cp">Copy number</button><button class="btn pri" data-act="quote">Prefer email? Get a Quote</button></div>`);
+  $('#cp').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('(256) 430-1198');}catch(_){}e.currentTarget.textContent='✓ Copied';toast('Number copied');});return;}
+ open(`<div class="hd"><h3 id="dlgT">Call Applewhite Movers</h3>${X}</div><p>Save their contact first, so you’ll recognize them when they call back with your quote.</p><div class="gap"><button class="btn sec" id="sv"${saved?' disabled':''}>${saved?'✓ Contact saved':'<svg width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>Save contact'}</button><a class="btn pri" href="tel:+12564301198" id="cn">${phoneIc}Call (256) 430-1198</a></div><p style="margin:14px 0 0;font-size:12px;color:var(--mut);text-align:center">Mon to Sat, 8am to 6pm CT</p>`);
+ $('#sv').addEventListener('click',()=>vcard(call));}
+/* mobile only: simulates the phone opening the downloaded .vcf in Contacts */
+function vcard(back){open(`<div class="vc" role="group" aria-label="New contact preview"><div class="bar3"><button id="vcC">Cancel</button><span style="font-weight:600">New Contact</span><button class="dn" id="vcD">Done</button></div><div class="hero"><div class="ph2"><img src="assets/company.png" alt=""></div><b>Applewhite Movers LLC</b><span>Moving company · from moveBuddha</span></div><div class="grp"><div><small>mobile</small><span class="lk">(256) 430-1198</span></div></div><div class="grp"><div><small>work</small>5640 Oakwood Road Northwest<br>Huntsville, AL 35806</div></div><div class="grp"><div><small>homepage</small><span class="lk">movebuddha.com/applewhite-movers</span></div><div><small>notes</small>Quote requested via moveBuddha · Avg. $127/h in Alabama</div></div></div><p class="note" style="margin:10px 0 0">Prototype: on a real phone this is the Contacts preview that opens from the downloaded .vcf.</p>`);
+ $('#vcC').addEventListener('click',()=>back());
+ $('#vcD').addEventListener('click',()=>{saved=true;back();toast('Applewhite Movers saved to Contacts');});
+ $('#vcD').focus();}
+
+/* gallery + lightbox */
+function gallery(){open(`<div class="hd"><h3 id="dlgT">Photos · ${photos.length}</h3>${X}</div><div class="gal">${photos.map(([f,a],i)=>`<button data-photo="${i}" aria-label="Open photo ${i+1}: ${esc(a)}"><img src="assets/${f}.jpg" alt="${esc(a)}" loading="lazy"></button>`).join('')}</div>`,true);}
+const lb=$('#lb');let li=0,lbLast=null;
+function lightbox(i){lbLast=document.activeElement;li=i;lb.innerHTML=`<div class="bar2"><span id="cnt" aria-live="polite"></span><button class="x" data-act="lbclose" aria-label="Close photo viewer"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15" stroke-width="2" stroke-linecap="round"/></svg></button></div><div class="track" id="trk">${photos.map(([f,a])=>`<figure><img src="assets/${f}.jpg" alt="${esc(a)}"><figcaption>${esc(a)}</figcaption></figure>`).join('')}</div><button class="nav" style="left:16px" data-act="prev" aria-label="Previous photo"><svg width="20" height="20" viewBox="0 0 16 16"><path d="M10 3L5 8l5 5" fill="none" stroke="#fff" stroke-width="1.8"/></svg></button><button class="nav" style="right:16px" data-act="next" aria-label="Next photo"><svg width="20" height="20" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" fill="none" stroke="#fff" stroke-width="1.8"/></svg></button><div class="thumbs">${photos.map(([f],j)=>`<button data-go="${j}" aria-label="Photo ${j+1}"><img src="assets/${f}.jpg" alt=""></button>`).join('')}</div>`;
+ lb.classList.add('on');document.body.style.overflow='hidden';const trk=$('#trk');requestAnimationFrame(()=>{trk.scrollLeft=i*trk.clientWidth;sync();});
+ trk.addEventListener('scroll',()=>{clearTimeout(trk._t);trk._t=setTimeout(()=>{li=Math.round(trk.scrollLeft/trk.clientWidth);sync();},60);});lb.querySelector('.x').focus();}
+function go(i){const trk=$('#trk');li=(i+photos.length)%photos.length;trk.scrollTo({left:li*trk.clientWidth,behavior:'smooth'});sync();}
+function sync(){$('#cnt').textContent=`${li+1} / ${photos.length}`;lb.querySelectorAll('.thumbs button').forEach((b,j)=>{b.classList.toggle('on',j===li);if(j===li)b.scrollIntoView({inline:'center',block:'nearest'});});}
+function lbClose(){lb.classList.remove('on');if(!ov.classList.contains('on'))document.body.style.overflow='';lbLast&&lbLast.focus();}
+
+/* all reviews sheet */
+function allReviews(){const render=sort=>{const list=[...revs];if(sort==='old')list.reverse();return list.map(card).join('');};
+ open(`<div class="hd"><h3 id="dlgT">28 reviews · <span class="stars">★</span> 4.7</h3>${X}</div><div class="chips" role="group" aria-label="Sort reviews"><button class="on" data-sort="new">Most recent</button><button data-sort="old">Oldest</button><button data-sort="new">Highest rated</button></div><div class="revlist" id="rl">${render('new')}</div><p class="note">Prototype: showing the 3 reviews from the design. The live page loads all 28, 10 at a time.</p>`,true);
+ dlg.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{dlg.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('on',x===b));$('#rl').innerHTML=render(b.dataset.sort);}));}
+
+/* menu, search, share, disclosure */
+const drawer=$('#drawer');
+drawer.innerHTML=`<div style="display:flex;justify-content:flex-end">${X.replace('data-act="close"','data-act="drawerclose"')}</div>${['Moving cost calculator','Moving companies','Car shipping','About us','Advertising disclosure'].map(n=>`<a href="#top" data-act="drawerclose">${n}<svg class="ic" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>`).join('')}`;
+function search(){open(`<div class="hd"><h3 id="dlgT">Search</h3>${X}</div><form id="sf" role="search"><div class="fld"><label for="sq">Movers, cities or guides</label><input id="sq" type="search" placeholder="e.g. Huntsville movers"></div></form><div id="sr" class="gap" style="font-size:14px"></div>`);
+ const sug=['Movers in Huntsville, AL','Long distance movers in Alabama','Moving cost calculator','Applewhite Movers LLC','Two Men and a Truck reviews'];
+ const draw=v=>{$('#sr').innerHTML=sug.filter(s=>s.toLowerCase().includes(v.toLowerCase())).map(s=>`<a href="#top" data-act="close" style="padding:10px 4px;border-bottom:1px solid #eee;text-decoration:none">${esc(s)}</a>`).join('')||'<span style="color:var(--mut)">No results. Try a city or a mover name.</span>';};
+ draw('');$('#sq').addEventListener('input',e=>draw(e.target.value));$('#sf').addEventListener('submit',e=>e.preventDefault());}
+async function share(){try{await navigator.clipboard.writeText('https://www.movebuddha.com/movers/alabama/huntsville/applewhite-movers');toast('Link copied');}catch(e){toast('Link: movebuddha.com/movers/…/applewhite-movers');}}
+function disclosure(){open(`<div class="hd"><h3 id="dlgT">Advertising disclosure</h3>${X}</div><p>moveBuddha is free to use. Some movers listed pay us when you request a quote or call them through our site. That never changes their scores: Efficiency, Pricing and Reliability are calculated the same way for every mover.</p><button class="btn pri" data-act="close">Got it</button>`);}
+
+/* design notes (handoff) */
+function spec(){open(`<div class="hd"><h3 id="dlgT">Design notes · Variant</h3>${X}</div><div class="spec">
+<p style="margin-bottom:8px">Hypothesis: showing trust evidence and price before the ask increases mobile quote requests without hurting lead quality.</p>
+<h4>Tokens</h4><table><tr><th>Token</th><th>Value</th><th>Use</th></tr><tr><td>color-action</td><td>#0076D1</td><td>Primary buttons, score bars, links on hover</td></tr><tr><td>color-heading</td><td>#121964</td><td>Section titles, ghost buttons</td></tr><tr><td>color-text</td><td>#1D1F20</td><td>Body</td></tr><tr><td>radius</td><td>8px</td><td>Buttons, cards, inputs, images</td></tr><tr><td>shadow-card</td><td>0 8 24 / 10%</td><td>Review cards, price box</td></tr><tr><td>type</td><td>Inter 12 to 20 · Merriweather Bold 24/32</td><td>UI · mover names</td></tr></table>
+<h4>Behaviours</h4><table><tr><th>Element</th><th>Behaviour</th></tr>
+<tr><td>Sticky quote bar (mobile)</td><td>Slides up (250ms) once the main CTA leaves the viewport above; hides when it returns. Keeps price next to the ask.</td></tr>
+<tr><td>Price box (desktop)</td><td>Sticky at 24px from top inside the right column.</td></tr>
+<tr><td>Score info ⓘ</td><td>Desktop: anchored popover, closes on outside click or Esc. Mobile: bottom sheet, swipe down to close.</td></tr>
+<tr><td>Score bars</td><td>Fill from 0 to value (900ms) the first time they enter the viewport.</td></tr>
+<tr><td>Get a Quote</td><td>2 steps (move details, contact). Inline validation on submit, focus moves to the first error. Loading state with spinner, then success with "Save their contact" (mobile only).</td></tr>
+<tr><td>Call (mobile)</td><td>Offers "Save contact" before dialing. Downloads a .vcf that opens the phone’s Contacts preview, so the user recognizes the mover’s callback.</td></tr><tr><td>Call (desktop)</td><td>Shows the number large with Copy, plus a Get a Quote fallback. No contact save on desktop.</td></tr>
+<tr><td>Services</td><td>Shows 6, "Show more" reveals all 12, "Show less" collapses and scrolls back.</td></tr>
+<tr><td>Photos</td><td>Carousel with snap; tap opens viewer. "View all photos" opens grid; viewer supports swipe, arrows, keys and thumbnails.</td></tr>
+<tr><td>Reviews</td><td>Clamp to 4 lines, "Show more" expands in place. Source tiles act as tabs (arrow keys supported): Google, Yelp and BBB show their latest reviews in the same moveBuddha card style, and the button changes to "Read all on [source]".</td></tr></table>
+<p style="font-size:12px;color:var(--mut);margin:10px 0 0">Reviews under Google, Yelp and BBB are placeholder copy written for this prototype.</p>
+<h4>Edge cases</h4><table><tr><td>No hourly rate for the state</td><td>Hide price row, keep CTA; never show $0.</td></tr><tr><td>No reviews</td><td>Hide liked/disliked; scores show "Not enough data".</td></tr><tr><td>Long mover names</td><td>2 lines on profile, ellipsis in compare cards.</td></tr><tr><td>No photos</td><td>Hide Photos section.</td></tr></table>
+<h4>Accessibility</h4><table><tr><td>Focus</td><td>Dialogs trap focus, Esc closes, focus returns to the trigger.</td></tr><tr><td>Targets</td><td>44px minimum for icon buttons.</td></tr><tr><td>Bars</td><td>role="meter" with value and label.</td></tr><tr><td>Motion</td><td>All animation off with prefers-reduced-motion.</td></tr></table>
+</div>`,true);}
+
+/* events */
+document.addEventListener('click',e=>{
+ const p=e.target.closest('[data-photo]');if(p){if(ov.classList.contains('on')&&!dlg.contains(p))return;lightbox(+p.dataset.photo);return;}
+ const g=e.target.closest('[data-go]');if(g){go(+g.dataset.go);return;}
+ const t=e.target.closest('[data-tip]');if(t){tip(t.dataset.tip,t);return;}
+ const sb=e.target.closest('[data-src]');if(sb){showSrc(sb.dataset.src);return;}
+ const a=e.target.closest('[data-act]');if(!a)return;
+ const act=a.dataset.act;
+ if(a.tagName==='A'&&a.getAttribute('href')==='#top'&&act!=='drawerclose')e.preventDefault();
+ ({quote:()=>quote(a.dataset.mover),call,close:()=>{closePop();close();},gallery,allreviews:allReviews,search,share,disclosure,spec,
+  menu:()=>{drawer.classList.add('on');drawer.querySelector('.x').focus();},drawerclose:()=>drawer.classList.remove('on'),
+  toast:()=>toast(a.dataset.msg),savecontact:()=>vcard(close),prev:()=>go(li-1),next:()=>go(li+1),lbclose:lbClose,
+  more:()=>{const c=a.closest('.rc');const o=c.classList.toggle('open');a.textContent=o?'Show less':'Show more';a.setAttribute('aria-expanded',o);}
+ }[act]||(()=>{}))();
+});
+document.addEventListener('keydown',e=>{
+ if(lb.classList.contains('on')){if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')go(li+1);if(e.key==='ArrowLeft')go(li-1);return;}
+ if(e.key==='Escape'){if(pop.classList.contains('on')){const f=popFor;closePop();f&&f.focus();}else if(drawer.classList.contains('on'))drawer.classList.remove('on');else if(ov.classList.contains('on'))close();}
+ if(e.key==='Tab'&&ov.classList.contains('on')){const f=[...dlg.querySelectorAll('button:not([disabled]),a[href],input,select')];if(!f.length)return;const first=f[0],lastE=f[f.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();lastE.focus();}else if(!e.shiftKey&&document.activeElement===lastE){e.preventDefault();first.focus();}}
+});
+addEventListener('resize',closePop);
+document.querySelector('.src').addEventListener('keydown',e=>{if(!['ArrowRight','ArrowLeft'].includes(e.key))return;const tabs=[...document.querySelectorAll('.src [data-src]')];let i=tabs.findIndex(t=>t.dataset.src===curSrc)+(e.key==='ArrowRight'?1:-1);i=(i+tabs.length)%tabs.length;showSrc(tabs[i].dataset.src);tabs[i].focus();});
+
+/* sticky bar */
+const st=$('#sticky'),cta=$('#mainCta');
+const io=new IntersectionObserver(([en])=>{const show=!en.isIntersecting&&en.boundingClientRect.top<0;st.classList.toggle('show',show);st.setAttribute('aria-hidden',!show);st.querySelectorAll('button').forEach(b=>b.tabIndex=show?0:-1);},{threshold:0});
+io.observe(cta);
+}
+</script>
+</body>
+</html>
