@@ -36,6 +36,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-KSC5NS3Q');</script>
 <!-- End Google Tag Manager -->
 
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" type="image/x-icon" href="favicon-gja.ico">
@@ -76,6 +77,8 @@ button{font:inherit;background:none;border:0;color:inherit;cursor:pointer}
 @media(min-width:1200px){.wrap{padding-left:88px;padding-right:88px}}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
 h1,h2,h3,h4{font-family:var(--disp);font-weight:700;letter-spacing:-.02em}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,.desc{text-wrap:pretty}
 .btn,.chip,.nav,.logo,.pcard .name,.exp .co,.contact .mail,.skills li,.skills h3,.xcard .xi,.numcard .n,.metric .mv,.pfacts .f .v,.ph .pl{font-family:var(--disp)}
 
 /* ===== buttons (label slides up, duplicate slides in) ===== */
@@ -98,7 +101,7 @@ h1,h2,h3,h4{font-family:var(--disp);font-weight:700;letter-spacing:-.02em}
 /* ===== chips / badges ===== */
 .chip{
   display:inline-flex;align-items:center;gap:8px;background:var(--card);
-  border:1px solid var(--line-soft);border-radius:100px;padding:8px 14px;
+  border:0;border-radius:100px;padding:8px 14px;
   font-size:13px;font-weight:500;box-shadow:0 8px 24px -14px rgba(18,18,18,.25);
 }
 .chip .em{font-size:1rem;line-height:1}
@@ -123,7 +126,7 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
   align-items:center;justify-content:center;gap:6px;width:100%;overflow:hidden;
 }
 .ph .pl{font-weight:600;font-size:clamp(1rem,2vw,1.5rem);letter-spacing:-.01em}
-.ph .ps{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:var(--mid);font-weight:600}
+.ph .ps{font-size:12px;text-transform:uppercase;letter-spacing:.16em;color:var(--mid);font-weight:600}
 .ph::before,.ph::after{content:"";position:absolute;width:12px;height:12px;border:1px solid var(--faint);opacity:.6}
 .ph::before{top:14px;left:14px;border-right:0;border-bottom:0}
 .ph::after{bottom:14px;right:14px;border-left:0;border-top:0}
@@ -132,7 +135,7 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
 .hero{padding-top:clamp(120px,16vh,180px);padding-bottom:clamp(56px,8vh,96px)}
 .hero .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,72px);align-items:center}
 .hero h1{
-  font-size:clamp(2.5rem,5.8vw,4.9rem);line-height:1.05;letter-spacing:-.034em;
+  font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.08;letter-spacing:-.025em;
   font-weight:700;max-width:20ch;margin-bottom:clamp(24px,4vh,40px);
 }
 .hero .kick{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:700;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--mid);margin-bottom:clamp(18px,3vh,28px)}
@@ -141,11 +144,12 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
 }
 .hero h1 .soft{color:var(--mid)}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
-.hero h1 .ln>span{display:block;transform:translateY(112%);transition:transform .9s var(--ease)}
+.hero h1 .ln>span{display:block;transition:transform .9s var(--ease)}
+.js .hero h1 .ln>span{transform:translateY(112%)}
 .hero.ready h1 .ln:nth-child(1)>span{transition-delay:.05s}
 .hero.ready h1 .ln:nth-child(2)>span{transition-delay:.14s}
 .hero.ready h1 .ln:nth-child(3)>span{transition-delay:.23s}
-.hero.ready h1 .ln>span{transform:translateY(0)}
+.js .hero.ready h1 .ln>span{transform:translateY(0)}
 .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .hero .pcardio{position:relative}
 .hero .photo{
@@ -155,15 +159,6 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
 }
 .hero .pcardio:hover .photo{transform:rotate(0deg)}
 .hero .photo img{width:100%;height:100%;object-fit:cover}
-.hero .photo .alt2{position:absolute;inset:0;opacity:0}
-@media(prefers-reduced-motion:no-preference){
-  .hero .photo .alt2{animation:swap 2s linear infinite}
-}
-@keyframes swap{
-  0%,46%{opacity:0}
-  50%,96%{opacity:1}
-  100%{opacity:0}
-}
 .hero .photo .pph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:1px dashed var(--faint);border-radius:var(--r)}
 .hero .photo .pph .a{font-weight:700;font-size:1.2rem}
 .hero .photo .pph .b{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--mid);font-weight:600;text-align:center;line-height:1.7}
@@ -179,8 +174,9 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
 
 /* ===== projects ===== */
 .plist{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,2.6vw,30px)}
+@media(min-width:961px){.plist:has(>.pcard:nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}}
 .pcard{display:block;position:relative}
-.pcard .media{position:relative;aspect-ratio:4/3.1;overflow:hidden;background:var(--ph);border:1px solid var(--line-soft);border-radius:var(--r);box-shadow:var(--sh)}
+.pcard .media{position:relative;aspect-ratio:4/3.1;overflow:hidden;background:var(--ph);border-radius:var(--r);box-shadow:var(--sh)}
 .pcard .media .inner{position:absolute;inset:-6% 0;will-change:transform}
 .pcard .media .ph{height:100%;border-radius:0}
 .pcard .media,.pcard .media .inner{transition:transform .8s var(--ease)}
@@ -201,15 +197,13 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
 
 /* ===== logo marquee ===== */
 .lmq{overflow:hidden;padding:clamp(8px,1.5vh,16px) 0 clamp(34px,5vh,52px)}
-.lmq .track{display:flex;align-items:center;width:max-content;animation:mq 32s linear infinite}
-.lmq:hover .track{animation-play-state:paused}
-.lmq .li{display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:0 clamp(26px,3.5vw,52px)}
+.lmq .track{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;row-gap:clamp(18px,3vh,28px)}
+.lmq .li{display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:0 clamp(18px,2.6vw,36px)}
 .lmq .li img{height:clamp(20px,2.2vw,28px);width:auto;object-fit:contain;filter:grayscale(1);opacity:.5;transition:opacity .3s,filter .3s}
 .lmq .li:hover img{opacity:1}
-.lmq .li .fb{font-family:var(--disp);font-weight:700;font-size:clamp(.95rem,1.5vw,1.2rem);letter-spacing:-.015em;color:var(--faint);white-space:nowrap;transition:color .3s}
+.lmq .li .fb{font-family:var(--disp);font-weight:700;font-size:clamp(.95rem,1.5vw,1.2rem);letter-spacing:-.015em;color:var(--mid);white-space:nowrap;transition:color .3s}
 .lmq .li:hover .fb{color:var(--ink)}
 
-@keyframes mq{to{transform:translateX(-50%)}}
 
 /* ===== about ===== */
 .about .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,72px);align-items:center}
@@ -222,12 +216,8 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
 
 /* ===== expertise cards ===== */
 .xgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px)}
-.xcard{
-  background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(24px,3vw,34px);
-  box-shadow:0 14px 38px -26px rgba(18,18,18,.22);
-  transition:transform .45s var(--ease),box-shadow .45s var(--ease);
-}
-.xcard:hover{transform:translateY(-6px);box-shadow:var(--sh)}
+.xgrid{column-gap:clamp(26px,4vw,60px);row-gap:clamp(30px,5vh,48px)}
+.xcard{border-top:1px solid var(--ink);padding-top:18px}
 .xcard .xic{
   width:48px;height:48px;border-radius:13px;background:var(--ph);
   display:flex;align-items:center;justify-content:center;
@@ -269,7 +259,7 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
 .xcard p{color:var(--mid);font-size:.94rem;line-height:1.6}
 
 /* ===== skills — typographic index, no pills ===== */
-.skills{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(26px,4vw,52px);box-shadow:var(--sh)}
+.skills{background:var(--card);border-radius:var(--r);padding:clamp(26px,4vw,52px);box-shadow:var(--sh)}
 .skills .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(26px,4vw,60px)}
 .skills h3{font-size:.85rem;text-transform:uppercase;letter-spacing:.14em;color:var(--mid);font-weight:600;padding-bottom:14px;border-bottom:1px solid var(--ink);margin-bottom:6px}
 .skills ol{list-style:none;counter-reset:sk}
@@ -279,7 +269,7 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
   font-size:1.02rem;font-weight:500;letter-spacing:-.01em;
   transition:padding-left .3s var(--ease);
 }
-.skills li::before{content:counter(sk,decimal-leading-zero);font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums;font-weight:600}
+.skills li::before{content:counter(sk,decimal-leading-zero);font-size:12px;color:var(--mid);font-variant-numeric:tabular-nums;font-weight:600}
 @media(hover:hover){.skills li:hover{padding-left:8px}}
 .skills li:last-child{border-bottom:0}
 
@@ -303,7 +293,7 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
   padding-top:clamp(24px,3vh,32px);
   border-top:1px solid var(--line);
 }
-.exp .details h3{margin:0 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--faint)}
+.exp .details h3{margin:0 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mid)}
 .exp .details p{margin:0;color:var(--mid);font-size:.9rem;line-height:1.6}
 .exp .who{display:flex;flex-direction:column;gap:3px;min-width:0}
 .exp .ico{
@@ -326,11 +316,11 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
 
 /* ===== contact ===== */
 .contact{text-align:center;padding-top:clamp(80px,13vh,150px);padding-bottom:clamp(80px,13vh,150px)}
-.contact h2{font-size:clamp(2.2rem,6vw,4.4rem);letter-spacing:-.03em;line-height:1.02;margin-bottom:16px}
+.contact h2{font-size:clamp(2.2rem,6vw,4.4rem);letter-spacing:-.022em;line-height:1.02;margin-bottom:16px}
 .contact .sub{color:var(--mid);max-width:44ch;margin:0 auto clamp(28px,4vh,44px)}
 .contact .mailrow{
   display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center;
-  background:var(--card);border:1px solid var(--line-soft);border-radius:100px;padding:10px 10px 10px 26px;box-shadow:var(--sh);
+  background:var(--card);border-radius:100px;padding:10px 10px 10px 26px;box-shadow:var(--sh);
 }
 .contact .mail{font-size:clamp(1.05rem,2.4vw,1.5rem);font-weight:600;letter-spacing:-.015em}
 .contact .copybtn{position:relative}
@@ -355,10 +345,10 @@ footer .fin b{color:var(--ink);font-weight:600}
 .phero .lede{color:var(--mid);font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:1.55;max-width:54ch}
 .pfacts{
   display:grid;grid-template-columns:repeat(5,1fr);gap:18px;
-  background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(20px,3vw,32px);
+  background:var(--card);border-radius:var(--r);padding:clamp(20px,3vw,32px);
   box-shadow:var(--sh);margin-top:clamp(28px,4vh,44px);
 }
-.pfacts .f .k{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--mid);font-weight:600;margin-bottom:8px}
+.pfacts .f .k{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--mid);font-weight:600;margin-bottom:8px}
 .pfacts .f .v{font-weight:600;font-size:.98rem;letter-spacing:-.01em;line-height:1.35}
 
 .pimg{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
@@ -377,19 +367,19 @@ footer .fin b{color:var(--ink);font-weight:600}
 .psec .desc{color:var(--mid);font-size:1.05rem;line-height:1.65;max-width:60ch;margin-bottom:clamp(24px,3.5vh,36px)}
 
 .numgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px)}
-.numcard{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,32px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
-.numcard .n{font-size:13px;font-weight:700;color:var(--faint);margin-bottom:clamp(22px,4vh,40px)}
+.numcard{background:var(--card);border-radius:var(--r);padding:clamp(22px,3vw,32px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.numcard .n{font-size:13px;font-weight:700;color:var(--mid);margin-bottom:clamp(22px,4vh,40px)}
 .numcard h3{font-size:1.1rem;margin-bottom:10px;letter-spacing:-.015em}
 .numcard p{color:var(--mid);font-size:.93rem;line-height:1.6}
 .numcard.sol{background:var(--ink);color:var(--bg)}
-.numcard.sol .n{color:rgba(255,255,255,.4)}
+.numcard.sol .n{color:rgba(255,255,255,.65)}
 .numcard.sol p{color:rgba(255,255,255,.65)}
 
 .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px)}
-.metric{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,32px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.metric{background:var(--card);border-radius:var(--r);padding:clamp(22px,3vw,32px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
 .metric .mv{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:600;letter-spacing:-.025em;display:inline-block;border-bottom:2px dashed var(--faint);padding-bottom:4px;margin-bottom:14px}
 .metric .ml{font-size:13px;color:var(--mid);line-height:1.45}
-.mnote{font-size:12px;color:var(--faint);margin-top:16px;font-style:italic}
+.mnote{font-size:12px;color:var(--mid);margin-top:16px;font-style:italic}
 
 .thanks{text-align:center;padding-top:clamp(64px,10vh,120px);padding-bottom:clamp(30px,5vh,56px)}
 .thanks .em{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:14px;display:block}
@@ -398,8 +388,9 @@ footer .fin b{color:var(--ink);font-weight:600}
 .pcard.wide .media{aspect-ratio:16/6}
 
 /* ===== reveal ===== */
-.rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.rv.in{opacity:1;transform:none}
+.rv{transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv{opacity:0;transform:translateY(26px)}
+.js .rv.in{opacity:1;transform:none}
 .rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
 
 /* ===== responsive ===== */
@@ -430,7 +421,8 @@ footer .fin b{color:var(--ink);font-weight:600}
 @media(prefers-reduced-motion:reduce){
   *{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto}
   .rv{opacity:1;transform:none}
-  .hero h1 .ln>span{transform:none}
+  .js .hero h1 .ln>span{transform:none}
+  .js .rv{opacity:1;transform:none}
 }
 
 
@@ -445,7 +437,6 @@ footer .fin b{color:var(--ink);font-weight:600}
   .sec{padding-top:clamp(56px,8vh,80px);padding-bottom:clamp(56px,8vh,80px)}
   .skills{padding:22px}
   .pfacts{padding:20px;gap:16px}
-  .xcard{padding:22px}
   .about .pic{margin:0 auto}
   .phero h1{font-size:clamp(2rem,9vw,2.8rem)}
   .contact h2{font-size:clamp(2rem,9vw,2.8rem)}
@@ -540,7 +531,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="#competencies">Competencies</a>
       <a href="#experience">Experience</a>
     </nav>
-    <a class="btn dark sm" href="#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup">Get in touch</span></span></a>
+    <a class="btn dark sm" href="#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup" aria-hidden="true">Get in touch</span></span></a>
   </div>
 </header>
 
@@ -550,21 +541,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="hero wrap" id="hero">
     <div class="grid">
       <div>
-        <div class="kick rv">Senior Product Designer &middot; 13+ years</div>
         <h1>
           <span class="ln"><span>I make complicated things click.</span></span>
         </h1>
         <p class="hero-intro rv d1">I turn complex problems into clear, intuitive digital products.</p>
-        <p class="hero-location rv d1">Based in Buenos Aires. Working worldwide.</p>
+        <p class="hero-location rv d1">Senior Product Designer, 13+ years. Based in Buenos Aires, working worldwide.</p>
         <div class="ctas rv d2">
-          <a class="btn dark" href="#work"><span class="lw"><span class="l">See my work</span><span class="l dup">See my work</span></span></a>
-          <a class="btn ghost" href="#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup">Get in touch</span></span></a>
+          <a class="btn dark" href="#work"><span class="lw"><span class="l">See my work</span><span class="l dup" aria-hidden="true">See my work</span></span></a>
+          <a class="btn ghost" href="#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup" aria-hidden="true">Get in touch</span></span></a>
         </div>
       </div>
       <div class="pcardio rv d2">
         <div class="photo">
-          <img src="photo-1.jpg" alt="Guido Avogadro, smiling in front of the Perito Moreno glacier">
-          <img class="alt2" src="photo-2.jpg" alt="" aria-hidden="true">
+          <img id="hero-photo" src="photo-1.jpg" data-alt-src="photo-2.jpg" alt="Guido Avogadro, smiling in front of the Perito Moreno glacier">
         </div>
       </div>
     </div>
@@ -574,24 +563,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- Drop company logos into /logos as logo-01.svg ... logo-10.svg (any format works,
        CSS desaturates them). Missing files fall back to a "Logo NN" slot so you can
        see how many are live. Both sets must stay identical for the seamless loop. -->
-  <div class="lmq" aria-label="Companies I have worked with">
+  <div class="lmq wrap" role="region" aria-label="Companies I have worked with">
     <div class="track">
-      <span class="li"><img src="logos/brands/cookunity.svg" alt="Logo 01" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 01',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/despegar.png" alt="Logo 02" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 02',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/thomson-reuters.svg" alt="Logo 03" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 03',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/designlab.svg" alt="Logo 04" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 04',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/vaio.svg" alt="Logo 05" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 05',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/nokia.svg" alt="Logo 06" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 06',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/movebuddha.png" alt="Logo 07" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 07',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/ruta0.png" alt="Logo 08" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 08',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/cookunity.svg" alt="Logo 01" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 01',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/despegar.png" alt="Logo 02" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 02',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/thomson-reuters.svg" alt="Logo 03" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 03',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/designlab.svg" alt="Logo 04" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 04',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/vaio.svg" alt="Logo 05" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 05',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/nokia.svg" alt="Logo 06" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 06',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/movebuddha.png" alt="Logo 07" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 07',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/ruta0.png" alt="Logo 08" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Logo 08',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/cookunity.svg" alt="CookUnity" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'CookUnity',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/despegar.png" alt="Despegar" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Despegar',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/thomson-reuters.svg" alt="Thomson Reuters" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Thomson Reuters',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/designlab.svg" alt="Designlab" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Designlab',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/vaio.svg" alt="VAIO" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'VAIO',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/nokia.svg" alt="Nokia" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Nokia',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/movebuddha.png" alt="moveBuddha" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'moveBuddha',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/ruta0.png" alt="Ruta 0" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Ruta 0',className:'fb'}))"></span>
     </div>
   </div>
 
@@ -627,6 +608,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="cap"><span class="t">Staircase</span><span class="m">Fintech &middot; 2021–2023</span></div><p class="pcard-summary">Helping loan officers see what needs attention first.</p>
       </a>
+
 
       <a class="pcard rv" href="project-4.html">
         <div class="media">
@@ -664,12 +646,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2>How I work</h2>
     </div>
     <div class="xgrid">
-      <div class="xcard rv"><div class="xic"><svg class="ic ic-bars" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect class="b1" x="3.5" y="13" width="4.4" height="8" rx="1"/><rect class="b2" x="9.8" y="8.5" width="4.4" height="12.5" rx="1"/><rect class="b3" x="16.1" y="3.5" width="4.4" height="17.5" rx="1"/></svg></div><h3>Conversion &amp; CRO</h3><p>I look for where people hesitate or drop off, then focus the design on the behavior that needs to change.</p></div>
-      <div class="xcard rv d1"><div class="xic"><svg class="ic ic-loop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><polyline points="20 3.5 20 8 15.5 8"/></svg></div><h3>End-to-end product design</h3><p>I connect problem framing, user flows, interface design and delivery, staying close to the problem through implementation.</p></div>
-      <div class="xcard rv d2"><div class="xic"><svg class="ic ic-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect class="g1" x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect class="g2" x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect class="g3" x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect class="g4" x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></div><h3>Design systems</h3><p>I build shared patterns when repeated decisions slow a team down or make the product inconsistent.</p></div>
-      <div class="xcard rv"><div class="xic"><svg class="ic ic-mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><line x1="15.2" y1="15.2" x2="20.5" y2="20.5"/></svg></div><h3>Research &amp; framing</h3><p>I use research, analytics and behavioral signals to understand the problem before committing to a solution.</p></div>
-      <div class="xcard rv d1"><div class="xic"><svg class="ic ic-rows" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line class="r1" x1="3.5" y1="6" x2="20.5" y2="6"/><line class="r2" x1="3.5" y1="12" x2="16" y2="12"/><line class="r3" x1="3.5" y1="18" x2="20.5" y2="18"/></svg></div><h3>Data-dense UX</h3><p>I prioritize the information people need to act, especially when every row or metric seems equally important.</p></div>
-      <div class="xcard rv d2"><div class="xic"><svg class="ic ic-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline class="lb" points="8 6.5 3 12 8 17.5"/><polyline class="rb" points="16 6.5 21 12 16 17.5"/><line class="sl" x1="13.5" y1="5" x2="10.5" y2="19"/></svg></div><h3>Front-end fluency</h3><p>I understand implementation constraints and use prototypes to make interactions concrete before handoff.</p></div>
+      <div class="xcard rv"><h3>Conversion &amp; CRO</h3><p>I look for where people hesitate or drop off, then focus the design on the behavior that needs to change.</p></div>
+      <div class="xcard rv d1"><h3>End-to-end product design</h3><p>I connect problem framing, user flows, interface design and delivery, staying close to the problem through implementation.</p></div>
+      <div class="xcard rv d2"><h3>Design systems</h3><p>I build shared patterns when repeated decisions slow a team down or make the product inconsistent.</p></div>
+      <div class="xcard rv"><h3>Research &amp; framing</h3><p>I use research, analytics and behavioral signals to understand the problem before committing to a solution.</p></div>
+      <div class="xcard rv d1"><h3>Data-dense UX</h3><p>I prioritize the information people need to act, especially when every row or metric seems equally important.</p></div>
+      <div class="xcard rv d2"><h3>Front-end fluency</h3><p>I understand implementation constraints and use prototypes to make interactions concrete before handoff.</p></div>
     </div>
   </section>
 
@@ -760,7 +742,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="rv" style="margin-top:clamp(28px,4vh,44px)">
       <a class="btn ghost" href="Guido_Avogadro_Product_Designer_Resume.pdf" target="_blank" rel="noopener">
-        <span class="lw"><span class="l">Download Resume</span><span class="l dup">Download Resume</span></span>
+        <span class="lw"><span class="l">Download Resume</span><span class="l dup" aria-hidden="true">Download Resume</span></span>
       </a>
     </div>
   </section>
@@ -772,7 +754,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="mailrow rv d2">
       <span class="mail" id="mail">hi@guidoavogadro.com</span>
       <button class="btn dark copybtn" id="copy">
-        <span class="lw"><span class="l">Copy</span><span class="l dup">Copy</span></span>
+        <span class="lw"><span class="l">Copy</span><span class="l dup" aria-hidden="true">Copy</span></span>
         <span class="ok">Copied!</span>
       </button>
     </div>
@@ -848,6 +830,14 @@ if(window.posthog){
   });
 }
 
+// hero photo: alternate on hover (pointer devices, motion allowed)
+var hp=document.getElementById('hero-photo');
+if(hp&&matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  var a=hp.getAttribute('src'),b=hp.dataset.altSrc,t=null;
+  hp.closest('.pcardio').addEventListener('mouseenter',function(){t=setInterval(function(){hp.src=hp.src.indexOf(b)>-1?a:b},1000)});
+  hp.closest('.pcardio').addEventListener('mouseleave',function(){clearInterval(t);hp.src=a});
+}
+
 // email copy
 var btn=document.getElementById('copy');
 btn.addEventListener('click',function(){
@@ -871,7 +861,6 @@ btn.addEventListener('click',function(){
 <div id="pw-overlay">
   <div class="pw-box">
     <button id="pw-close">&times;</button>
-    <p class="pw-label">Protected</p>
     <h3 class="pw-title">Case study access</h3>
     <p class="pw-sub">Enter the password to view this project.</p>
     <input id="pw-input" type="password" placeholder="Password">
@@ -885,7 +874,7 @@ btn.addEventListener('click',function(){
 #pw-overlay.show{opacity:1;pointer-events:all}
 .pw-box{background:#fff;border-radius:24px;padding:40px;width:100%;max-width:380px;margin:0 20px;box-shadow:0 32px 80px -20px rgba(18,18,18,.35);position:relative}
 #pw-close{position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;border:1px solid rgba(18,18,18,.12);display:flex;align-items:center;justify-content:center;font-size:18px;color:#6f6e68;cursor:pointer;background:#fff;line-height:1}
-.pw-label{font-family:'Manrope',sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#b6b5af;margin-bottom:10px}
+.pw-label{font-family:'Manrope',sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#6f6e68;margin-bottom:10px}
 .pw-title{font-family:'Manrope',sans-serif;font-size:1.3rem;font-weight:700;letter-spacing:-.02em;margin-bottom:6px}
 .pw-sub{font-size:.9rem;color:#6f6e68;margin-bottom:24px}
 #pw-input{width:100%;border:1px solid rgba(18,18,18,.15);border-radius:12px;padding:13px 16px;font-size:1rem;font-family:'Lato',sans-serif;outline:none;margin-bottom:8px;box-sizing:border-box;transition:border-color .2s}
@@ -897,7 +886,8 @@ btn.addEventListener('click',function(){
 
 <script>
 (function(){
-  var PASS='obvious';
+  var PASS_HASH='81dcf73d98053ac41c7bb854592ae4b185646f45a3d3ec8276bdec546886b536';
+  function sha256(t){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')})}
   var overlay=document.getElementById('pw-overlay');
   var input=document.getElementById('pw-input');
   var submitBtn=document.getElementById('pw-submit');
@@ -917,15 +907,17 @@ btn.addEventListener('click',function(){
   });
 
   function attempt(){
-    if(input.value===PASS){
-      overlay.classList.remove('show');
-      sessionStorage.setItem('auth','1');
-      window.location.href=pendingHref;
-    } else {
-      errorEl.classList.add('show');
-      input.value='';
-      input.focus();
-    }
+    sha256(input.value).then(function(h){
+      if(h===PASS_HASH){
+        overlay.classList.remove('show');
+        sessionStorage.setItem('auth','1');
+        window.location.href=pendingHref;
+      } else {
+        errorEl.classList.add('show');
+        input.value='';
+        input.focus();
+      }
+    });
   }
 
   submitBtn.addEventListener('click',attempt);
@@ -952,24 +944,6 @@ btn.addEventListener('click',function(){
 
 
 
-<script>
-/* Exit intent: open sleeping.html when the visitor leaves through the top edge. */
-(function(){
-  var allowNavigation = false;
-
-  document.addEventListener('click', function(e){
-    var link = e.target.closest && e.target.closest('a');
-    if(link && link.href) allowNavigation = true;
-  }, true);
-
-  document.addEventListener('mouseout', function(e){
-    if(allowNavigation) return;
-    if(e.clientY <= 0 && e.relatedTarget === null){
-      window.location.href = 'sleeping.html';
-    }
-  });
-})();
-</script>
 
 </body>
 </html>
