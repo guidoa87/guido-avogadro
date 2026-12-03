@@ -371,12 +371,6 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:32px 0}
 .chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:13px;min-height:36px}
 .chips button.on{background:var(--navy);border-color:var(--navy);color:#fff}
 .note{font-size:12px;color:var(--mut);background:var(--soft);border-radius:var(--r);padding:10px 12px}
-.specbtn{position:fixed;left:12px;bottom:12px;z-index:25;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:12px;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.12);display:flex;gap:6px;align-items:center}
-.sticky.show~.specbtn{bottom:90px}
-.spec table{width:100%;border-collapse:collapse;font-size:12.5px}
-.spec td,.spec th{border-bottom:1px solid #eee;padding:8px 6px;text-align:left;vertical-align:top}
-.spec th{font-size:11px;color:var(--mut);font-weight:600}
-.spec h4{margin:18px 0 6px;font-size:13px;color:var(--navy)}
 @media(min-width:600px){.ov{align-items:center;padding:24px}.dlg{border-radius:12px}.dlg .grab{display:none}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.toast{bottom:32px}}
 @media(min-width:900px){.lbx .nav{display:grid}}
 </style>
@@ -384,7 +378,6 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:32px 0}
   <div class="p"><b>$127</b>Average hourly rate in<br><button class="lnk" data-tip="rate" style="font-weight:500;font-size:11px">Alabama</button> <button class="info" data-tip="rate" aria-label="About the average hourly rate"><svg class="ic" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor"/><path d="M8 7.2V11M8 5v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button></div>
   <button class="btn pri" data-act="quote" tabindex="-1">Get a Quote</button>
 </div>
-<button class="specbtn" data-act="spec"><svg class="ic" viewBox="0 0 16 16"><rect x="2.5" y="1.5" width="11" height="13" rx="1.5" fill="none" stroke="currentColor"/><path d="M5 5h6M5 8h6M5 11h4" stroke="currentColor"/></svg>Design notes</button>
 
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="dlg" id="dlg"></div></div>
 <div class="pop" id="pop" role="dialog" aria-labelledby="popT"></div>
@@ -537,24 +530,6 @@ function search(){open(`<div class="hd"><h3 id="dlgT">Search</h3>${X}</div><form
 async function share(){try{await navigator.clipboard.writeText('https://www.movebuddha.com/movers/alabama/huntsville/applewhite-movers');toast('Link copied');}catch(e){toast('Link: movebuddha.com/movers/…/applewhite-movers');}}
 function disclosure(){open(`<div class="hd"><h3 id="dlgT">Advertising disclosure</h3>${X}</div><p>moveBuddha is free to use. Some movers listed pay us when you request a quote or call them through our site. That never changes their scores: Efficiency, Pricing and Reliability are calculated the same way for every mover.</p><button class="btn pri" data-act="close">Got it</button>`);}
 
-/* design notes (handoff) */
-function spec(){open(`<div class="hd"><h3 id="dlgT">Design notes · Variant</h3>${X}</div><div class="spec">
-<p style="margin-bottom:8px">Hypothesis: showing trust evidence and price before the ask increases mobile quote requests without hurting lead quality.</p>
-<h4>Tokens</h4><table><tr><th>Token</th><th>Value</th><th>Use</th></tr><tr><td>color-action</td><td>#0076D1</td><td>Primary buttons, score bars, links on hover</td></tr><tr><td>color-heading</td><td>#121964</td><td>Section titles, ghost buttons</td></tr><tr><td>color-text</td><td>#1D1F20</td><td>Body</td></tr><tr><td>radius</td><td>8px</td><td>Buttons, cards, inputs, images</td></tr><tr><td>shadow-card</td><td>0 8 24 / 10%</td><td>Review cards, price box</td></tr><tr><td>type</td><td>Inter 12 to 20 · Merriweather Bold 24/32</td><td>UI · mover names</td></tr></table>
-<h4>Behaviours</h4><table><tr><th>Element</th><th>Behaviour</th></tr>
-<tr><td>Sticky quote bar (mobile)</td><td>Slides up (250ms) once the main CTA leaves the viewport above; hides when it returns. Keeps price next to the ask.</td></tr>
-<tr><td>Price box (desktop)</td><td>Sticky at 24px from top inside the right column.</td></tr>
-<tr><td>Score info ⓘ</td><td>Desktop: anchored popover, closes on outside click or Esc. Mobile: bottom sheet, swipe down to close.</td></tr>
-<tr><td>Score bars</td><td>Fill from 0 to value (900ms) the first time they enter the viewport.</td></tr>
-<tr><td>Get a Quote</td><td>2 steps (move details, contact). Inline validation on submit, focus moves to the first error. Loading state with spinner, then success with "Save their contact" (mobile only).</td></tr>
-<tr><td>Call (mobile)</td><td>Offers "Save contact" before dialing. Downloads a .vcf that opens the phone’s Contacts preview, so the user recognizes the mover’s callback.</td></tr><tr><td>Call (desktop)</td><td>Shows the number large with Copy, plus a Get a Quote fallback. No contact save on desktop.</td></tr>
-<tr><td>Services</td><td>Shows 6, "Show more" reveals all 12, "Show less" collapses and scrolls back.</td></tr>
-<tr><td>Photos</td><td>Carousel with snap; tap opens viewer. "View all photos" opens grid; viewer supports swipe, arrows, keys and thumbnails.</td></tr>
-<tr><td>Reviews</td><td>Clamp to 4 lines, "Show more" expands in place. Source tiles act as tabs (arrow keys supported): Google, Yelp and BBB show their latest reviews in the same moveBuddha card style, and the button changes to "Read all on [source]".</td></tr></table>
-<h4>Edge cases</h4><table><tr><td>No hourly rate for the state</td><td>Hide price row, keep CTA; never show $0.</td></tr><tr><td>No reviews</td><td>Hide liked/disliked; scores show "Not enough data".</td></tr><tr><td>Long mover names</td><td>2 lines on profile, ellipsis in compare cards.</td></tr><tr><td>No photos</td><td>Hide Photos section.</td></tr></table>
-<h4>Accessibility</h4><table><tr><td>Focus</td><td>Dialogs trap focus, Esc closes, focus returns to the trigger.</td></tr><tr><td>Targets</td><td>44px minimum for icon buttons.</td></tr><tr><td>Bars</td><td>role="meter" with value and label.</td></tr><tr><td>Motion</td><td>All animation off with prefers-reduced-motion.</td></tr></table>
-</div>`,true);}
-
 /* events */
 document.addEventListener('click',e=>{
  const p=e.target.closest('[data-photo]');if(p){if(ov.classList.contains('on')&&!dlg.contains(p))return;lightbox(+p.dataset.photo);return;}
@@ -564,7 +539,7 @@ document.addEventListener('click',e=>{
  const a=e.target.closest('[data-act]');if(!a)return;
  const act=a.dataset.act;
  if(a.tagName==='A'&&a.getAttribute('href')==='#top'&&act!=='drawerclose')e.preventDefault();
- ({quote:()=>quote(a.dataset.mover),call,close:()=>{closePop();close();},gallery,allreviews:allReviews,search,share,disclosure,spec,
+ ({quote:()=>quote(a.dataset.mover),call,close:()=>{closePop();close();},gallery,allreviews:allReviews,search,share,disclosure,
   menu:()=>{drawer.classList.add('on');drawer.querySelector('.x').focus();},drawerclose:()=>drawer.classList.remove('on'),
   toast:()=>toast(a.dataset.msg),savecontact:()=>vcard(close),prev:()=>go(li-1),next:()=>go(li+1),lbclose:lbClose,
   more:()=>{const c=a.closest('.rc');const o=c.classList.toggle('open');a.textContent=o?'Show less':'Show more';a.setAttribute('aria-expanded',o);}
