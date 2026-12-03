@@ -307,9 +307,6 @@ hr.sep{border:0;border-top:1px solid var(--line);margin:32px 0}
 .lbx .thumbs button{border:2px solid transparent;padding:0;background:none;border-radius:6px;flex:none;opacity:.55}
 .lbx .thumbs button.on{border-color:#fff;opacity:1}
 .lbx .thumbs img{width:56px;height:42px;object-fit:cover;border-radius:4px;display:block}
-.srcnote{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:18px;font-size:12px;color:var(--mut)}
-.srcnote[hidden]{display:none}
-.srcnote .sample{background:#fff;border:1px dashed #c7c7c7;border-radius:999px;padding:2px 10px;font-size:11px}
 .cards.swap{animation:fi .25s var(--ease)}
 .g-card,.y-card,.b-card{background:#fff;border-radius:var(--r);padding:20px;width:300px;box-shadow:0 8px 24px rgba(0,0,0,.10);font-family:Roboto,Arial,sans-serif}
 .g-card .who,.y-card .who{display:flex;gap:12px;align-items:center;margin-bottom:10px}
@@ -498,7 +495,7 @@ function quote(mover){mover=mover||'Applewhite Movers LLC';step1();
   $('#bk').addEventListener('click',()=>{Q.em=$('#em').value;step1();});
   $('#f2').addEventListener('submit',e=>{e.preventDefault();const em=$('#em');Q.em=em.value;Q.ph=$('#pn').value;const good=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value);em.closest('.fld').classList.toggle('bad',!good);if(!good){em.focus();return;}
    const b=$('#sb');b.disabled=true;b.innerHTML='<span class="spin"></span>Sending';setTimeout(done,1100);});}
- function done(){dlg.innerHTML=`<div class="hd"><span></span>${X}</div><div class="ok"><div class="ck"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#008000" stroke-width="2.4"/></svg></div><h3 id="dlgT" style="margin-bottom:8px">Quote requested</h3><p>${esc(mover)} usually replies within one business day. We sent a copy to ${esc(Q.em)}.<br><span class="note" style="display:inline-block;margin-top:10px">Prototype: nothing was sent.</span></p><div class="gap">${isDesk()||saved?'':'<button class="btn sec" data-act="savecontact">Save their contact</button>'}<button class="btn pri" data-act="close">Done</button></div></div>`;dlg.querySelector('.btn').focus();}
+ function done(){dlg.innerHTML=`<div class="hd"><span></span>${X}</div><div class="ok"><div class="ck"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#008000" stroke-width="2.4"/></svg></div><h3 id="dlgT" style="margin-bottom:8px">Quote requested</h3><p>${esc(mover)} usually replies within one business day. We sent a copy to ${esc(Q.em)}.</p><div class="gap">${isDesk()||saved?'':'<button class="btn sec" data-act="savecontact">Save their contact</button>'}<button class="btn pri" data-act="close">Done</button></div></div>`;dlg.querySelector('.btn').focus();}
 }
 
 /* call flow with save contact */
@@ -510,7 +507,7 @@ function call(){
  open(`<div class="hd"><h3 id="dlgT">Call Applewhite Movers</h3>${X}</div><p>Save their contact first, so you’ll recognize them when they call back with your quote.</p><div class="gap"><button class="btn sec" id="sv"${saved?' disabled':''}>${saved?'✓ Contact saved':'<svg width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>Save contact'}</button><a class="btn pri" href="tel:+12564301198" id="cn">${phoneIc}Call (256) 430-1198</a></div><p style="margin:14px 0 0;font-size:12px;color:var(--mut);text-align:center">Mon to Sat, 8am to 6pm CT</p>`);
  $('#sv').addEventListener('click',()=>vcard(call));}
 /* mobile only: simulates the phone opening the downloaded .vcf in Contacts */
-function vcard(back){open(`<div class="vc" role="group" aria-label="New contact preview"><div class="bar3"><button id="vcC">Cancel</button><span style="font-weight:600">New Contact</span><button class="dn" id="vcD">Done</button></div><div class="hero"><div class="ph2"><img src="assets/company.png" alt=""></div><b>Applewhite Movers LLC</b><span>Moving company · from moveBuddha</span></div><div class="grp"><div><small>mobile</small><span class="lk">(256) 430-1198</span></div></div><div class="grp"><div><small>work</small>5640 Oakwood Road Northwest<br>Huntsville, AL 35806</div></div><div class="grp"><div><small>homepage</small><span class="lk">movebuddha.com/applewhite-movers</span></div><div><small>notes</small>Quote requested via moveBuddha · Avg. $127/h in Alabama</div></div></div><p class="note" style="margin:10px 0 0">Prototype: on a real phone this is the Contacts preview that opens from the downloaded .vcf.</p>`);
+function vcard(back){open(`<div class="vc" role="group" aria-label="New contact preview"><div class="bar3"><button id="vcC">Cancel</button><span style="font-weight:600">New Contact</span><button class="dn" id="vcD">Done</button></div><div class="hero"><div class="ph2"><img src="assets/company.png" alt=""></div><b>Applewhite Movers LLC</b><span>Moving company · from moveBuddha</span></div><div class="grp"><div><small>mobile</small><span class="lk">(256) 430-1198</span></div></div><div class="grp"><div><small>work</small>5640 Oakwood Road Northwest<br>Huntsville, AL 35806</div></div><div class="grp"><div><small>homepage</small><span class="lk">movebuddha.com/applewhite-movers</span></div><div><small>notes</small>Quote requested via moveBuddha · Avg. $127/h in Alabama</div></div></div>`);
  $('#vcC').addEventListener('click',()=>back());
  $('#vcD').addEventListener('click',()=>{saved=true;back();toast('Applewhite Movers saved to Contacts');});
  $('#vcD').focus();}
@@ -527,7 +524,7 @@ function lbClose(){lb.classList.remove('on');if(!ov.classList.contains('on'))doc
 
 /* all reviews sheet */
 function allReviews(){const render=sort=>{const list=[...revs];if(sort==='old')list.reverse();return list.map(card).join('');};
- open(`<div class="hd"><h3 id="dlgT">28 reviews · <span class="stars">★</span> 4.7</h3>${X}</div><div class="chips" role="group" aria-label="Sort reviews"><button class="on" data-sort="new">Most recent</button><button data-sort="old">Oldest</button><button data-sort="new">Highest rated</button></div><div class="revlist" id="rl">${render('new')}</div><p class="note">Prototype: showing the 3 reviews from the design. The live page loads all 28, 10 at a time.</p>`,true);
+ open(`<div class="hd"><h3 id="dlgT">28 reviews · <span class="stars">★</span> 4.7</h3>${X}</div><div class="chips" role="group" aria-label="Sort reviews"><button class="on" data-sort="new">Most recent</button><button data-sort="old">Oldest</button><button data-sort="new">Highest rated</button></div><div class="revlist" id="rl">${render('new')}</div>`,true);
  dlg.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{dlg.querySelectorAll('[data-sort]').forEach(x=>x.classList.toggle('on',x===b));$('#rl').innerHTML=render(b.dataset.sort);}));}
 
 /* menu, search, share, disclosure */
@@ -554,7 +551,6 @@ function spec(){open(`<div class="hd"><h3 id="dlgT">Design notes · Variant</h3>
 <tr><td>Services</td><td>Shows 6, "Show more" reveals all 12, "Show less" collapses and scrolls back.</td></tr>
 <tr><td>Photos</td><td>Carousel with snap; tap opens viewer. "View all photos" opens grid; viewer supports swipe, arrows, keys and thumbnails.</td></tr>
 <tr><td>Reviews</td><td>Clamp to 4 lines, "Show more" expands in place. Source tiles act as tabs (arrow keys supported): Google, Yelp and BBB show their latest reviews in the same moveBuddha card style, and the button changes to "Read all on [source]".</td></tr></table>
-<p style="font-size:12px;color:var(--mut);margin:10px 0 0">Reviews under Google, Yelp and BBB are placeholder copy written for this prototype.</p>
 <h4>Edge cases</h4><table><tr><td>No hourly rate for the state</td><td>Hide price row, keep CTA; never show $0.</td></tr><tr><td>No reviews</td><td>Hide liked/disliked; scores show "Not enough data".</td></tr><tr><td>Long mover names</td><td>2 lines on profile, ellipsis in compare cards.</td></tr><tr><td>No photos</td><td>Hide Photos section.</td></tr></table>
 <h4>Accessibility</h4><table><tr><td>Focus</td><td>Dialogs trap focus, Esc closes, focus returns to the trigger.</td></tr><tr><td>Targets</td><td>44px minimum for icon buttons.</td></tr><tr><td>Bars</td><td>role="meter" with value and label.</td></tr><tr><td>Motion</td><td>All animation off with prefers-reduced-motion.</td></tr></table>
 </div>`,true);}
