@@ -1,12 +1,13 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>moveBuddha Case Study | From insight to conversion</title>
-<meta name="description" content="Case study: improving moveBuddha’s mover profile through behavioral research, AI-assisted design and conversion experimentation.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>moveBuddha Case Study | Research, design and product outcome</title>
+<meta content="Product design case study: focused research, mover profile redesign, quote journey and interactive prototype." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Lato:wght@400;700&amp;display=swap" rel="stylesheet"/>
 <style>
 /* ============================================================
    Guido Avogadro — Portfolio v3 (ngulak-inspired)
@@ -508,12 +509,18 @@ footer .fin b{color:var(--ink);font-weight:600}
 .proto{display:grid;grid-template-columns:1fr auto;gap:clamp(28px,5vw,72px);align-items:center;background:var(--ph);border-radius:var(--r);padding:clamp(24px,4vw,56px)}
 .proto h2{margin-bottom:12px}
 .proto .desc{margin-bottom:24px}
-.proto-phone{--w:330px;width:var(--w);max-width:100%;border-radius:46px;background:#121212;padding:11px;box-shadow:0 40px 80px -40px rgba(18,18,18,.55);position:relative}
+.proto-phone{width:min(300px,calc((72vh - 22px) * 402 / 918));min-width:230px;max-width:100%;border-radius:46px;background:#121212;padding:11px;box-shadow:0 40px 80px -40px rgba(18,18,18,.55);position:relative}
 .proto-screen{position:relative;border-radius:36px;overflow:hidden;background:#fff;aspect-ratio:402/918}
-.proto-status{position:absolute;top:0;left:0;right:0;height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 26px 0 30px;font-family:-apple-system,system-ui,sans-serif;font-size:14px;font-weight:600;color:#000;background:#fff;z-index:2}
-.proto-status svg{height:12px;width:auto}
-.proto-island{position:absolute;top:10px;left:50%;width:92px;height:26px;margin-left:-46px;border-radius:20px;background:#121212;z-index:3}
-.proto-screen iframe{position:absolute;top:44px;left:0;width:402px;height:874px;border:0;transform-origin:0 0;background:#fff}
+.proto-status{position:absolute;top:0;left:0;right:0;height:4.8%;display:flex;align-items:center;justify-content:space-between;padding:0 8% 0 10%;font-family:-apple-system,system-ui,sans-serif;font-size:13px;font-weight:600;color:#000;background:#fff;z-index:2}
+.proto-status svg{height:10px;width:auto}
+.proto-island{position:absolute;top:1.1%;left:50%;width:28%;height:2.9%;margin-left:-14%;border-radius:20px;background:#121212;z-index:3}
+.proto-screen iframe{position:absolute;top:44px;left:0;width:402px;height:840px;border:0;transform-origin:0 0;background:#fff}
+.proto-home{position:absolute;left:0;right:0;bottom:0;height:3.7%;background:#fff;z-index:2;display:flex;align-items:center;justify-content:center}
+.proto-home i{display:block;width:36%;height:5px;border-radius:5px;background:#121212}
+.proto-try{list-style:none;display:grid;gap:10px;margin:0 0 28px;max-width:440px}
+.proto-try li{background:#fff;border:1px solid var(--line-soft);border-radius:var(--r-sm);padding:14px 18px;box-shadow:0 10px 24px -20px rgba(18,18,18,.3)}
+.proto-try small{display:block;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:4px}
+.proto-try span{font-family:var(--disp);font-weight:600;font-size:15px;letter-spacing:-.01em}
 @media(max-width:960px){.proto{grid-template-columns:1fr;justify-items:start}.proto-phone{justify-self:center}}
 
 </style>
@@ -534,188 +541,187 @@ footer .fin b{color:var(--ink);font-weight:600}
 .tst .lg .y{background:var(--ink)}.tst .lg .n{border:2px dashed var(--faint)}
 @media(max-width:640px){.tst .tr{grid-template-columns:1fr;gap:10px}.tst .tv{text-align:left}}
 </style>
-<style>body{background:#fff;color:#121212}</style>
+<style>body{background:#fff;color:#121212}
+@media(max-width:760px){.research-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:420px){.research-grid{grid-template-columns:1fr!important}}
+</style>
 <div id="top">
-
-<div class="progress" aria-hidden="true"><div class="pb" id="pb"></div></div>
-
+<div aria-hidden="true" class="progress"><div class="pb" id="pb"></div></div>
 <header id="hd">
-  <div class="wrap nav">
-    <a class="logo" href="index.html"><img class="mark" src="ga-logo.png" alt="GA"><span class="lname">Guido Avogadro</span></a>
-    <nav class="links">
-      <a href="index.html#work">Work</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#expertise">Expertise</a>
-    </nav>
-    <a class="btn dark sm" href="index.html#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup">Get in touch</span></span></a>
-  </div>
+<div class="wrap nav">
+<a class="logo" href="index.html"><img alt="GA" class="mark" src="ga-logo.png"/><span class="lname">Guido Avogadro</span></a>
+<nav class="links">
+<a href="index.html#work">Work</a>
+<a href="index.html#about">About</a>
+<a href="index.html#expertise">Expertise</a>
+</nav>
+<a class="btn dark sm" href="index.html#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup">Get in touch</span></span></a>
+</div>
 </header>
-
 <main>
-
-  <!-- HERO -->
-  <section class="phero wrap" id="overview">
-    <a class="btn ghost sm back" href="index.html#work"><span class="lw"><span class="l">&larr; All projects</span><span class="l dup">&larr; All projects</span></span></a>
-    <h1 class="rv">Finding your mover shouldn&rsquo;t feel like moving</h1>
-    <p class="lede rv d1">A product design case study on improving moveBuddha&rsquo;s mover profile. I combined behavioral data, AI-assisted research, conversion-focused design and rapid prototyping to make the path to a quote clearer.</p>
-    <div class="pfacts rv d2">
-      <div class="f"><div class="k">Product</div><div class="v">moveBuddha</div></div>
-      <div class="f"><div class="k">Role</div><div class="v">Lead Product Designer</div></div>
-      <div class="f"><div class="k">Scope</div><div class="v">Mover profile and quote funnel</div></div>
-      <div class="f"><div class="k">Year</div><div class="v">2026</div></div>
-    </div>
-  </section>
-
-  <!-- BEFORE / AFTER -->
-  <section class="psec wrap" id="compare">
-    <div class="ba rv" id="ba">
-      <img src="mb-hero.jpg" alt="Redesigned moveBuddha mover profile for Applewhite Movers shown on a laptop">
-      <div class="ba-screen">
-        <div class="ba-before"><img src="mb-before.jpg" alt="Previous moveBuddha mover profile for Apple Movers"></div>
-        <input class="ba-range" id="baRange" type="range" min="0" max="100" value="50" aria-label="Drag to compare. Left is before, right is after.">
-        <div class="ba-line"><span class="ba-knob" aria-hidden="true">&lsaquo;&rsaquo;</span></div>
-        <span class="ba-tag b">Before</span>
-        <span class="ba-tag a">After</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- BIG STATEMENT -->
-  <section class="pstmt wrap">
-    <h2 class="rv">Before asking for a quote, the page has to answer two things: <span class="soft">can I trust this mover, and what will it cost?</span></h2>
-  </section>
-
-  <!-- PROBLEM + BASELINE -->
-  <section class="psec wrap" id="problem">
-    <h2 class="rv">The problem and the baseline</h2>
-    <p class="desc rv d1">Visitors reached the mover profile but few turned into quote requests. I combined funnel data, heatmaps and session recordings with AI-assisted synthesis: Claude helped organize around 120 recording notes and review excerpts into recurring friction themes. I checked those themes against the original evidence before turning them into three design opportunities: make trust signals easier to scan, surface price context earlier, and create one clear next step.</p>
-    <div class="metrics">
-      <div class="metric rv"><span class="mv">2.1%</span><div class="ml">Mobile profile to quote request rate (baseline)</div></div>
-      <div class="metric rv d1"><span class="mv">54%</span><div class="ml">Bounce rate on mover profiles (baseline)</div></div>
-      <div class="metric rv d2"><span class="mv">3.4%</span><div class="ml">Click to call rate (baseline)</div></div>
-    </div>
-  </section>
-
-  <!-- JOURNEY -->
-  <section class="psec wrap" id="journey">
-    <h2 class="rv">Turning user questions into design decisions</h2>
-    <p class="desc rv d1">The redesign follows the questions people need answered before they are ready to contact a mover. Each change addresses a friction point found in the research.</p>
-    <div class="jr">
-      <div class="jc rv">
-        <div class="q"><small>Question 1</small>Can I trust them?</div>
-        <div class="row bf"><b>Before</b>Rating and complaints buried in paragraphs</div>
-        <div class="row af"><b>After</b>Sub-scores, top praise and top complaint at a glance</div>
-        <div class="shot"><img src="mb-crop-evidence.jpg" alt="Sub-scores for efficiency, pricing and reliability, with the most common praise and complaint"></div>
-      </div>
-      <div class="jc rv d1">
-        <div class="q"><small>Question 2</small>What will it cost?</div>
-        <div class="row bf"><b>Before</b>No price until far down the page</div>
-        <div class="row af"><b>After</b>State average hourly rate right above the button</div>
-        <div class="shot"><img src="mb-crop-price.jpg" alt="$127 average hourly rate in Alabama above the Get a Quote button"></div>
-      </div>
-      <div class="jc rv d2">
-        <div class="q"><small>Question 3</small>What do I do next?</div>
-        <div class="row bf"><b>Before</b>Score on one side, button on the other</div>
-        <div class="row af"><b>After</b>One panel: quote first, call second</div>
-        <div class="shot"><img src="mb-crop-actions.jpg" alt="Get a Quote as the filled button and Call as the outlined button"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- STRUCTURE -->
-  <section class="psec wrap" id="structure">
-    <h2 class="rv">The quote button never leaves reach</h2>
-    <p class="desc rv d1">The layout keeps the next step close to the evidence: on mobile, the quote action follows the key information; on desktop, it stays in a sticky column. I turned the selected direction into an interactive prototype in one day to evaluate the flow on real phones, not only in static Figma frames.</p>
-    <div class="wf2 rv d2">
-      <figure>
-        <div class="wf2-scr phn">
-          <div class="blk t1 b1">Mover</div>
-          <div class="blk t2 b2">Scores &amp; reviews</div>
-          <div class="blk hl b3">Price, quote, call<i></i><i></i></div>
-          <div class="blk t4 b4">Services, facts, more reviews</div>
-        </div>
-        <figcaption>Mobile</figcaption>
-      </figure>
-      <figure>
-        <div class="wf2-scr dk">
-          <div class="wf2-col">
-            <div class="blk t1 b1">Mover</div>
-            <div class="blk t2 b2">Scores &amp; reviews</div>
-            <div class="blk t4 b4">Services, facts, more reviews</div>
-          </div>
-          <div class="blk hl b3"><small>Sticky</small>Price, quote, call<i></i><i></i></div>
-        </div>
-        <figcaption>Desktop</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- LIVE PROTOTYPE -->
-  <section class="psec wrap" id="prototype">
-    <div class="proto rv">
-      <div>
-        <h2>Try the prototype</h2>
-        <p class="desc">Built with Claude straight from the Figma file. Scroll the profile, tap a score and request a quote.</p>
-        <a class="btn dark" href="movebuddha-prototype/" target="_blank" rel="noopener"><span class="lw"><span class="l">Open full screen &nearr;</span><span class="l dup">Open full screen &nearr;</span></span></a>
-      </div>
-      <div class="proto-phone">
-        <div class="proto-screen" id="protoScreen">
-          <div class="proto-island" aria-hidden="true"></div>
-          <div class="proto-status" aria-hidden="true"><span>9:41</span><svg viewBox="0 0 66 12"><rect x="0" y="7" width="3" height="5" rx="1" fill="#000"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#000"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#000"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#000"/><path d="M28 4.5a9 9 0 0112 0l-1.4 1.5a7 7 0 00-9.2 0zM30.6 7.3a5 5 0 016.8 0L34 11z" fill="#000"/><rect x="45" y="1" width="18" height="10" rx="3" fill="none" stroke="#000" stroke-opacity=".4"/><rect x="47" y="3" width="13" height="6" rx="1.5" fill="#000"/><rect x="64" y="4" width="1.5" height="4" rx=".7" fill="#000" fill-opacity=".4"/></svg></div>
-          <iframe src="movebuddha-prototype/" title="Interactive moveBuddha mover profile prototype" loading="lazy"></iframe>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- MOBILE FLOW -->
-  <section class="psec wrap" id="mobile">
-    <h2 class="rv">Calling, without surprises</h2>
-    <p class="desc rv d1">On mobile, the secondary call action offers to save the mover&rsquo;s contact first, helping people recognize the business when they call back. This supports the same goal: making the next step clearer and more reassuring.</p>
-    <div class="pimg rv d2"><img src="mb-call-flow.jpg" alt="Mobile mover profile, call confirmation sheet and the resulting call log with and without the saved contact"></div>
-  </section>
-
-  <!-- SYSTEM -->
-  <section class="psec wrap" id="system">
-    <h2 class="rv">Price before the ask, across the site</h2>
-    <p class="desc rv d1">I extended the pricing principle beyond the mover profile: route pages open with a cost estimate before listing movers, giving people useful context earlier in their journey.</p>
-    <div class="pimg tall rv d2"><img src="mb-route.jpg" alt="Route page from Los Angeles to Houston with an estimated cost and time summary, shown on a laptop"></div>
-  </section>
-
-  <!-- RESULTS (BORRADOR: reemplazar cada [ ] con el dato real del reporte del test antes de publicar) -->
-  <section class="psec wrap" id="results">
-    <h2 class="rv">Results</h2>
-    <p class="desc rv d1">I ran a 50/50 A/B test on mobile for [W] weeks, with [N] sessions per variant. The new profile was compared against the live page as control.</p>
-    <div class="metrics">
-      <div class="metric rv"><span class="mv">[+X%]</span><div class="ml">Relative lift in mobile quote requests ([A]% to [B]%), at [C]% confidence</div></div>
-      <div class="metric rv d1"><span class="mv">[A]% to [B]%</span><div class="ml">Click to call, the guardrail. Bounce went from [A]% to [B]%</div></div>
-      <div class="metric rv d2"><span class="mv">[A]% to [B]%</span><div class="ml">Quote to booked move, to check that more quotes did not mean worse leads</div></div>
-    </div>
-    <p class="mnote rv">Measured with [herramienta] between [fecha inicio] and [fecha fin].</p>
-  </section>
-
-  <!-- THANKS + NEXT -->
-  <section class="thanks wrap">
-    <span class="em rv">&#128075;</span>
-    <h2 class="rv d1">Thank you for viewing!</h2>
-    <a class="pcard wide rv d2" href="project-1.html">
-      <div class="media">
-        <div class="inner"><img src="cu-home.png" alt="CookUnity weekly meal menu interface"></div>
-        <span class="arrow">&rarr;</span>
-      </div>
-      <div class="cap"><span class="t">CookUnity</span><span class="m">Subscription &middot; 2019&ndash;2021</span></div>
-    </a>
-  </section>
-
+<!-- HERO -->
+<section class="phero wrap" id="overview">
+<a class="btn ghost sm back" href="index.html#work"><span class="lw"><span class="l">← All projects</span><span class="l dup">← All projects</span></span></a>
+<h1 class="rv">Finding your mover shouldn’t feel like moving</h1>
+<p class="lede rv d1">A product design case study focused on helping people compare movers and request a quote with more confidence.</p>
+<div class="pfacts rv d2">
+<div class="f"><div class="k">Product</div><div class="v">moveBuddha</div></div>
+<div class="f"><div class="k">Role</div><div class="v">Product Designer · sole designer on this scope</div></div>
+<div class="f"><div class="k">Scope</div><div class="v">Mover profile and quote funnel</div></div>
+<div class="f"><div class="k">Year</div><div class="v">2026</div></div>
+</div>
+</section>
+<!-- BEFORE / AFTER -->
+<section class="psec wrap" id="compare">
+<div class="ba rv" id="ba">
+<img alt="Redesigned moveBuddha mover profile for Applewhite Movers shown on a laptop" src="mb-hero.jpg"/>
+<div class="ba-screen">
+<div class="ba-before"><img alt="Previous moveBuddha mover profile for Applewhite Movers" src="mb-before.jpg"/></div>
+<input aria-label="Drag to compare. Left is before, right is after." class="ba-range" id="baRange" max="100" min="0" type="range" value="50"/>
+<div class="ba-line"><span aria-hidden="true" class="ba-knob">‹›</span></div>
+<span class="ba-tag b">Before</span>
+<span class="ba-tag a">After</span>
+</div>
+</div>
+</section>
+<!-- BIG STATEMENT -->
+<section class="pstmt wrap">
+<h2 class="rv">Before requesting a quote, people need to know: <span class="soft">can I trust this mover, what will it cost, and what should I do next?</span></h2>
+</section>
+<!-- PROBLEM + BASELINE -->
+<section class="psec wrap" id="problem">
+<h2 class="rv">The problem and the baseline</h2>
+<p class="desc rv d1">Many visitors reached mover profiles, but few continued to request a quote. As the only designer on this scope, I kept the research focused and worked with evidence already available in the product. I reviewed funnel data to locate the drop off, heatmaps to understand which parts of the profile attracted attention, session recordings to see how people moved through the page, and customer reviews to understand their concerns. Claude helped me organize around 120 existing notes and review excerpts into recurring themes. I checked those themes against the original material before turning them into design priorities. Three opportunities stood out: make trust signals easier to scan, show price context earlier, and clarify the next step. The metrics below are the available baseline figures.</p>
+<div class="metrics">
+<div class="metric rv"><span class="mv">2.1%</span><div class="ml">Mobile profile to quote request conversion · baseline</div></div>
+<div class="metric rv d1"><span class="mv">54%</span><div class="ml">Mover profile bounce rate · baseline; device scope to confirm</div></div>
+<div class="metric rv d2"><span class="mv">3.4%</span><div class="ml">Click to call rate · baseline; device scope to confirm</div></div>
+</div>
+<div class="research-grid" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px">
+<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Funnel data</b><span style="color:var(--mid);font-size:14px">Where users dropped off between profile visits and quote requests.</span></div>
+<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Heatmaps</b><span style="color:var(--mid);font-size:14px">Which profile areas received clicks and how far users scrolled.</span></div>
+<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Session recordings</b><span style="color:var(--mid);font-size:14px">How individual users navigated, hesitated and reached or missed key actions.</span></div>
+<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Customer reviews</b><span style="color:var(--mid);font-size:14px">How customers described trust, pricing and service concerns.</span></div>
+</div>
+<p class="desc rv d1" style="margin-top:18px;font-size:14px">I treated these sources as complementary. Funnel data quantified the drop off, behavioral tools added context, and reviews helped explain the concerns behind the journey. I looked for recurring themes across sources rather than drawing conclusions from a single recording or heatmap.</p>
+</section>
+<!-- JOURNEY -->
+<section class="psec wrap" id="journey">
+<h2 class="rv">Turning user questions into design decisions</h2>
+<p class="desc rv d1">I prioritized changes that addressed the main barriers to contacting a mover: trust, price clarity and the next step.</p>
+<div class="jr">
+<div class="jc rv">
+<div class="q"><small>Question 1</small>Can I trust them?</div>
+<div class="row bf"><b>Before</b>Ratings and complaints hard to scan</div>
+<div class="row af"><b>After</b>Sub-scores, top praise and complaint at a glance</div>
+<div class="shot"><img alt="Sub-scores for efficiency, pricing and reliability, with the most common praise and complaint" src="mb-crop-evidence.jpg"/></div>
+</div>
+<div class="jc rv d1">
+<div class="q"><small>Question 2</small>What will it cost?</div>
+<div class="row bf"><b>Before</b>Price information buried lower on the page</div>
+<div class="row af"><b>After</b>Show the state average hourly rate above the CTA</div>
+<div class="shot"><img alt="$127 average hourly rate in Alabama above the Get a Quote button" src="mb-crop-price.jpg"/></div>
+</div>
+<div class="jc rv d2">
+<div class="q"><small>Question 3</small>What do I do next?</div>
+<div class="row bf"><b>Before</b>Information and actions separated</div>
+<div class="row af"><b>After</b>One panel with quote first, call second</div>
+<div class="shot"><img alt="Get a Quote as the filled button and Call as the outlined button" src="mb-crop-actions.jpg"/></div>
+</div>
+</div>
+</section>
+<!-- STRUCTURE -->
+<section class="psec wrap" id="structure">
+<h2 class="rv">The quote action stays close to the decision</h2>
+<p class="desc rv d1">I kept the quote action close to the information people need to decide. On mobile, it follows the key details. On desktop, it stays in a sticky column. I built an interactive prototype in one day to check the flow on actual phone screens, beyond static Figma frames.</p>
+<div class="wf2 rv d2">
+<figure>
+<div class="wf2-scr phn">
+<div class="blk t1 b1">Mover</div>
+<div class="blk t2 b2">Scores &amp; reviews</div>
+<div class="blk hl b3">Price, quote, call<i></i><i></i></div>
+<div class="blk t4 b4">Services, facts, more reviews</div>
+</div>
+<figcaption>Mobile</figcaption>
+</figure>
+<figure>
+<div class="wf2-scr dk">
+<div class="wf2-col">
+<div class="blk t1 b1">Mover</div>
+<div class="blk t2 b2">Scores &amp; reviews</div>
+<div class="blk t4 b4">Services, facts, more reviews</div>
+</div>
+<div class="blk hl b3"><small>Sticky</small>Price, quote, call<i></i><i></i></div>
+</div>
+<figcaption>Desktop</figcaption>
+</figure>
+</div>
+</section>
+<!-- MOBILE FLOW -->
+<section class="psec wrap" id="mobile">
+<h2 class="rv">Calling, without surprises</h2>
+<p class="desc rv d1">On mobile, the call action first offers to save the mover’s contact. This makes it easier to recognize the business when calling back and makes the action clearer.</p>
+<div class="pimg rv d2"><img alt="Mobile mover profile, call confirmation sheet and the resulting call log with and without the saved contact" src="mb-call-flow.jpg"/></div>
+</section>
+<!-- SYSTEM -->
+<section class="psec wrap" id="system">
+<h2 class="rv">Price before the ask, across the site</h2>
+<p class="desc rv d1">I applied the same idea to route pages, showing an estimated moving cost before the list of movers so people get price context earlier.</p>
+<div class="pimg tall rv d2"><img alt="Route page from Los Angeles to Houston with an estimated cost and time summary, shown on a laptop" src="mb-route.jpg"/></div>
+</section>
+<!-- OUTCOME -->
+<section class="psec wrap" id="results">
+<h2 class="rv">Outcome</h2>
+<p class="desc rv d1">Working as the sole designer on this scope, I took the project from reviewing existing evidence through design and prototyping. The outcome was a clearer mover profile and quote journey, with trust signals, price context and contact actions brought into one decision flow. I also extended the pricing approach to route pages and gave product and engineering an interactive prototype to review.</p>
+<div class="metrics plan">
+<div class="metric rv"><div class="k">Research synthesis</div><span class="mv">3</span><div class="ml">Core friction areas: trust, price clarity and next step.</div></div>
+<div class="metric rv d1"><div class="k">Design scope</div><span class="mv">2</span><div class="ml">Connected experiences: mover profiles and route pages.</div></div>
+<div class="metric rv d2"><div class="k">Prototype</div><span class="mv">1 day</span><div class="ml">From selected Figma direction to an interactive flow.</div></div>
+</div>
+<p class="desc rv d1" style="margin-top:22px">The next step was to validate the design against the baseline with a controlled test. The primary measure would be completed mobile quote requests per eligible user, with click to call and downstream lead quality as guardrails. Before testing, I would confirm the metric definitions, device scope and baseline denominator.</p>
+</section>
+<!-- LIVE PROTOTYPE -->
+<section class="psec wrap" id="prototype">
+<div class="proto rv">
+<div>
+<h2>See it working</h2>
+<p class="desc">I used Claude to turn the Figma direction into an interactive prototype. Try the three key interactions:</p>
+<ol class="proto-try">
+<li><small>Can I trust them?</small><span>Tap the info icon next to a score</span></li>
+<li><small>What will it cost?</small><span>Scroll down to see the price and quote action</span></li>
+<li><small>What do I do next?</small><span>Tap Call to save the mover’s contact</span></li>
+</ol>
+<a class="btn dark" href="movebuddha-prototype/?v=4" rel="noopener" target="_blank"><span class="lw"><span class="l">Open full screen ↗</span><span class="l dup">Open full screen ↗</span></span></a>
+</div>
+<div class="proto-phone">
+<div class="proto-screen" id="protoScreen">
+<div aria-hidden="true" class="proto-island"></div>
+<div aria-hidden="true" class="proto-status"><span>9:41</span><svg viewbox="0 0 66 12"><rect fill="#000" height="5" rx="1" width="3" x="0" y="7"></rect><rect fill="#000" height="7" rx="1" width="3" x="5" y="5"></rect><rect fill="#000" height="9" rx="1" width="3" x="10" y="3"></rect><rect fill="#000" height="12" rx="1" width="3" x="15" y="0"></rect><path d="M28 4.5a9 9 0 0112 0l-1.4 1.5a7 7 0 00-9.2 0zM30.6 7.3a5 5 0 016.8 0L34 11z" fill="#000"></path><rect fill="none" height="10" rx="3" stroke="#000" stroke-opacity=".4" width="18" x="45" y="1"></rect><rect fill="#000" height="6" rx="1.5" width="13" x="47" y="3"></rect><rect fill="#000" fill-opacity=".4" height="4" rx=".7" width="1.5" x="64" y="4"></rect></svg></div>
+<div aria-hidden="true" class="proto-home"><i></i></div>
+<iframe loading="lazy" src="movebuddha-prototype/?v=4" title="Interactive moveBuddha mover profile prototype"></iframe>
+</div>
+</div>
+</div>
+</section>
+<!-- THANKS + NEXT -->
+<section class="thanks wrap">
+<span class="em rv">👋</span>
+<h2 class="rv d1">Thank you for viewing!</h2>
+<a class="pcard wide rv d2" href="project-1.html">
+<div class="media">
+<div class="inner"><img alt="CookUnity weekly meal menu interface" src="cu-home.png"/></div>
+<span class="arrow">→</span>
+</div>
+<div class="cap"><span class="t">CookUnity</span><span class="m">Subscription · 2019–2021</span></div>
+</a>
+</section>
 </main>
-
 <footer>
-  <div class="wrap fin">
-    <span>&copy; 2026 <b>Guido Avogadro</b></span>
-    <span>Designed &amp; coded by me in Buenos Aires</span>
-  </div>
+<div class="wrap fin">
+<span>© 2026 <b>Guido Avogadro</b></span>
+<span>Designed &amp; coded by me in Buenos Aires</span>
+</div>
 </footer>
-
 <script>
 var hd=document.getElementById('hd'),pb=document.getElementById('pb');
 addEventListener('scroll',function(){
@@ -729,7 +735,7 @@ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 
 /* prototype: render at a 402px iPhone viewport and scale to the frame */
-(function(){var sc=document.getElementById('protoScreen');if(!sc)return;var f=sc.querySelector('iframe');function fit(){var k=sc.clientWidth/402;f.style.transform='scale('+k+')'}fit();addEventListener('resize',fit)})();
+(function(){var sc=document.getElementById('protoScreen');if(!sc)return;var f=sc.querySelector('iframe');function fit(){var k=sc.clientWidth/402;f.style.transform='scale('+k+')';f.style.top=(44*k)+'px'}fit();addEventListener('resize',fit)})();
 
 /* before / after */
 (function(){
@@ -747,5 +753,4 @@ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 </script>
 </div>
-
 </body></html>
