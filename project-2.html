@@ -506,7 +506,7 @@ footer .fin b{color:var(--ink);font-weight:600}
 .dk .blk.hl{align-self:start}
 .metrics.plan .metric{display:flex;flex-direction:column;align-items:flex-start}
 .metrics.plan .k{font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-bottom:14px}
-.metrics.plan .mv{font-size:clamp(1.35rem,2.4vw,1.75rem);border-bottom:0;padding-bottom:0;margin-bottom:10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.metrics.plan .mv .pre,.metrics.plan .mv .post{font-size:1em;letter-spacing:-.02em}.metrics.plan .mv .pre{font-weight:550;color:var(--ink)}.metrics.plan .mv .arrow{font-size:.9em;color:var(--mid);font-weight:400}.metrics.plan .mv .post{font-weight:650;color:#16845b}.metrics.plan .ml{font-size:14px}
+.metrics.plan .mv{font-size:clamp(1.8rem,3.4vw,2.6rem);border-bottom:0;padding-bottom:0;margin-bottom:10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.metrics.plan .mv .pre,.metrics.plan .mv .post{font-size:1em;letter-spacing:-.02em}.metrics.plan .mv .pre{font-weight:550;color:var(--ink)}.metrics.plan .mv .arrow{font-size:.9em;color:var(--mid);font-weight:400}.metrics.plan .mv .post{font-weight:650;color:#16845b}.metrics.plan .ml{font-size:14px}
 .metrics.plan .ml{font-size:14px}
 /* ---------- live prototype ---------- */
 .proto{display:grid;grid-template-columns:1fr auto;gap:clamp(28px,5vw,72px);align-items:center;background:var(--ph);border-radius:var(--r);padding:clamp(24px,4vw,56px)}
@@ -526,7 +526,8 @@ footer .fin b{color:var(--ink);font-weight:600}
 .proto-demo:hover,.proto-demo:focus-visible{background:#f7f8fa}
 .proto-demo small{display:block;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:5px}
 .proto-demo span{display:flex;align-items:center;justify-content:space-between;gap:12px;font-family:var(--disp);font-weight:600;font-size:14px;letter-spacing:-.01em}
-.proto-demo i{font-style:normal;font-size:18px;color:var(--link)}
+.proto-demo i{font-style:normal;font-size:25px;line-height:1;color:var(--mid);font-weight:400;transition:transform .2s,color .2s}.proto-demo:hover i{transform:translateX(3px);color:var(--link)}
+.btn .external-icon{width:15px;height:15px;display:inline-block;vertical-align:-2px;margin-left:5px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .proto-demo:focus-visible{outline:2px solid var(--link);outline-offset:-3px}
 .proto-phone{justify-self:end}
 .proto-screen iframe{display:block}
@@ -701,11 +702,11 @@ footer .fin b{color:var(--ink);font-weight:600}
 <h2>See it working</h2>
 <p class="desc">I used Claude to turn the Figma designs into an interactive prototype. Try these three interactions:</p>
 <ol class="proto-try">
-<li><button type="button" class="proto-demo" data-demo="trust"><small>Can I trust them?</small><span>Tap to open the score explanation <i aria-hidden="true">↗</i></span></button></li>
-<li><button type="button" class="proto-demo" data-demo="cost"><small>What will it cost?</small><span>Tap to jump to the price and quote action <i aria-hidden="true">↗</i></span></button></li>
-<li><button type="button" class="proto-demo" data-demo="next"><small>What do I do next?</small><span>Tap to try the Call and save contact flow <i aria-hidden="true">↗</i></span></button></li>
+<li><button type="button" class="proto-demo" data-demo="trust"><small>Can I trust them?</small><span>Tap to open the score explanation <i aria-hidden="true">›</i></span></button></li>
+<li><button type="button" class="proto-demo" data-demo="cost"><small>What will it cost?</small><span>Tap to jump to the price and quote action <i aria-hidden="true">›</i></span></button></li>
+<li><button type="button" class="proto-demo" data-demo="next"><small>What do I do next?</small><span>Tap to try the Call and save contact flow <i aria-hidden="true">›</i></span></button></li>
 </ol>
-<a class="btn dark" href="movebuddha-prototype/?v=4" rel="noopener" target="_blank"><span class="lw"><span class="l">Open full screen ↗</span><span class="l dup">Open full screen ↗</span></span></a>
+<a class="btn dark" href="movebuddha-prototype/?v=4" rel="noopener" target="_blank"><span class="lw"><span class="l">Open full screen <svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5M14 2 7 9"/><path d="M12 9v4H3V4h4"/></svg></span><span class="l dup">Open full screen <svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5M14 2 7 9"/><path d="M12 9v4H3V4h4"/></svg></span></span></a>
 </div>
 <div class="proto-phone">
 <div class="proto-screen" id="protoScreen">
