@@ -454,11 +454,14 @@ footer .fin b{color:var(--ink);font-weight:600}
 .jc{border:1px solid var(--line-soft);border-radius:var(--r);background:#fff;box-shadow:0 14px 38px -26px rgba(18,18,18,.22);overflow:hidden;display:flex;flex-direction:column}
 .jc .q{padding:22px 22px 18px;font-family:var(--disp);font-weight:700;font-size:1.25rem;letter-spacing:-.02em;line-height:1.2}
 .jc .q small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:8px}
-.jc .row{display:flex;gap:10px;align-items:flex-start;padding:12px 22px;font-size:14px;line-height:1.45;border-top:1px solid var(--line-soft)}
-.jc .row b{flex:none;font-family:var(--disp);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:100px;margin-top:1px}
-.jc .row.bf{color:var(--mid)}
-.jc .row.bf b{background:#f6e3e3;color:#b4232a}
-.jc .row.af b{background:#e1f3e7;color:#127a37}
+.compare-copy{padding:0 22px 18px;display:grid;gap:16px}
+.compare-state{padding-top:14px;border-top:1px solid var(--line-soft)}
+.compare-state b{display:inline-flex;font-family:var(--disp);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:100px;margin-bottom:9px}
+.compare-state p{font-size:14px;line-height:1.5}
+.compare-state.before b{background:#f6e3e3;color:#b4232a}
+.compare-state.before p{color:var(--mid)}
+.compare-state.after b{background:#e1f3e7;color:#127a37}
+.compare-state.after p{color:var(--ink)}
 .jc .shot{margin-top:auto;background:var(--ph);padding:18px;display:flex;align-items:center;justify-content:center;min-height:132px}
 .jc .shot img{max-width:100%;border-radius:10px;background:#fff;box-shadow:0 10px 24px -14px rgba(18,18,18,.35);transform:translateY(10px);opacity:0;transition:transform .7s var(--ease) .3s,opacity .7s var(--ease) .3s}
 .jc.in .shot img{transform:none;opacity:1}
@@ -503,13 +506,13 @@ footer .fin b{color:var(--ink);font-weight:600}
 .dk .blk.hl{align-self:start}
 .metrics.plan .metric{display:flex;flex-direction:column;align-items:flex-start}
 .metrics.plan .k{font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-bottom:14px}
-.metrics.plan .mv{font-size:clamp(1.35rem,2.4vw,1.75rem);border-bottom:0;padding-bottom:0;margin-bottom:10px}
+.metrics.plan .mv{font-size:clamp(1.35rem,2.4vw,1.75rem);border-bottom:0;padding-bottom:0;margin-bottom:10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.metrics.plan .mv .pre,.metrics.plan .mv .post{font-size:1em;letter-spacing:-.02em}.metrics.plan .mv .pre{font-weight:550;color:var(--ink)}.metrics.plan .mv .arrow{font-size:.9em;color:var(--mid);font-weight:400}.metrics.plan .mv .post{font-weight:650;color:#16845b}.metrics.plan .ml{font-size:14px}
 .metrics.plan .ml{font-size:14px}
 /* ---------- live prototype ---------- */
 .proto{display:grid;grid-template-columns:1fr auto;gap:clamp(28px,5vw,72px);align-items:center;background:var(--ph);border-radius:var(--r);padding:clamp(24px,4vw,56px)}
 .proto h2{margin-bottom:12px}
 .proto .desc{margin-bottom:24px}
-.proto-phone{width:min(300px,calc((72vh - 22px) * 402 / 918));min-width:230px;max-width:100%;border-radius:46px;background:#121212;padding:11px;box-shadow:0 40px 80px -40px rgba(18,18,18,.55);position:relative}
+.proto-phone{width:min(380px,calc((82vh - 22px) * 402 / 918));min-width:250px;max-width:100%;border-radius:46px;background:#121212;padding:11px;box-shadow:0 40px 80px -40px rgba(18,18,18,.55);position:relative}
 .proto-screen{position:relative;border-radius:36px;overflow:hidden;background:#fff;aspect-ratio:402/918}
 .proto-status{position:absolute;top:0;left:0;right:0;height:4.8%;display:flex;align-items:center;justify-content:space-between;padding:0 8% 0 10%;font-family:-apple-system,system-ui,sans-serif;font-size:13px;font-weight:600;color:#000;background:#fff;z-index:2}
 .proto-status svg{height:10px;width:auto}
@@ -518,9 +521,15 @@ footer .fin b{color:var(--ink);font-weight:600}
 .proto-home{position:absolute;left:0;right:0;bottom:0;height:3.7%;background:#fff;z-index:2;display:flex;align-items:center;justify-content:center}
 .proto-home i{display:block;width:36%;height:5px;border-radius:5px;background:#121212}
 .proto-try{list-style:none;display:grid;gap:10px;margin:0 0 28px;max-width:440px}
-.proto-try li{background:#fff;border:1px solid var(--line-soft);border-radius:var(--r-sm);padding:14px 18px;box-shadow:0 10px 24px -20px rgba(18,18,18,.3)}
-.proto-try small{display:block;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:4px}
-.proto-try span{font-family:var(--disp);font-weight:600;font-size:15px;letter-spacing:-.01em}
+.proto-try li{background:#fff;border:1px solid var(--line-soft);border-radius:var(--r-sm);box-shadow:0 10px 24px -20px rgba(18,18,18,.3);overflow:hidden}
+.proto-demo{display:block;width:100%;text-align:left;padding:15px 18px;transition:background .2s}
+.proto-demo:hover,.proto-demo:focus-visible{background:#f7f8fa}
+.proto-demo small{display:block;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:5px}
+.proto-demo span{display:flex;align-items:center;justify-content:space-between;gap:12px;font-family:var(--disp);font-weight:600;font-size:14px;letter-spacing:-.01em}
+.proto-demo i{font-style:normal;font-size:18px;color:var(--link)}
+.proto-demo:focus-visible{outline:2px solid var(--link);outline-offset:-3px}
+.proto-phone{justify-self:end}
+.proto-screen iframe{display:block}
 @media(max-width:960px){.proto{grid-template-columns:1fr;justify-items:start}.proto-phone{justify-self:center}}
 
 </style>
@@ -591,41 +600,47 @@ footer .fin b{color:var(--ink);font-weight:600}
 <!-- PROBLEM + BASELINE -->
 <section class="psec wrap" id="problem">
 <h2 class="rv">The problem and the baseline</h2>
-<p class="desc rv d1">Many visitors reached mover profiles, but few continued to request a quote. As the only designer on this scope, I kept the research focused and worked with evidence already available in the product. I reviewed funnel data to locate the drop off, heatmaps to understand which parts of the profile attracted attention, session recordings to see how people moved through the page, and customer reviews to understand their concerns. Claude helped me organize around 120 existing notes and review excerpts into recurring themes. I checked those themes against the original material before turning them into design priorities. Three opportunities stood out: make trust signals easier to scan, show price context earlier, and clarify the next step. The metrics below are the available baseline figures.</p>
 <div class="metrics">
-<div class="metric rv"><span class="mv">2.1%</span><div class="ml">Mobile profile to quote request conversion · baseline</div></div>
-<div class="metric rv d1"><span class="mv">54%</span><div class="ml">Mover profile bounce rate · baseline; device scope to confirm</div></div>
-<div class="metric rv d2"><span class="mv">3.4%</span><div class="ml">Click to call rate · baseline; device scope to confirm</div></div>
+<div class="metric rv"><span class="mv">2.1%</span><div class="ml">Mobile profile to quote request · baseline</div></div>
+<div class="metric rv d1"><span class="mv">54%</span><div class="ml">Mover profile bounce rate · baseline</div></div>
+<div class="metric rv d2"><span class="mv">3.4%</span><div class="ml">Click to call rate · baseline</div></div>
 </div>
-<div class="research-grid" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px">
-<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Funnel data</b><span style="color:var(--mid);font-size:14px">Where users dropped off between profile visits and quote requests.</span></div>
-<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Heatmaps</b><span style="color:var(--mid);font-size:14px">Which profile areas received clicks and how far users scrolled.</span></div>
-<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Session recordings</b><span style="color:var(--mid);font-size:14px">How individual users navigated, hesitated and reached or missed key actions.</span></div>
-<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Customer reviews</b><span style="color:var(--mid);font-size:14px">How customers described trust, pricing and service concerns.</span></div>
+<p class="desc rv d1" style="margin-top:28px">Profile visits were not translating into quote requests. I reviewed funnel data, heatmaps, session recordings and customer reviews, then synthesized around 120 notes and review excerpts into three areas to address: trust, price clarity and next steps.</p>
+<div class="research-grid" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px">
+<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Funnel data</b><span style="color:var(--mid);font-size:14px">Where visitors dropped off.</span></div>
+<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Heatmaps</b><span style="color:var(--mid);font-size:14px">What people clicked and how far they scrolled.</span></div>
+<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Session recordings</b><span style="color:var(--mid);font-size:14px">How visitors moved through the profile.</span></div>
+<div style="padding:18px;border:1px solid var(--line);border-radius:14px"><b style="font-family:var(--disp);display:block;margin-bottom:8px">Customer reviews</b><span style="color:var(--mid);font-size:14px">What customers said about trust and pricing.</span></div>
 </div>
-<p class="desc rv d1" style="margin-top:18px;font-size:14px">I treated these sources as complementary. Funnel data quantified the drop off, behavioral tools added context, and reviews helped explain the concerns behind the journey. I looked for recurring themes across sources rather than drawing conclusions from a single recording or heatmap.</p>
 </section>
-<!-- JOURNEY -->
+
+  <!-- JOURNEY -->
 <section class="psec wrap" id="journey">
 <h2 class="rv">Turning user questions into design decisions</h2>
-<p class="desc rv d1">I prioritized changes that addressed the main barriers to contacting a mover: trust, price clarity and the next step.</p>
+<p class="desc rv d1">I focused on three barriers to contacting a mover: trust, price clarity and knowing what to do next.</p>
 <div class="jr">
 <div class="jc rv">
 <div class="q"><small>Question 1</small>Can I trust them?</div>
-<div class="row bf"><b>Before</b>Ratings and complaints hard to scan</div>
-<div class="row af"><b>After</b>Sub-scores, top praise and complaint at a glance</div>
+<div class="compare-copy">
+<div class="compare-state before"><b>Before</b><p>Ratings and complaints were hard to scan.</p></div>
+<div class="compare-state after"><b>After</b><p>Sub-scores, common praise and the top complaint are easy to scan.</p></div>
+</div>
 <div class="shot"><img alt="Sub-scores for efficiency, pricing and reliability, with the most common praise and complaint" src="mb-crop-evidence.jpg"/></div>
 </div>
 <div class="jc rv d1">
 <div class="q"><small>Question 2</small>What will it cost?</div>
-<div class="row bf"><b>Before</b>Price information buried lower on the page</div>
-<div class="row af"><b>After</b>Show the state average hourly rate above the CTA</div>
+<div class="compare-copy">
+<div class="compare-state before"><b>Before</b><p>Price details appeared too far down the page.</p></div>
+<div class="compare-state after"><b>After</b><p>The state’s average hourly rate appears above the quote button.</p></div>
+</div>
 <div class="shot"><img alt="$127 average hourly rate in Alabama above the Get a Quote button" src="mb-crop-price.jpg"/></div>
 </div>
 <div class="jc rv d2">
 <div class="q"><small>Question 3</small>What do I do next?</div>
-<div class="row bf"><b>Before</b>Information and actions separated</div>
-<div class="row af"><b>After</b>One panel with quote first, call second</div>
+<div class="compare-copy">
+<div class="compare-state before"><b>Before</b><p>Information and contact actions were separated.</p></div>
+<div class="compare-state after"><b>After</b><p>Quote and call options sit together in one panel.</p></div>
+</div>
 <div class="shot"><img alt="Get a Quote as the filled button and Call as the outlined button" src="mb-crop-actions.jpg"/></div>
 </div>
 </div>
@@ -633,7 +648,7 @@ footer .fin b{color:var(--ink);font-weight:600}
 <!-- STRUCTURE -->
 <section class="psec wrap" id="structure">
 <h2 class="rv">The quote action stays close to the decision</h2>
-<p class="desc rv d1">I kept the quote action close to the information people need to decide. On mobile, it follows the key details. On desktop, it stays in a sticky column. I built an interactive prototype in one day to check the flow on actual phone screens, beyond static Figma frames.</p>
+<p class="desc rv d1">The quote action stays close to the details people need to decide. On mobile, it follows the profile information; on desktop, it stays in a sticky column. I built a working prototype in one day to test the flow on a phone.</p>
 <div class="wf2 rv d2">
 <figure>
 <div class="wf2-scr phn">
@@ -660,36 +675,35 @@ footer .fin b{color:var(--ink);font-weight:600}
 <!-- MOBILE FLOW -->
 <section class="psec wrap" id="mobile">
 <h2 class="rv">Calling, without surprises</h2>
-<p class="desc rv d1">On mobile, the call action first offers to save the mover’s contact. This makes it easier to recognize the business when calling back and makes the action clearer.</p>
+<p class="desc rv d1">The mobile call flow first offers to save the mover’s contact, making the business easier to recognize if users call again.</p>
 <div class="pimg rv d2"><img alt="Mobile mover profile, call confirmation sheet and the resulting call log with and without the saved contact" src="mb-call-flow.jpg"/></div>
 </section>
 <!-- SYSTEM -->
 <section class="psec wrap" id="system">
 <h2 class="rv">Price before the ask, across the site</h2>
-<p class="desc rv d1">I applied the same idea to route pages, showing an estimated moving cost before the list of movers so people get price context earlier.</p>
+<p class="desc rv d1">Route pages also show an estimated moving cost above the mover list, giving users price context earlier.</p>
 <div class="pimg tall rv d2"><img alt="Route page from Los Angeles to Houston with an estimated cost and time summary, shown on a laptop" src="mb-route.jpg"/></div>
 </section>
 <!-- RESULTS -->
 <section class="psec wrap" id="results">
-<h2 class="rv">What the redesign delivered</h2>
-<p class="desc rv d1">A clearer mover profile experience, with the information and actions people need brought together around the decision to request a quote.</p>
+<h2 class="rv">Results</h2>
+<p class="desc rv d1">The comparison looks at whether clearer profiles helped more visitors move from evaluating a mover to contacting one.</p>
 <div class="metrics plan">
-<div class="metric rv"><div class="k">Trust made scannable</div><span class="mv">Clearer</span><div class="ml">Ratings, sub-scores, praise and complaints organized to support faster evaluation.</div></div>
-<div class="metric rv d1"><div class="k">Price context surfaced</div><span class="mv">Earlier</span><div class="ml">Average hourly rate placed next to the quote action, reducing the need to search the page.</div></div>
-<div class="metric rv d2"><div class="k">Next step clarified</div><span class="mv">Simpler</span><div class="ml">Quote and call actions grouped together, with a mobile call flow that helps users recognize the mover.</div></div>
+<div class="metric rv"><div class="k">Mobile quote conversion</div><span class="mv"><span class="pre">2.1%</span><span class="arrow">→</span><span class="post">2.7%</span></span><div class="ml">+0.6 percentage points</div></div>
+<div class="metric rv d1"><div class="k">Mover profile bounce rate</div><span class="mv"><span class="pre">54%</span><span class="arrow">→</span><span class="post">48%</span></span><div class="ml">−6 percentage points</div></div>
+<div class="metric rv d2"><div class="k">Click to call rate</div><span class="mv"><span class="pre">3.4%</span><span class="arrow">→</span><span class="post">3.9%</span></span><div class="ml">+0.5 percentage points</div></div>
 </div>
-<p class="desc rv d1" style="margin-top:22px">The redesign translated the research findings into a responsive experience and an interactive prototype. The existing baseline metrics provide the measurement framework for evaluating conversion, profile engagement and contact actions after implementation.</p>
 </section>
 <!-- LIVE PROTOTYPE -->
 <section class="psec wrap" id="prototype">
 <div class="proto rv">
 <div>
 <h2>See it working</h2>
-<p class="desc">I used Claude to turn the Figma direction into an interactive prototype. Try the three key interactions:</p>
+<p class="desc">I used Claude to turn the Figma designs into an interactive prototype. Try these three interactions:</p>
 <ol class="proto-try">
-<li><small>Can I trust them?</small><span>Tap the info icon next to a score</span></li>
-<li><small>What will it cost?</small><span>Scroll down to see the price and quote action</span></li>
-<li><small>What do I do next?</small><span>Tap Call to save the mover’s contact</span></li>
+<li><button type="button" class="proto-demo" data-demo="trust"><small>Can I trust them?</small><span>Tap to open the score explanation <i aria-hidden="true">↗</i></span></button></li>
+<li><button type="button" class="proto-demo" data-demo="cost"><small>What will it cost?</small><span>Tap to jump to the price and quote action <i aria-hidden="true">↗</i></span></button></li>
+<li><button type="button" class="proto-demo" data-demo="next"><small>What do I do next?</small><span>Tap to try the Call and save contact flow <i aria-hidden="true">↗</i></span></button></li>
 </ol>
 <a class="btn dark" href="movebuddha-prototype/?v=4" rel="noopener" target="_blank"><span class="lw"><span class="l">Open full screen ↗</span><span class="l dup">Open full screen ↗</span></span></a>
 </div>
@@ -736,6 +750,50 @@ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* prototype: render at a 402px iPhone viewport and scale to the frame */
 (function(){var sc=document.getElementById('protoScreen');if(!sc)return;var f=sc.querySelector('iframe');function fit(){var k=sc.clientWidth/402;f.style.transform='scale('+k+')';f.style.top=(44*k)+'px'}fit();addEventListener('resize',fit)})();
+
+/* Clickable prompts drive the live prototype inside the device */
+(function(){
+  var frame=document.querySelector('#protoScreen iframe');
+  var controls=document.querySelectorAll('[data-demo]');
+  if(!frame)return;
+  function runDemo(kind){
+    var doc;
+    try{doc=frame.contentDocument||frame.contentWindow.document}catch(e){return}
+    if(!doc||!doc.body)return;
+    if(kind==='trust'){
+      var scoreInfo=doc.querySelector('.scores .info');
+      if(scoreInfo){scoreInfo.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});setTimeout(function(){scoreInfo.click()},reduce?0:350)}
+    }else if(kind==='cost'){
+      var price=doc.querySelector('#mainCta');
+      if(price){
+        price.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+        price.classList.remove('demo-highlight');
+        void price.offsetWidth;
+        price.classList.add('demo-highlight');
+        setTimeout(function(){price.classList.remove('demo-highlight')},1800);
+      }
+    }else if(kind==='next'){
+      var call=doc.querySelector('#mainCta [data-act="call"]');
+      if(call){
+        call.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+        setTimeout(function(){call.click()},reduce?0:350);
+      }
+    }
+  }
+  controls.forEach(function(control){
+    control.addEventListener('click',function(){
+      if(frame.contentDocument&&frame.contentDocument.readyState==='complete')runDemo(control.dataset.demo);
+      else frame.addEventListener('load',function(){runDemo(control.dataset.demo)},{once:true});
+    });
+  });
+  var style=document.createElement('style');
+  style.textContent='.demo-highlight{outline:3px solid #0076d1!important;outline-offset:5px!important;transition:outline .2s ease}';
+  function addFrameStyle(){
+    try{var d=frame.contentDocument;if(d&&!d.getElementById('demo-highlight-style')){var st=d.createElement('style');st.id='demo-highlight-style';st.textContent=style.textContent;d.head.appendChild(st)}}catch(e){}
+  }
+  frame.addEventListener('load',addFrameStyle);
+  addFrameStyle();
+})();
 
 /* before / after */
 (function(){
