@@ -512,7 +512,7 @@ footer .fin b{color:var(--ink);font-weight:600}
 .proto{display:grid;grid-template-columns:1fr auto;gap:clamp(28px,5vw,72px);align-items:center;background:var(--ph);border-radius:var(--r);padding:clamp(24px,4vw,56px)}
 .proto h2{margin-bottom:12px}
 .proto .desc{margin-bottom:24px}
-.proto-phone{width:min(380px,calc((82vh - 22px) * 402 / 918));min-width:250px;max-width:100%;border-radius:46px;background:#121212;padding:11px;box-shadow:0 40px 80px -40px rgba(18,18,18,.55);position:relative}
+.proto-phone{width:min(440px,100%);min-width:0;max-width:100%;border-radius:46px;background:#121212;padding:11px;box-shadow:0 40px 80px -40px rgba(18,18,18,.55);position:relative}
 .proto-screen{position:relative;border-radius:36px;overflow:hidden;background:#fff;aspect-ratio:402/918}
 .proto-status{position:absolute;top:0;left:0;right:0;height:4.8%;display:flex;align-items:center;justify-content:space-between;padding:0 8% 0 10%;font-family:-apple-system,system-ui,sans-serif;font-size:13px;font-weight:600;color:#000;background:#fff;z-index:2}
 .proto-status svg{height:10px;width:auto}
@@ -532,6 +532,7 @@ footer .fin b{color:var(--ink);font-weight:600}
 .proto-phone{justify-self:end}
 .proto-screen iframe{display:block}
 @media(max-width:960px){.proto{grid-template-columns:1fr;justify-items:start}.proto-phone{justify-self:center}}
+@media(max-width:600px){.proto-phone{width:min(360px,100%);border-radius:40px;padding:9px}.proto-screen{border-radius:32px}}
 
 </style>
 <style>
