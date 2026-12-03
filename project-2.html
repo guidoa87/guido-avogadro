@@ -531,6 +531,16 @@ footer .fin b{color:var(--ink);font-weight:600}
 .proto-demo:focus-visible{outline:2px solid var(--link);outline-offset:-3px}
 .proto-phone{justify-self:end}
 .proto-screen iframe{display:block}
+
+/* Fullscreen prototype overlay: keep a true 402px mobile viewport */
+.proto-overlay{position:fixed;inset:0;z-index:9999;display:none;align-items:stretch;justify-content:center;background:rgba(10,12,20,.88);padding:0}
+.proto-overlay.is-open{display:flex}
+.proto-overlay-device{position:relative;flex:none;width:min(402px,100vw);height:100dvh;height:100vh;background:#fff;overflow:hidden;box-shadow:0 0 50px rgba(0,0,0,.35)}
+.proto-overlay-device iframe{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;border:0!important;transform:none!important;background:#fff}
+.proto-overlay-close{position:fixed;top:16px;right:16px;z-index:10001;width:42px;height:42px;border-radius:50%;background:#fff;color:#121212;display:grid;place-items:center;font-size:26px;line-height:1;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+.proto-overlay-close:hover{background:#eee}
+@media(max-width:460px){.proto-overlay-device{width:100vw}}
+
 @media(max-width:960px){.proto{grid-template-columns:1fr;justify-items:start}.proto-phone{justify-self:center}}
 @media(max-width:600px){.proto-phone{width:min(360px,100%);border-radius:40px;padding:9px}.proto-screen{border-radius:32px}}
 
@@ -707,18 +717,22 @@ footer .fin b{color:var(--ink);font-weight:600}
 <li><button type="button" class="proto-demo" data-demo="cost"><small>What will it cost?</small><span>Tap to jump to the price and quote action <i aria-hidden="true">›</i></span></button></li>
 <li><button type="button" class="proto-demo" data-demo="next"><small>What do I do next?</small><span>Tap to try the Call and save contact flow <i aria-hidden="true">›</i></span></button></li>
 </ol>
-<a class="btn dark" href="movebuddha-prototype/?v=4" rel="noopener" target="_blank"><span class="lw"><span class="l">Open full screen <svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5M14 2 7 9"/><path d="M12 9v4H3V4h4"/></svg></span><span class="l dup">Open full screen <svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5M14 2 7 9"/><path d="M12 9v4H3V4h4"/></svg></span></span></a>
+<button class="btn dark" type="button" id="protoFullscreen"><span class="lw"><span class="l">Open full screen <svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6V3h3M10 3h3v3M13 10v3h-3M6 13H3v-3"/></svg></span><span class="l dup">Open full screen <svg class="external-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6V3h3M10 3h3v3M13 10v3h-3M6 13H3v-3"/></svg></span></span></button>
 </div>
 <div class="proto-phone">
 <div class="proto-screen" id="protoScreen">
 <div aria-hidden="true" class="proto-island"></div>
 <div aria-hidden="true" class="proto-status"><span>9:41</span><svg viewbox="0 0 66 12"><rect fill="#000" height="5" rx="1" width="3" x="0" y="7"></rect><rect fill="#000" height="7" rx="1" width="3" x="5" y="5"></rect><rect fill="#000" height="9" rx="1" width="3" x="10" y="3"></rect><rect fill="#000" height="12" rx="1" width="3" x="15" y="0"></rect><path d="M28 4.5a9 9 0 0112 0l-1.4 1.5a7 7 0 00-9.2 0zM30.6 7.3a5 5 0 016.8 0L34 11z" fill="#000"></path><rect fill="none" height="10" rx="3" stroke="#000" stroke-opacity=".4" width="18" x="45" y="1"></rect><rect fill="#000" height="6" rx="1.5" width="13" x="47" y="3"></rect><rect fill="#000" fill-opacity=".4" height="4" rx=".7" width="1.5" x="64" y="4"></rect></svg></div>
 <div aria-hidden="true" class="proto-home"><i></i></div>
-<iframe loading="lazy" src="movebuddha-prototype/?v=4" title="Interactive moveBuddha mover profile prototype"></iframe>
+<iframe loading="lazy" src="movebuddha-prototype-clean.html?v=4" title="Interactive moveBuddha mover profile prototype"></iframe>
 </div>
 </div>
 </div>
 </section>
+<div class="proto-overlay" id="protoOverlay" aria-hidden="true">
+  <button class="proto-overlay-close" type="button" id="protoOverlayClose" aria-label="Close prototype">×</button>
+  <div class="proto-overlay-device" id="protoOverlayDevice"></div>
+</div>
 <!-- THANKS + NEXT -->
 <section class="thanks wrap">
 <span class="em rv">👋</span>
@@ -752,6 +766,43 @@ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* prototype: render at a 402px iPhone viewport and scale to the frame */
 (function(){var sc=document.getElementById('protoScreen');if(!sc)return;var f=sc.querySelector('iframe');function fit(){var k=sc.clientWidth/402;f.style.transform='scale('+k+')';f.style.top=(44*k)+'px'}fit();addEventListener('resize',fit)})();
+
+/* Fullscreen prototype: move the existing iframe into a responsive mobile viewport */
+(function(){
+  var frame=document.querySelector('#protoScreen iframe');
+  var button=document.getElementById('protoFullscreen');
+  var overlay=document.getElementById('protoOverlay');
+  var device=document.getElementById('protoOverlayDevice');
+  var close=document.getElementById('protoOverlayClose');
+  var screen=document.getElementById('protoScreen');
+  if(!frame||!button||!overlay||!device||!close||!screen)return;
+  var placeholder=document.createComment('prototype iframe position');
+  function open(){
+    frame.parentNode.insertBefore(placeholder,frame);
+    device.appendChild(frame);
+    overlay.classList.add('is-open');
+    overlay.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    frame.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0;transform:none;background:#fff;display:block';
+    close.focus();
+  }
+  function shut(){
+    if(placeholder.parentNode)placeholder.parentNode.insertBefore(frame,placeholder);
+    placeholder.remove();
+    overlay.classList.remove('is-open');
+    overlay.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+    frame.style.cssText='';
+    var k=screen.clientWidth/402;
+    frame.style.transform='scale('+k+')';
+    frame.style.top=(44*k)+'px';
+    button.focus();
+  }
+  button.addEventListener('click',open);
+  close.addEventListener('click',shut);
+  overlay.addEventListener('click',function(e){if(e.target===overlay)shut()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&overlay.classList.contains('is-open'))shut()});
+})();
 
 /* Clickable prompts drive the live prototype inside the device */
 (function(){
