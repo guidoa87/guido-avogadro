@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CookUnity — Making a weekly subscription easier to use · Guido Avogadro</title>
+<title>CookUnity — A weekly subscription easy to come back to · Guido Avogadro</title>
 <meta name="description" content="Founding product designer for CookUnity, working across onboarding, menu discovery, subscription controls and the design system.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -505,11 +505,258 @@ footer .fin b{color:var(--ink);font-weight:600}
 .tlegend .ppl i svg{width:12px;height:12px}
 
 </style>
+<style>
+/* ===== Case study v2: site system + editorial structure ===== */
+:root{--ph:#f5f5f5;--tint:#f5f5f5}
+.ed{padding-top:clamp(110px,15vh,160px)}
+.ed .back{display:inline-flex;margin-bottom:clamp(26px,4vh,40px)}
+.ed .lab{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;display:block}
+.ed .soft{color:var(--mid)}
+.ed u{text-decoration:none;color:var(--ink)}
+.ed h1{font-size:clamp(2.25rem,4.5vw,3.75rem);letter-spacing:-.03em;line-height:1.08;max-width:18ch;margin-bottom:clamp(28px,4vw,44px)}
+.ed h2{font-size:clamp(1.6rem,3.2vw,2.4rem);letter-spacing:-.025em;line-height:1.15;max-width:24ch;margin-bottom:16px}
+.ed h3{font-size:1.1rem;letter-spacing:-.015em;line-height:1.3;margin-bottom:8px}
+.ed p{color:var(--mid);line-height:1.65}
+.ed .body{max-width:60ch;font-size:1.05rem}
+.ed .body p+p{margin-top:14px}
+.ed .body b{color:var(--ink)}
+.esec{padding-top:clamp(48px,7vh,88px);padding-bottom:clamp(48px,7vh,88px)}
+.esec.rule>.inner{padding-top:clamp(48px,7vh,88px)}
+.esec.rule{padding-top:0}
+.band{background:var(--tint);padding:clamp(56px,9vh,100px) 0;margin:clamp(24px,4vh,48px) 0}
+.card{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,32px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+/* hero */
+.ehero{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.ehero .intro{color:var(--mid);font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:1.55}
+.meta{border-top:1px solid var(--line)}
+.meta div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.meta dt{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--mid);font-weight:600;padding-top:3px}
+.meta dd{font-family:var(--disp);font-weight:600;font-size:.98rem;letter-spacing:-.01em;line-height:1.4}
+.cover{margin-top:clamp(40px,6vw,72px);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.cover img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+/* lists */
+.cols{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(14px,2vw,22px);margin-top:clamp(28px,4vw,40px)}
+.cols .lt{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:18px}
+.cols .it{margin-bottom:18px}
+.cols .it:last-child{margin-bottom:0}
+.cols .it h4{font-family:var(--disp);font-weight:700;font-size:1rem;margin-bottom:3px}
+.cols .it p{font-size:.93rem;line-height:1.55}
+.cols .g2{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}
+.cols .g2 .it{margin:0}
+.note{font-size:.88rem;margin-top:18px}
+/* card rows */
+.crow{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(14px,2vw,22px)}
+.crow:first-of-type{margin-top:clamp(24px,3.5vw,36px)}
+.crow.c3{grid-template-columns:repeat(3,1fr)}
+.crow.c2{grid-template-columns:repeat(2,1fr)}
+.crow>div{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,30px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.crow .k{display:block;font-family:var(--disp);font-size:13px;font-weight:700;color:var(--faint);margin-bottom:clamp(16px,3vh,28px)}
+.crow p{font-size:.93rem;line-height:1.6}
+.crow .q{font-family:var(--disp);font-weight:600;color:var(--ink);font-size:1rem;line-height:1.4;margin-bottom:12px}
+.crow .stat{display:inline-block;font-family:var(--disp);font-weight:600;font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.025em;color:var(--ink);line-height:1;border-bottom:2px dashed var(--faint);padding-bottom:4px;margin-bottom:14px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(44px,6vw,72px)}
+.quotes .k,.plain .k{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px}
+.quotes .q{font-family:var(--disp);font-weight:600;color:var(--ink);font-size:clamp(1.15rem,1.8vw,1.4rem);line-height:1.3;letter-spacing:-.015em;margin-bottom:12px}
+.quotes p{font-size:.95rem}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(32px,6vw,96px);margin-top:clamp(44px,6vw,72px)}
+.stats>div{max-width:32ch}
+.stats .stat{display:inline-block;font-family:var(--disp);font-weight:600;font-size:clamp(2.6rem,5vw,3.8rem);letter-spacing:-.04em;line-height:1;color:var(--ink);border-bottom:2px dashed var(--faint);padding-bottom:6px;margin-bottom:14px}
+.stats p{font-size:.95rem}
+.plain{display:grid;gap:clamp(24px,4vw,56px);margin-top:clamp(36px,5vw,56px)}
+.plain.c2{grid-template-columns:1fr 1fr}
+.plain.c3{grid-template-columns:repeat(3,1fr)}
+.plain p{font-size:.95rem}
+@media(max-width:640px){.quotes,.plain.c2,.plain.c3{grid-template-columns:1fr}}
+.personas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px);margin-top:clamp(28px,4vw,44px)}
+.persona{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(24px,3vw,36px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22);display:flex;flex-direction:column;gap:20px}
+.persona .phead{display:flex;align-items:center;gap:16px}
+.pav{width:64px;height:64px;border-radius:50%;background:var(--ph);object-fit:cover;flex:none}
+.pav svg{width:30px;height:30px}
+.persona .pk{display:block;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:6px}
+.persona h3{font-size:1.4rem;margin:0;letter-spacing:-.02em}
+.persona .role{font-size:.93rem;margin-top:2px}
+.persona .ctx{font-size:.95rem}
+.persona blockquote{font-family:var(--disp);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.015em;color:var(--ink);padding-left:16px;border-left:3px solid var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.facts span{background:var(--ph);border-radius:var(--r-sm);padding:12px 14px;font-size:12.5px;color:var(--mid);line-height:1.35}
+.facts b{display:block;font-family:var(--disp);font-size:1.05rem;color:var(--ink);letter-spacing:-.01em;margin-bottom:2px}
+.gf{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.gf ul{list-style:none}
+.gf li{position:relative;padding-left:18px;font-size:.93rem;color:var(--ink);line-height:1.45;margin-bottom:7px}
+.gf li:before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.gf .neg li:before{background:none;border:1.5px solid var(--faint)}
+.traits{display:grid;gap:10px;margin-top:auto}
+.tr{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:12px;font-size:12.5px;color:var(--mid)}
+.tr .bar{height:6px;border-radius:3px;background:var(--ph);overflow:hidden}
+.tr .bar i{display:block;height:100%;background:var(--ink);border-radius:3px}
+@media(max-width:860px){.personas{grid-template-columns:1fr}}
+@media(max-width:480px){.gf{grid-template-columns:1fr}.tr{grid-template-columns:120px 1fr}.facts{grid-template-columns:1fr 1fr 1fr}}
+/* journey */
+.jr{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(28px,4vw,44px)}
+.jr .ln{position:relative;height:14px;margin-bottom:18px}
+.jr .ln:before{content:"";position:absolute;left:0;right:0;top:6px;height:2px;background:var(--ink)}
+.jr .ln:after{content:"";position:absolute;left:0;top:1px;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.jr .tag{display:inline-block;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--card);border-radius:100px;padding:6px 12px;margin-bottom:18px}
+.jr h3{font-size:1.2rem;margin-bottom:4px}
+.jr .st{margin-bottom:20px}
+.jr p{font-size:.93rem}
+.pain{display:inline-block;font-family:var(--disp);font-size:11px;font-weight:700;color:#fff;background:var(--ink);border-radius:100px;padding:3px 10px;margin-top:8px}
+/* process */
+.proc{margin-top:clamp(24px,3.5vw,36px);border-top:1px solid var(--line)}
+.proc>div{display:grid;grid-template-columns:44px 1fr 1fr;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.proc .n{font-family:var(--disp);font-size:13px;font-weight:700;color:var(--faint)}
+.proc h3{font-size:1.2rem;margin:0}
+.proc p{font-size:.95rem}
+/* deep dive */
+.dd{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(28px,5vw,80px);margin-top:8px}
+.gcd .lb{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin:22px 0 5px}
+.gcd .lb:first-child{margin-top:0}
+.gcd p{color:var(--ink);font-size:1.02rem;line-height:1.55}
+.prin .lt{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);padding-bottom:12px;border-bottom:1px solid var(--line)}
+.prin li{list-style:none;padding:11px 0;border-bottom:1px solid var(--line);font-family:var(--disp);font-weight:600;font-size:.95rem}
+.panel{margin-top:clamp(28px,4vw,44px);background:var(--tint);border-radius:var(--r);padding:clamp(18px,3.5vw,44px);overflow:hidden}
+.panel img{display:block;width:100%;border-radius:var(--r-sm)}
+.panel.flush{padding:0;background:none;box-shadow:var(--sh)}
+.panel.flush img{border-radius:0}
+.panel .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,24px)}
+.fcap{text-align:center;font-size:.88rem;color:var(--mid);max-width:60ch;margin:14px auto 0}
+.phd{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;aspect-ratio:16/8;border:2px dashed var(--faint);border-radius:var(--r-sm);color:var(--mid);font-family:var(--disp);font-size:13px;font-weight:600;padding:20px;background:var(--card)}
+.phd small{display:block;font-weight:500;font-family:var(--sans);margin-top:6px;color:var(--faint)}
+.fl2{display:grid;gap:18px}
+.frow{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.frow .k{width:62px;padding-top:11px;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+.frow .st{display:flex;flex-direction:column;gap:6px}
+.frow .p{display:inline-flex;align-items:center;gap:8px;font-family:var(--disp);font-size:13.5px;font-weight:600;padding:7px 14px 7px 7px;border-radius:100px;background:var(--card);border:1px solid var(--line-soft)}
+.frow .p i,.plab i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ph);font-style:normal;font-size:11px;font-weight:700}
+.frow .st.hl .p{background:var(--ink);color:#fff;border-color:var(--ink)}
+.frow .st.hl .p i{background:rgba(255,255,255,.18);color:#fff}
+.frow .st.warn .p{border:1.5px dashed var(--faint);background:none;color:var(--mid)}
+.frow .st.mv .p{border-color:var(--ink)}
+.frow em{font-style:normal;font-size:12px;color:var(--mid);padding-left:8px}
+.frow .a{color:var(--faint);padding-top:9px}
+.plab{display:flex;align-items:center;gap:8px;font-family:var(--disp);font-size:13px;font-weight:700;margin:clamp(28px,4vw,44px) 0 14px}
+.plab i{background:var(--ink);color:#fff}
+.flow{display:grid;gap:14px}
+.flow .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.flow .k{width:62px;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+.flow .s{font-family:var(--disp);font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:100px;background:var(--card);border:1px solid var(--line-soft)}
+.flow .s.x{color:var(--mid);text-decoration:line-through;text-decoration-color:var(--faint)}
+.flow .s.y{background:var(--ink);color:#fff;border-color:var(--ink)}
+.flow .a{color:var(--faint)}
+.tline{display:flex;align-items:center;gap:14px;margin-top:clamp(14px,2vw,22px);padding:16px 22px;border:1px solid var(--line-soft);border-radius:var(--r);background:var(--card);box-shadow:0 14px 38px -26px rgba(18,18,18,.22);font-size:.93rem;color:var(--mid);flex-wrap:wrap}
+.tline b{font-family:var(--disp);color:var(--ink);font-size:1.05rem}
+.dots{display:flex;gap:4px}
+.dots i{width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.dots i.o{background:none;border:1.5px dashed var(--faint)}
+/* principles band */
+.prl{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(28px,4vw,44px)}
+.prl>div{background:var(--card);border-radius:var(--r);padding:clamp(20px,2.4vw,26px)}
+.prl .n{display:block;font-family:var(--disp);font-size:13px;color:var(--faint);font-weight:700;margin-bottom:clamp(16px,3vh,28px)}
+.prl p{font-size:.9rem}
+/* impact */
+.imp{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(24px,3.5vw,36px)}
+.imp>div{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,32px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.imp .v{display:inline-block;font-family:var(--disp);font-weight:600;font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.025em;line-height:1.1;color:var(--ink);border-bottom:2px dashed var(--faint);padding-bottom:4px;margin-bottom:14px}
+.imp p{font-size:.88rem}
+.after{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:clamp(36px,5vw,56px)}
+.after>div{padding:0}
+.after .k{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:10px}
+.after h3{color:var(--ink)}
+.after p{font-size:.95rem}
+/* learnings */
+.learn{margin-top:clamp(24px,3.5vw,36px);border-top:1px solid var(--line)}
+.learn>div{display:grid;grid-template-columns:44px 1fr 1.3fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.learn .n{font-family:var(--disp);font-size:13px;font-weight:700;color:var(--faint)}
+.learn h3{font-size:1.1rem;margin:0}
+.learn p{font-size:.95rem}
+.ed .thanks h2{max-width:none;font-size:clamp(1.8rem,4.4vw,3.2rem);letter-spacing:-.028em;margin-bottom:34px}
+.ed .close{font-family:var(--disp);font-weight:700;font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:-.025em;line-height:1.18;max-width:26ch;margin-top:clamp(48px,7vw,80px);color:var(--ink)}
+@media(max-width:960px){
+  .ehero,.cols,.dd{grid-template-columns:1fr}
+  .crow,.crow.c3{grid-template-columns:1fr 1fr}
+  .prl{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .crow,.crow.c3,.crow.c2,.jr,.imp,.after,.cols .g2,.panel .duo,.prl{grid-template-columns:1fr}
+  .proc>div,.learn>div{grid-template-columns:32px 1fr}
+  .proc>div p,.learn>div p{grid-column:2}
+  .meta div{grid-template-columns:96px 1fr}
+}
+/* ---------- Meal card anatomy ---------- */
+.mcx{background:var(--ph);border-radius:var(--r);padding:48px 44px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:start;margin-top:8px}
+.mcx-stage{display:flex;flex-direction:column;align-items:center;min-width:0}
+.mcr{width:var(--w,340px);max-width:100%;position:relative;height:30px;margin-bottom:10px}
+.mcr::before{content:"";position:absolute;left:0;right:0;top:20px;border-top:1px solid var(--faint)}
+.mcr::after{content:"";position:absolute;left:0;right:0;top:15px;height:10px;border-left:1px solid var(--faint);border-right:1px solid var(--faint)}
+.mcr span{position:absolute;left:50%;top:14px;transform:translateX(-50%);background:var(--ph);padding:0 8px;font:600 11.5px/1 var(--disp);color:var(--mid);white-space:nowrap}
+.mcr span em{font-style:normal;color:var(--mid);font-weight:500}
+.mcr .pin{left:-10px;top:10px}
+.mc{width:var(--w,340px);max-width:100%;background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(18,18,18,.06),0 12px 32px -12px rgba(18,18,18,.18);position:relative;text-align:left}
+.mc [data-p]{transition:outline-color .2s ease;outline:2px solid transparent;outline-offset:3px}
+.mcx[data-on="1"] .mc,.mcx[data-on="2"] .mc [data-p="2"],.mcx[data-on="3"] .mc [data-p="3"],.mcx[data-on="4"] .mc [data-p="4"],.mcx[data-on="5"] .mc [data-p="5"],.mcx[data-on="6"] .mc [data-p="6"],.mcx[data-on="7"] .mc [data-p="7"]{outline:2px solid var(--ink);outline-offset:3px}
+.mcx[data-on="1"] .mcr::before,.mcx[data-on="1"] .mcr::after{border-color:var(--ink)}
+.mc-ph{position:relative;aspect-ratio:1.32/1;border-radius:16px 16px 0 0;background:#f8f8f7}
+.mc-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:16px 16px 0 0}
+.mc-tag{position:absolute;left:14px;top:14px;background:#3d3d3d;color:#fff;font:800 10.5px/1 var(--disp);letter-spacing:.04em;text-transform:uppercase;padding:6px 8px;border-radius:6px;display:inline-flex;gap:4px;align-items:center}
+.mc-tag.y{background:#ffd84d;color:var(--ink)}
+.mc-tag[hidden]{display:none}
+.mc-fav{position:absolute;right:12px;top:12px;width:34px;height:34px;border:0;border-radius:50%;background:transparent;display:grid;place-items:center;cursor:pointer;color:var(--ink);padding:0}
+.mc-fav svg{width:22px;height:22px;transition:transform .2s ease}
+.mc-fav:active svg{transform:scale(.85)}
+.mc-fav path{fill:transparent;transition:fill .2s ease}
+.mc-fav[aria-pressed="true"] path{fill:var(--ink)}
+.mc-chips{position:absolute;left:12px;bottom:12px;display:flex;gap:5px;align-items:center;border-radius:9px}
+.mc-chip{position:relative;height:28px;min-width:28px;padding:0 8px;background:#fff;border:1px solid var(--line);border-radius:8px;display:inline-flex;align-items:center;gap:4px;font:700 11.5px/1 var(--disp);color:var(--ink);white-space:nowrap;cursor:default}
+.mc-chip small{font-weight:500;color:var(--mid);font-size:11px}
+.mc-chip.ic{padding:0;width:28px;justify-content:center}
+.mc-chip.ic b{width:18px;height:18px;border:1.4px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:9px;font-weight:800}
+.mc-chip.al{background:#fff4e5;border-color:#f0c58a;color:#9a5b00}
+.mc-chip[hidden]{display:none}
+.mc-chip[data-tip]::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 9px);left:50%;transform:translate(-50%,4px);background:#3d3d3d;color:#fff;font:600 11px/1.25 var(--sans);padding:7px 10px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s ease,transform .15s ease;z-index:3}
+.mc-chip[data-tip]::before{content:"";position:absolute;bottom:calc(100% + 4px);left:50%;transform:translate(-50%,4px);border:5px solid transparent;border-top-color:#3d3d3d;border-bottom:0;opacity:0;transition:opacity .15s ease,transform .15s ease;z-index:3}
+.mc-chip[data-tip]:hover::after,.mc-chip[data-tip]:hover::before,.mc-chip[data-tip]:focus::after,.mc-chip[data-tip]:focus::before{opacity:1;transform:translate(-50%,0)}
+.mc-dots{position:absolute;right:16px;bottom:52px;display:flex;gap:4px}
+.mc-dots i{width:6px;height:6px;border-radius:50%;background:#d6d5d0}
+.mc-dots i:first-child{background:var(--ink)}
+.mc-bd{position:relative;padding:16px 18px 18px;border-top:1px solid var(--line-soft);border-radius:0 0 16px 16px}
+.mc-nm{font:800 17px/1.25 var(--disp);color:var(--ink);margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;border-radius:4px}
+.mc-ds{font:400 13px/1.4 var(--sans);color:var(--mid);margin:3px 0 0;white-space:nowrap;overflow:hidden}
+.mc-ft{display:flex;align-items:center;gap:9px;margin-top:14px}
+.mc-av{width:30px;height:30px;border-radius:50%;object-fit:cover;flex:none;background:var(--ph)}
+.mc-chef{font:600 12px/1.3 var(--sans);color:var(--ink);text-decoration:underline;text-underline-offset:2px;flex:1;min-width:0}
+.mc-buy{display:flex;align-items:center;gap:10px;border-radius:20px;flex:none}
+.mc-pr{font:800 14px/1 var(--disp);color:var(--ink);white-space:nowrap}
+.mc-buy{position:relative}
+.mc-buy.open .mc-pr{visibility:hidden}
+.mc-add{appearance:none;border:0;padding:0;cursor:pointer;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:400 22px/1 var(--sans);transition:background .2s ease}
+.mc-add.sel{background:#1fa463;font:800 14px/1 var(--disp)}
+.mc-step{position:absolute;right:0;top:50%;transform:translateY(-50%);height:34px;display:flex;align-items:center;background:#fff;border:1px solid #d6d5d0;border-radius:999px;padding:0 3px;box-shadow:0 4px 12px -4px rgba(18,18,18,.15);animation:mcIn .18s ease}
+.mc-step[hidden]{display:none}
+.mc-step button{appearance:none;border:0;background:transparent;width:28px;height:28px;border-radius:50%;cursor:pointer;font:500 18px/1 var(--sans);color:var(--ink);display:grid;place-items:center}
+.mc-step button:hover{background:var(--ph)}
+.mc-step b{min-width:22px;text-align:center;font:800 14px/1 var(--disp);color:var(--ink)}
+@keyframes mcIn{from{opacity:0;transform:translateY(-50%) scale(.9)}to{opacity:1;transform:translateY(-50%) scale(1)}}
+.mc .pin,.mcr .pin{position:absolute;z-index:2}
+.pin{width:20px;height:20px;border-radius:50%;background:var(--ink);color:#fff;font:800 10.5px/20px var(--disp);text-align:center;box-shadow:0 0 0 2px #fff;pointer-events:none;transition:transform .2s ease}
+.mcx[data-on] .pin{opacity:.35}
+.mcx[data-on="1"] .pin.p1,.mcx[data-on="2"] .pin.p2,.mcx[data-on="3"] .pin.p3,.mcx[data-on="4"] .pin.p4,.mcx[data-on="5"] .pin.p5,.mcx[data-on="6"] .pin.p6,.mcx[data-on="7"] .pin.p7{opacity:1;transform:scale(1.15)}
+.pin.p2{left:-10px;top:18px}.pin.p3{right:-10px;top:19px}.pin.p4{left:50%;top:-10px;margin-left:-10px}.pin.p5{left:-10px;bottom:16px}.pin.p6{left:-10px;top:18px}.pin.p7{right:-10px;bottom:25px}
+.mcc{margin-top:22px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.mcc button{appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 12px/1 var(--sans);padding:8px 12px;border-radius:999px;cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.mcc button:hover{border-color:var(--ink)}
+.mcc button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mcs{list-style:none;margin:0;padding:0;display:grid;gap:0;align-self:center}
+.mcs li{display:grid;grid-template-columns:20px 1fr;column-gap:14px;align-items:baseline;padding:10px 12px;border-radius:var(--r-sm);transition:background .2s ease}
+.mcs li.on{background:#fff}
+.mcs li .pin{position:static;box-shadow:none;grid-row:span 2;align-self:start;margin-top:1px}
+.mcs h4{margin:0;font:700 14px/1.3 var(--disp);color:var(--ink)}
+.mcs p{margin:2px 0 0;font-size:13px;line-height:1.45;color:var(--mid)}
+@media(max-width:960px){.mcx{grid-template-columns:minmax(0,1fr);padding:32px 24px;gap:36px}}
+@media(max-width:480px){.mcx{padding:28px 14px}.mcs li{padding:10px 8px}}
+</style>
 </head>
 <body id="top">
-
 <div class="progress" aria-hidden="true"><div class="pb" id="pb"></div></div>
-
 <header id="hd">
   <div class="wrap nav">
     <a class="logo" href="index.html"><img class="mark" src="ga-logo.png" alt="GA"><span class="lname">Guido Avogadro</span></a>
@@ -521,189 +768,244 @@ footer .fin b{color:var(--ink);font-weight:600}
     <a class="btn dark sm" href="index.html#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup">Get in touch</span></span></a>
   </div>
 </header>
-
-<main>
+<main class="ed">
 
   <!-- HERO -->
-  <section class="phero wrap">
+  <section class="wrap">
     <a class="btn ghost sm back" href="index.html#work"><span class="lw"><span class="l">&larr; All projects</span><span class="l dup">&larr; All projects</span></span></a>
-    <h1 class="rv">Making a weekly subscription easier to use</h1>
-    <p class="lede rv d1">CookUnity connects customers with meals prepared by independent chefs. As the founding product designer, I worked across onboarding, weekly menu discovery, meal preferences, subscription controls and the design system. My focus was reducing friction across the recurring experience, from choosing meals to managing a delivery.</p>
-    <div class="pfacts rv d2">
-      <div class="f"><div class="k">Client</div><div class="v">CookUnity</div></div>
-      <div class="f"><div class="k">Industry</div><div class="v">FoodTech</div></div>
-      <div class="f"><div class="k">Year</div><div class="v">2019&ndash;2021</div></div>
-      <div class="f"><div class="k">Role</div><div class="v">Founding Product Designer</div></div>
-      <div class="f"><div class="k">Team</div><div class="v">1 PM, 4 engineers, 1 researcher</div></div>
+    <span class="lab rv" style="margin-top:0">Case study &middot; FoodTech &middot; Subscription</span>
+    <h1 class="rv">CookUnity: a weekly subscription <span class="soft">easy to come back to.</span></h1>
+    <div class="ehero">
+      <p class="intro rv d1">CookUnity connects people with meals cooked by independent chefs, delivered every week. As founding product designer I worked on onboarding, the weekly menu, preferences and subscription controls, and built the design system. The goal: <u>remove effort from the moments members repeat every week</u>.</p>
+      <dl class="meta rv d2">
+        <div><dt>Role</dt><dd>Founding Product Designer</dd></div>
+        <div><dt>Company</dt><dd>CookUnity</dd></div>
+        <div><dt>Scope</dt><dd>Onboarding, menu, preferences, subscription controls, design system</dd></div>
+        <div><dt>Timeline</dt><dd>2019 &ndash; 2021</dd></div>
+        <div><dt>Platforms</dt><dd>iOS, Android and web</dd></div>
+        <div><dt>Team</dt><dd>1 Product Manager<br>4 Engineers<br>1 Researcher</dd></div>
+      </dl>
+    </div>
+    <div class="cover rv"><img src="cu-hero.jpg" alt="CookUnity weekly menu on mobile"></div>
+  </section>
+
+  <!-- CONTEXT & PROBLEM -->
+  <section class="esec wrap">
+    <span class="lab rv">The problem</span>
+    <h2 class="rv">A menu that changes every week has to feel <span class="soft">easy every week.</span></h2>
+    <div class="body rv d1">
+      <p>The product was growing, but the weekly cycle asked too much. New visitors had to pay before seeing a single meal. Members faced 100+ dishes with little help to narrow them down. And skipping a week often meant writing to support. The problem wasn&rsquo;t a lack of features. It was <u>effort in the moments people repeat every week</u>.</p>
+    </div>
+    <div class="plain c3 rv">
+      <div><span class="k">Goal 01</span><h3>Show value before commitment</h3><p>Let people see the food before asking for a card.</p></div>
+      <div><span class="k">Goal 02</span><h3>Make choosing fast</h3><p>Help members fill a week of meals in minutes, not scrolls.</p></div>
+      <div><span class="k">Goal 03</span><h3>Give members control</h3><p>Skip, pause and reschedule without contacting support.</p></div>
     </div>
   </section>
 
-  <!-- HERO IMAGE -->
-  <section class="wrap rv">
-    <div class="pimg tall"><img src="cu-hero.jpg" alt="CookUnity weekly menu on mobile"></div>
-  </section>
-
-  <!-- BIG STATEMENT -->
-  <section class="pstmt wrap">
-    <h2 class="rv">A weekly subscription only works if it is easy to come back to. <span class="soft">My job was to remove effort from the moments members repeat every week: choosing meals and managing deliveries.</span></h2>
-  </section>
-
-  <!-- PROBLEMS -->
-  <section class="psec wrap">
-    <h2 class="rv">What got in the way</h2>
-    <p class="desc rv d1">The product was growing, but key moments in the weekly cycle created unnecessary effort. Three connected problems shaped the work.</p>
-    <div class="numgrid">
-      <div class="numcard rv"><div class="n">01</div><h3>Too many steps to value</h3><p>The flow asked for plan and payment commitment before customers could explore the meals that made the service appealing.</p></div>
-      <div class="numcard rv d1"><div class="n">02</div><h3>Menu paralysis</h3><p>A menu of 100+ meals created choice overload. Without useful filters and remembered preferences, members had to scan too many options every week.</p></div>
-      <div class="numcard rv d2"><div class="n">03</div><h3>No control, so people left</h3><p>Routine changes such as skipping a week, pausing or rescheduling were harder than they needed to be and could require support.</p></div>
+  <!-- RESEARCH -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">Research</span>
+    <h2 class="rv">What I learned <span class="soft">before designing.</span></h2>
+    <div class="body rv d1">
+      <p>Before touching screens I wanted to know where the effort really was: in the first visit, in the weekly choice, or in managing the subscription. I interviewed <b>8 members</b> at different stages, spoke with <b>3 stakeholders</b> and ran a <b>survey with 240 members</b>.</p>
     </div>
-  </section>
-
-  <!-- EMPATHIZE -->
-  <section class="psec wrap" id="empathize">
-    <span class="kicker rv">1 &middot; Empathize</span>
-    <h2 class="rv">What members and stakeholders told us</h2>
-    <p class="desc rv d1">8 member interviews, 3 stakeholder interviews and a survey of 240 members. The findings map to the three problems below.</p>
-    <div class="numgrid">
-      <div class="numcard rv"><p class="quote">&ldquo;I wanted to see the food before I gave you my card.&rdquo;</p><div class="who"><i class="mini"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i>Member, first week</div><div class="finding"><b>Finding</b>Commitment came before value.</div></div>
-      <div class="numcard rv d1"><p class="quote">&ldquo;Every week I scroll for twenty minutes and pick the same three things.&rdquo;</p><div class="who"><i class="mini"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i>Member, 3 months in</div><div class="finding"><b>Finding</b>The menu does not remember anyone.</div></div>
-      <div class="numcard rv d2"><p class="quote">&ldquo;I just wanted to skip a week. I had to write to support.&rdquo;</p><div class="who"><i class="mini"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i>Member, 6 months in</div><div class="finding"><b>Finding</b>Routine changes needed support.</div></div>
+    <div class="crow rv">
+      <div><span class="k">Method 01</span><h3>Member interviews</h3><p>8 members, from first week to six months in.</p></div>
+      <div><span class="k">Method 02</span><h3>Stakeholder interviews</h3><p>Support, Growth and Operations.</p></div>
+      <div><span class="k">Method 03</span><h3>Member survey</h3><p>240 responses to size the findings.</p></div>
+      <div><span class="k">Method 04</span><h3>Support contact review</h3><p>What members could not do alone.</p></div>
     </div>
-    <div class="two-eq" style="margin-top:clamp(14px,2vw,22px)">
-      <div class="numcard rv"><h3>Survey signal</h3><p>62% said the menu felt overwhelming. 41% had contacted support to skip or pause.</p></div>
-      <div class="numcard rv d1"><h3>Stakeholder input</h3><p>Support: skip and pause were a top contact reason. Growth: drop off before payment.</p></div>
+    <div class="quotes rv">
+      <div><span class="k">Finding 01</span><p class="q">&ldquo;I wanted to see the food before I gave you my card.&rdquo;</p><p>Commitment came before value.</p></div>
+      <div><span class="k">Finding 02</span><p class="q">&ldquo;Every week I scroll for twenty minutes and pick the same three things.&rdquo;</p><p>The menu didn&rsquo;t remember anyone.</p></div>
+      <div><span class="k">Finding 03</span><p class="q">&ldquo;I just wanted to skip a week. I had to write to support.&rdquo;</p><p>Routine changes needed a person.</p></div>
     </div>
-  </section>
-
-  <!-- DEFINE -->
-  <section class="psec wrap" id="define">
-    <span class="kicker rv">2 &middot; Define</span>
-    <h2 class="rv">Two people, one goal, one journey</h2>
-    <div class="two-eq" style="margin-top:clamp(24px,3.5vh,36px)">
-      <div class="numcard rv pcardp"><span class="ava"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></span><div><span class="kicker">Persona</span><h3>Busy professional</h3><p>Orders for the work week. Wants to choose in under 5 minutes. Skips weeks when traveling.</p></div></div>
-      <div class="numcard rv d1 pcardp"><span class="ava"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></span><div><span class="kicker">Persona</span><h3>Diet-focused member</h3><p>Tracks protein and calories. Needs filters that remember. Leaves if the menu ignores their diet.</p></div></div>
+    <div class="stats rv">
+      <div><span class="stat">62%</span><p>of surveyed members said the weekly menu felt overwhelming.</p></div>
+      <div><span class="stat">41%</span><p>had contacted support at least once to skip or pause a delivery.</p></div>
     </div>
-    <div class="goal rv"><span class="kicker">Project goal</span><p>Help members understand the offer earlier, choose meals faster and manage their subscription without support.</p></div>
-    <h3 class="sub3 rv">Journey map</h3>
-    <p class="desc rv" style="margin-bottom:20px">Where effort peaked across the weekly cycle.</p>
-    <div class="scrollx rv"><div class="journey">
-      <svg viewBox="0 0 760 170" role="img" aria-label="Emotion curve across five stages, lowest at commit, choose and manage">
-        <line x1="0" y1="85" x2="760" y2="85" stroke="#b6b5af" stroke-dasharray="4 4"/>
-        <polyline points="76,60 228,138 380,126 532,48 684,132" fill="none" stroke="#121212" stroke-width="3" stroke-linejoin="round"/>
-        <g fill="#121212"><circle cx="76" cy="60" r="7"/><circle cx="228" cy="138" r="7"/><circle cx="380" cy="126" r="7"/><circle cx="532" cy="48" r="7"/><circle cx="684" cy="132" r="7"/></g>
-        <text x="4" y="14" font-size="11" fill="#6f6e68" font-family="Lato,sans-serif">Positive</text>
-        <text x="4" y="164" font-size="11" fill="#6f6e68" font-family="Lato,sans-serif">Frustrated</text>
-      </svg>
-      <div class="stg">
-        <div><h4>Discover</h4><p>Sees the offer.</p></div>
-        <div class="pain"><h4>Commit</h4><p>Plan and payment before any meal.</p></div>
-        <div class="pain"><h4>Choose</h4><p>100+ meals, little filtering.</p></div>
-        <div><h4>Receive</h4><p>Meals arrive, the good moment.</p></div>
-        <div class="pain"><h4>Manage</h4><p>Skip or pause needs support.</p></div>
-      </div>
-    </div></div>
-  </section>
+  </div></section>
 
-  <!-- IDEATE -->
-  <section class="psec wrap" id="ideate">
-    <span class="kicker rv">3 &middot; Ideate</span>
-    <h2 class="rv">Move the commitment later</h2>
-    <p class="desc rv d1">The main structural change was the order of the onboarding steps.</p>
-    <div class="flbox rv d2">
-      <span class="kicker">Before</span>
-      <div class="fl"><span class="st">Start</span><span class="ar">&rarr;</span><span class="st bad">Pick a plan</span><span class="ar">&rarr;</span><span class="st bad">Enter payment</span><span class="ar">&rarr;</span><span class="st">Browse meals</span><span class="ar">&rarr;</span><span class="st">Choose</span></div>
-      <span class="kicker">After</span>
-      <div class="fl"><span class="st">Start</span><span class="ar">&rarr;</span><span class="st good">Browse meals</span><span class="ar">&rarr;</span><span class="st good">Set preferences</span><span class="ar">&rarr;</span><span class="st">Pick a plan</span><span class="ar">&rarr;</span><span class="st">Enter payment</span></div>
+  <!-- WHO -->
+  <section class="esec wrap rule"><div class="inner">
+    <h2 class="rv">Who I designed for, and <span class="soft">what got in the way.</span></h2>
+    <div class="personas">
+      <article class="persona rv">
+        <div class="phead"><img class="pav" src="cu-persona-daniel.jpg" alt="" width="256" height="256"><div><span class="pk">Persona</span><h3>Daniel, 34</h3><p class="role">Busy professional</p></div></div>
+        <blockquote>&ldquo;I just want the week sorted in five minutes.&rdquo;</blockquote>
+        <div class="facts"><span><b>8</b>meals a week</span><span><b>&lt; 5 min</b>to choose</span><span><b>Skips</b>when traveling</span></div>
+        <div class="gf"><div><span class="pk">Goals</span><ul><li>Fill the week fast</li><li>Skip a week in seconds</li></ul></div><div><span class="pk">Frustrations</span><ul class="neg"><li>A long menu with no shortcuts</li><li>Writing to support to skip</li></ul></div></div>
+      </article>
+      <article class="persona rv d1">
+        <div class="phead"><img class="pav" src="cu-persona-maya.jpg" alt="" width="256" height="256"><div><span class="pk">Persona</span><h3>Maya, 29</h3><p class="role">Diet-focused member</p></div></div>
+        <blockquote>&ldquo;If I can&rsquo;t filter by protein, I&rsquo;m back to cooking myself.&rdquo;</blockquote>
+        <div class="facts"><span><b>12</b>meals a week</span><span><b>Protein</b>first</span><span><b>Filters</b>every week</span></div>
+        <div class="gf"><div><span class="pk">Goals</span><ul><li>Hit protein and calorie targets</li><li>Keep her settings week to week</li></ul></div><div><span class="pk">Frustrations</span><ul class="neg"><li>Setting the same filters every week</li><li>Menus that ignore her diet</li></ul></div></div>
+      </article>
     </div>
-  </section>
+    <div class="plain c2 rv">
+      <div><span class="k">Constraint</span><p>A <b style="color:var(--ink)">weekly cutoff</b>: changes close days before delivery, so every edit has a deadline and a billing effect.</p></div>
+      <div><span class="k">Constraint</span><p>A <b style="color:var(--ink)">menu that rotates every week</b> with 100+ dishes from independent chefs, so nothing can be designed for a fixed catalog.</p></div>
+    </div>
+  </div></section>
 
-  <!-- TEST -->
-  <section class="psec wrap" id="test">
-    <span class="kicker rv">4 &middot; Test</span>
-    <h2 class="rv">Usability testing</h2>
-    <p class="desc rv d1">6 participants, moderated, on an early mobile prototype of the new flow. Each task checked one of the findings from the interviews, and the results shaped the final design.</p>
-    <div class="tlegend rv"><span><span class="ppl"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i></span>Completed</span><span><span class="ppl"><i class="miss"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i></span>Did not complete</span></div>
-    <div class="numgrid">
-      <div class="numcard tcard rv">
-        <div class="tfrom"><span class="kicker">Finding 01 &middot; Empathize</span><p>&ldquo;I wanted to see the food before I gave you my card.&rdquo;</p></div>
-        <span class="lbl">Task</span><h3>Find a meal without an account</h3>
-        <div class="trow"><div class="ppl" role="img" aria-label="6 of 6 participants completed the task"><i title="P1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P3"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P4"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P6"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i></div><span class="tres"><b>6/6</b> completed</span></div>
-        <div class="finding"><b>What we changed</b>Kept browse first, before plan and payment.</div>
-      </div>
-      <div class="numcard tcard rv d1">
-        <div class="tfrom"><span class="kicker">Finding 02 &middot; Empathize</span><p>&ldquo;Every week I scroll for twenty minutes and pick the same three things.&rdquo;</p></div>
-        <span class="lbl">Task</span><h3>Filter to high protein</h3>
-        <div class="trow"><div class="ppl" role="img" aria-label="5 of 6 participants completed the task"><i title="P1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P3"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P4"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i class="miss" title="P6"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i></div><span class="tres"><b>5/6</b> completed</span></div>
-        <div class="finding"><b>What we changed</b>Made filters sticky across weeks.</div>
-      </div>
-      <div class="numcard tcard rv d2">
-        <div class="tfrom"><span class="kicker">Finding 03 &middot; Empathize</span><p>&ldquo;I just wanted to skip a week. I had to write to support.&rdquo;</p></div>
-        <span class="lbl">Task</span><h3>Skip next week</h3>
-        <div class="trow"><div class="ppl" role="img" aria-label="4 of 6 participants completed the task"><i title="P1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P3"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i title="P4"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i class="miss" title="P5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i><i class="miss" title="P6"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c0-4.1 3.6-7 8-7s8 2.9 8 7z"/></svg></i></div><span class="tres"><b>4/6</b> completed</span></div>
-        <div class="finding"><b>What we changed</b>Showed the deadline and billing effect before confirming.</div>
+  <!-- JOURNEY BAND -->
+  <section class="band">
+    <div class="wrap">
+      <span class="lab rv">The journey</span>
+      <h2 class="rv">Where effort peaked across the weekly cycle.</h2>
+      <div class="jr">
+        <div class="rv"><div class="ln"></div><span class="tag">Before signing up</span>
+          <div class="st"><h3>Discover</h3><p>Sees the offer and the chefs.</p></div>
+          <div class="st"><h3>Commit</h3><p>Payment before seeing any meal.</p><span class="pain">Drop-off</span></div>
+        </div>
+        <div class="rv d1 on"><div class="ln"></div><span class="tag">Every week</span>
+          <div class="st"><h3>Choose</h3><p>100+ meals, little filtering, preferences forgotten.</p><span class="pain">Overload</span></div>
+          <div class="st"><h3>Receive</h3><p>Meals arrive. The moment people stay for.</p></div>
+        </div>
+        <div class="rv d2"><div class="ln"></div><span class="tag">Any week</span>
+          <div class="st"><h3>Manage</h3><p>Skip, pause or reschedule meant contacting support.</p><span class="pain">Support contact</span></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- DESIGN: WIREFRAMES -->
-  <section class="psec wrap" id="design">
-    <span class="kicker rv">5 &middot; Design</span>
-    <h2 class="rv">From wireframe to final UI</h2>
-    <p class="desc rv d1">I started low fidelity for the moments that changed most, kept the same structure, and took each one to high fidelity once the tests confirmed it.</p>
-    <div class="wfgrid rv d2">
-      <div class="wf"><div class="tt">Browse before plan</div><div class="mc"><div class="mi"><i></i><div class="bar w80"></div><div class="bar w40"></div></div><div class="mi"><i></i><div class="bar w80"></div><div class="bar w40"></div></div></div><span class="b">See plans</span></div>
-      <div class="wf"><div class="tt">Menu with filters</div><div class="chips"><span class="c on">High protein</span><span class="c">Vegetarian</span><span class="c">Past orders</span></div><div class="bar w60"></div><div class="mc"><div class="mi"><i></i><div class="bar w80"></div></div><div class="mi"><i></i><div class="bar w80"></div></div></div></div>
-      <div class="wf"><div class="tt">Skip or pause</div><div class="bar w80"></div><div class="bar w60"></div><div class="mi" style="margin-top:10px"><div class="bar w60"></div><div class="bar w40"></div></div><span class="b">Skip this week</span><span class="b alt">Pause</span></div>
-    </div>
-    <div class="wfhi rv d2">
-      <img src="cu-wireframe-to-ui.webp" alt="Upcoming Deliveries: grey wireframe next to the final mobile design">
-      <div>
-        <span class="lbl">Manage deliveries</span>
-        <h3>Same structure, more clarity</h3>
-        <p>The upcoming deliveries screen kept the wireframe&rsquo;s layout. The final design added what members needed to act without asking support.</p>
-        <ul>
-          <li><span class="lbl">Status</span>Scheduled, skipped or unavailable, visible at a glance</li>
-          <li><span class="lbl">Deadline</span>When changes close, next to every delivery</li>
-          <li><span class="lbl">Actions</span>Manage, change meals, skip or reschedule from the card</li>
-        </ul>
+  <!-- DEEP DIVE 01 -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">01 &middot; Onboarding</span>
+    <h2 class="rv">Preferences first, payment last.</h2>
+    <div class="dd">
+      <div class="gcd rv d1">
+        <span class="lb">Goal</span><p>Let people see what they would get before asking for a card.</p>
+        <span class="lb">Problem</span><p>The plan has to come before the meals, because it sets how many to choose, without asking for a card before people see the food.</p>
+        <span class="lb">What I did</span><p>I opened onboarding with preferences. As people pick what they eat, a live count shows how many meals match, so the menu feels personal from the first screen. Then a quick plan choice, the first box, and <u>payment at the end</u>.</p>
       </div>
     </div>
-  </section>
-
-  <!-- MEAL CARDS -->
-  <section class="psec wrap">
-    <h2 class="rv">Meal cards</h2>
-    <p class="desc rv d1">The meal card had to support quick comparison without making every meal feel like a wall of metadata. I prioritized the details that help people decide: photography, rating, calories, dietary information, chef and price.</p>
-    <div class="pimg rv d2"><img src="cu-meal-cards.jpg" alt="CookUnity meal cards in a grid showing photo, rating, calories, dietary tag, chef and price"></div>
-  </section>
-
-  <!-- PREFERENCES -->
-  <section class="psec wrap">
-    <h2 class="rv">Set your preferences</h2>
-    <p class="desc rv d1">I designed preferences as a reusable part of the weekly routine, not a one-off setup step. As filters changed, the meal count updated so members could see how each preference narrowed the selection.</p>
-    <div class="two rv d2">
-      <div class="pimg"><img src="cu-detail-4.png" alt="CookUnity preferences setup on mobile"></div>
-      <div class="pimg"><img src="cu-detail-5.png" alt="CookUnity dietary preference options"></div>
+    <div class="panel rv">
+      <div class="fl2">
+        <div class="frow"><span class="k">Before</span>
+          <div class="st"><span class="p"><i>1</i>Pick a plan</span></div><span class="a">&rarr;</span>
+          <div class="st warn"><span class="p"><i>2</i>Enter payment</span><em>Card before seeing any food</em></div><span class="a">&rarr;</span>
+          <div class="st"><span class="p"><i>3</i>Choose meals</span></div>
+        </div>
+        <div class="frow"><span class="k">After</span>
+          <div class="st hl"><span class="p"><i>1</i>Set preferences</span><em>New first step, shown below</em></div><span class="a">&rarr;</span>
+          <div class="st"><span class="p"><i>2</i>Pick a plan</span></div><span class="a">&rarr;</span>
+          <div class="st"><span class="p"><i>3</i>Choose meals</span></div><span class="a">&rarr;</span>
+          <div class="st mv"><span class="p"><i>4</i>Enter payment</span><em>Moved to the end</em></div>
+        </div>
+      </div>
+      <div class="plab"><i>1</i>Set preferences</div>
+      <div class="duo"><img src="cu-detail-4.png" alt="CookUnity onboarding preferences on mobile with a live count of matching meals"><img src="cu-detail-5.png" alt="CookUnity dietary preference options"></div>
     </div>
-  </section>
+    <div class="tline rv"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></span><span>In usability tests, <b>6 of 6</b> participants chose their meals before being asked for a card.</span></div>
+  </div></section>
+
+  <!-- DEEP DIVE 02 -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">02 &middot; Weekly menu</span>
+    <h2 class="rv">A menu that remembers you.</h2>
+    <div class="dd">
+      <div class="gcd rv d1">
+        <span class="lb">Goal</span><p>Help members fill their week quickly, every week.</p>
+        <span class="lb">Problem</span><p>Make 100+ rotating dishes easy to compare without turning every card into a wall of metadata.</p>
+        <span class="lb">What I did</span><p>The preferences set in onboarding carry into every weekly menu as filters that <u>persist across weeks</u>, and members can adjust them anytime. Cards show only what helps people decide.</p>
+      </div>
+    </div>
+    <div class="mcx rv" id="mcx">
+      <div class="mcx-stage">
+        <div class="mcr" aria-hidden="true"><i class="pin p1">1</i><span>286&ndash;445px</span></div>
+        <article class="mc" aria-label="Meal card example">
+          <div class="mc-ph" data-p="4">
+            <img src="cu-meal-card-photo.jpg" alt="Spicy Vodka Rigatoni on a white plate" width="752" height="512">
+            <span class="mc-tag" data-p="2">New</span>
+            <button class="mc-fav" type="button" data-p="3" aria-pressed="false" aria-label="Add to favorites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 4 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.3 0 5.7 3.1 4.5 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg></button>
+            <div class="mc-chips" data-p="5">
+              <span class="mc-chip"><svg width="13" height="13" viewBox="0 0 24 24" fill="#ffc531"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>4.6 <small class="mc-rv">(284)</small></span>
+              <span class="mc-chip">655 cal</span>
+              <span class="mc-chip ic" tabindex="0" data-tip="Vegetarian"><b>V</b></span>
+              <span class="mc-chip ic" tabindex="0" data-tip="Spicy"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 7c-4 1-6 5-7.5 9.5S4 21 4 21s6 0 10-4 4-8.5 2.5-10"/><path d="M14 7c0-2 1-3.5 3-4"/></svg></span>
+              <span class="mc-chip ic al" tabindex="0" data-tip="Contains dairy, in your allergies" hidden><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.5v.01"/></svg></span>
+            </div>
+            <div class="mc-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <i class="pin p2" aria-hidden="true">2</i><i class="pin p3" aria-hidden="true">3</i><i class="pin p4" aria-hidden="true">4</i><i class="pin p5" aria-hidden="true">5</i>
+          </div>
+          <div class="mc-bd">
+            <div data-p="6"><h4 class="mc-nm">Spicy Vodka Rigatoni</h4><p class="mc-ds">with Grana Padano</p></div>
+            <div class="mc-ft">
+              <img class="mc-av" src="cu-chef-avatar.jpg" alt="" width="96" height="96">
+              <span class="mc-chef">Luca Romano</span>
+              <span class="mc-buy" data-p="7"><span class="mc-pr">+ $1.75</span><button class="mc-add" type="button" aria-label="Add meal">+</button><span class="mc-step" hidden><button type="button" data-d="-1" aria-label="Remove one">&minus;</button><b>1</b><button type="button" data-d="1" aria-label="Add one">+</button></span></span>
+            </div>
+            <i class="pin p6" aria-hidden="true">6</i><i class="pin p7" aria-hidden="true">7</i>
+          </div>
+        </article>
+        <div class="mcc">
+          <button type="button" data-t="tag" aria-pressed="false">Tags</button><button type="button" data-t="al" aria-pressed="false">Allergen</button><button type="button" data-t="long" aria-pressed="false">Long text</button>
+        </div>
+      </div>
+      <ol class="mcs">
+        <li data-p="1"><i class="pin">1</i><h4>Container</h4><p>Fluid between 286 and 445px.</p></li>
+        <li data-p="2"><i class="pin">2</i><h4>Tag</h4><p>One at most: New, Featured, Ordered or Rated&nbsp;5&#9733;.</p></li>
+        <li data-p="3"><i class="pin">3</i><h4>Favorite</h4><p>Outline or filled.</p></li>
+        <li data-p="4"><i class="pin">4</i><h4>Photo</h4><p>Centered crop, up to 3 dots.</p></li>
+        <li data-p="5"><i class="pin">5</i><h4>Info chips</h4><p>Rating up to 999+, calories, diet. Allergen only if it matches your preferences.</p></li>
+        <li data-p="6"><i class="pin">6</i><h4>Name</h4><p>Two lines max. Description ends on a whole word.</p></li>
+        <li data-p="7"><i class="pin">7</i><h4>Price &amp; add</h4><p>&ldquo;+&rdquo; means extra cost. Tap to add; a stepper appears for more and hides after 3s.</p></li>
+      </ol>
+    </div>
+    <div class="tline rv"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i class="o"></i></span><span>In usability tests, <b>5 of 6</b> participants filtered by high protein, so filters now stay on week to week.</span></div>
+  </div></section>
+
+  <!-- DEEP DIVE 03 -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">03 &middot; Deliveries</span>
+    <h2 class="rv">Control without calling support.</h2>
+    <div class="dd">
+      <div class="gcd rv d1">
+        <span class="lb">Goal</span><p>Let members skip, pause or reschedule on their own.</p>
+        <span class="lb">Problem</span><p>Every change has a deadline and a billing effect, and members need to see both before they act.</p>
+        <span class="lb">What I did</span><p>I turned each upcoming delivery into a card with its status, <u>the deadline for changes</u> and the actions right there. Before confirming, the card shows what happens to the bill.</p>
+      </div>
+    </div>
+    <div class="panel flush rv"><img src="cu-wireframe-to-ui.webp" alt="Upcoming Deliveries: grey wireframe next to the final mobile design"></div>
+    <div class="tline rv"><span class="dots"><i></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i></span><span>In usability tests, <b>4 of 6</b> participants skipped a week without help. We then added the deadline and billing effect to the confirm step.</span></div>
+  </div></section>
 
   <!-- DESIGN SYSTEM -->
-  <section class="psec wrap">
-    <h2 class="rv">Design system</h2>
-    <p class="desc rv d1">I started with a style guide that adapted CookUnity&rsquo;s new branding to the product. From there I scaled it into a design system covering typography, color, components, navigation and documentation. It kept growing as the work did: I formed a small design team, the team grew, and the system became the shared foundation everyone built on.</p>
-    <div class="pimg rv d2"><img src="cu-detail-6.png" alt="CookUnity design system: typography, components and color palette"></div>
-  </section>
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">Design system</span>
+    <h2 class="rv">From a style guide to <span class="soft">a shared foundation.</span></h2>
+    <div class="body rv d1"><p>I started with a style guide that adapted CookUnity&rsquo;s new branding to the product, then scaled it into a design system: typography, color, components, navigation and documentation. As I formed a small design team and it grew, the system became what everyone built on.</p></div>
+    <div class="panel flush rv"><img src="cu-detail-6.png" alt="CookUnity design system: typography, components and color palette"></div>
+  </div></section>
 
   <!-- IMPACT -->
-  <section class="psec wrap">
-    <h2 class="rv">What changed</h2>
-    <p class="desc rv d1">The metrics below are the reported outcomes associated with this work.</p>
-    <div class="metrics">
-      <div class="metric rv"><span class="mv">+38%</span><div class="ml">Onboarding completion rate</div></div>
-      <div class="metric rv d1"><span class="mv">+27%</span><div class="ml">Week-4 member retention</div></div>
-      <div class="metric rv d2"><span class="mv">4.8★</span><div class="ml">App Store rating</div></div>
+  <section class="esec wrap">
+    <span class="lab rv">Results</span>
+    <h2 class="rv">What changed.</h2>
+    <div class="imp">
+      <div class="rv"><div class="v">+38%</div><p>onboarding completion rate after moving payment to the end.</p></div>
+      <div class="rv d1"><div class="v">+27%</div><p>week-4 member retention.</p></div>
+      <div class="rv d2"><div class="v">4.8&#9733;</div><p>App Store rating.</p></div>
+    </div>
+    <div class="after">
+      <div class="rv"><span class="k">After launch</span><h3>Routine changes became self-service</h3><p>Skip, pause and reschedule moved from support tickets to the delivery card.</p></div>
+      <div class="rv d1"><span class="k">After launch</span><h3>A system the team could scale</h3><p>The design system became the base for every new feature as the team grew.</p></div>
     </div>
   </section>
+
+  <!-- LEARNINGS -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">Learnings</span>
+    <h2 class="rv">What I learned.</h2>
+    <div class="learn rv">
+      <div><span class="n">01</span><h3>Order matters as much as screens.</h3><p>The biggest change in onboarding wasn&rsquo;t a new screen. It was moving one existing step, payment, to the end.</p></div>
+      <div><span class="n">02</span><h3>Recurring products are designed for week ten.</h3><p>The first visit matters, but members decide whether to stay in the moments they repeat every week.</p></div>
+      <div><span class="n">03</span><h3>Less friction can be good business.</h3><p>Asking for payment later looked like a risk for the business. It ended up raising onboarding completion by 38%.</p></div>
+    </div>
+  </div></section>
 
   <!-- THANKS + NEXT -->
   <section class="thanks wrap">
@@ -717,16 +1019,13 @@ footer .fin b{color:var(--ink);font-weight:600}
       <div class="cap"><span class="t">MoveBuddha</span><span class="m">Marketplace &middot; 2026</span></div>
     </a>
   </section>
-
 </main>
-
 <footer>
   <div class="wrap fin">
     <span>&copy; 2026 <b>Guido Avogadro</b></span>
     <span>Designed &amp; coded by me in Buenos Aires</span>
   </div>
 </footer>
-
 <script>
 var hd=document.getElementById('hd'),pb=document.getElementById('pb');
 addEventListener('scroll',function(){
@@ -736,7 +1035,31 @@ addEventListener('scroll',function(){
 },{passive:true});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-
+(function(){
+  var x=document.getElementById('mcx');if(!x)return;
+  var tag=x.querySelector('.mc-tag'),nm=x.querySelector('.mc-nm'),ds=x.querySelector('.mc-ds'),pr=x.querySelector('.mc-pr'),rv=x.querySelector('.mc-rv'),al=x.querySelector('.mc-chip.al'),long=false,
+      tags=['New','Featured','Previously ordered','rated',''],ti=0;
+  function fit(){var words=(long?'with Grana Padano, Fresh Basil and Toasted Garlic Breadcrumbs':'with Grana Padano').split(' ');ds.textContent=words.join(' ');
+    while(ds.scrollWidth>ds.clientWidth+1&&words.length>1){words.pop();ds.textContent=words.join(' ').replace(/[,\s]+$/,'')+'\u2026'}}
+  function on(n){if(n)x.setAttribute('data-on',n);else x.removeAttribute('data-on');
+    x.querySelectorAll('.mcs li').forEach(function(li){li.classList.toggle('on',li.getAttribute('data-p')===String(n))})}
+  x.querySelectorAll('.mcs li,.mc [data-p]').forEach(function(el){el.addEventListener('mouseenter',function(){on(el.getAttribute('data-p'))})});
+  x.querySelectorAll('.mcs,.mc-ph,.mc-bd').forEach(function(el){el.addEventListener('mouseleave',function(){on(null)})});
+  var fav=x.querySelector('.mc-fav');
+  fav.addEventListener('click',function(){var p=fav.getAttribute('aria-pressed')!=='true';fav.setAttribute('aria-pressed',p);fav.setAttribute('aria-label',p?'Remove from favorites':'Add to favorites')});
+  x.querySelectorAll('[data-t]').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-t');
+    if(k==='tag'){ti=(ti+1)%tags.length;var t=tags[ti];tag.hidden=!t;tag.classList.toggle('y',t==='rated');tag.innerHTML=t==='rated'?'You rated 5 &#9733;':t;b.setAttribute('aria-pressed',ti!==0);on(2);return}
+    var p=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',p);
+    if(k==='al'){al.hidden=!p;on(5)}
+    if(k==='long'){long=p;nm.textContent=p?'Spicy Vodka Rigatoni with Calabrian Chili Crunch':'Spicy Vodka Rigatoni';rv.textContent=p?'(999+)':'(284)';fit();on(6)}
+  })});
+  var buy=x.querySelector('.mc-buy'),add=x.querySelector('.mc-add'),step=x.querySelector('.mc-step'),cnt=step.querySelector('b'),n=0,tm;
+  function render(open){add.textContent=n?n:'+';add.classList.toggle('sel',n>0);add.setAttribute('aria-label',n?n+' added, change quantity':'Add meal');
+    step.hidden=!open;buy.classList.toggle('open',open);cnt.textContent=n;clearTimeout(tm);if(open)tm=setTimeout(function(){render(false)},3000)}
+  add.addEventListener('click',function(){if(!n)n=1;render(true);on(7)});
+  step.addEventListener('click',function(e){var b=e.target.closest('[data-d]');if(!b)return;n=Math.max(0,Math.min(9,n+(+b.getAttribute('data-d'))));render(n>0);if(!n)add.focus()});
+  addEventListener('resize',fit);fit();
+})();
 </script>
 </body>
 </html>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ruta0 — Updating a trusted road travel product · Guido Avogadro</title>
-<meta name="description" content="UX/UI redesign of Ruta0’s route search, destination discovery and mobile experience, balancing modernization with familiar user habits.">
+<title>Ruta0 — Updating a trusted road trip planner · Guido Avogadro</title>
+<meta name="description" content="Redesign of Ruta0’s route search, destination discovery and mobile experience, keeping what regular users relied on.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -417,15 +417,12 @@ footer .fin b{color:var(--ink);font-weight:600}
   .contact h2{font-size:clamp(2rem,9vw,2.8rem)}
 }
 
-
-/* ============================================================
-   RESEARCH ADDITIONS
-   ============================================================ */
+/* ===== research blocks ===== */
 .kicker{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;display:block}
 .quote{font-family:var(--disp);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.015em;margin-bottom:10px}
 .who{font-size:13px;color:var(--mid)}
-.finding{margin-top:18px;padding-top:14px;border-top:1px solid var(--line-soft);font-size:.93rem;color:var(--mid)}
-.finding b{color:var(--ink);font-family:var(--disp)}
+.finding{margin-top:18px;padding-top:16px;border-top:1px solid var(--line-soft);font-family:var(--disp);font-weight:600;font-size:.98rem;line-height:1.4;color:var(--ink)}
+.finding b,.lbl{display:block;font-family:var(--disp);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:6px}
 .two-eq{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px)}
 .goal{background:var(--ink);color:var(--bg);border-radius:var(--r);padding:clamp(24px,3.4vw,40px);margin-top:clamp(14px,2vw,22px)}
 .goal .kicker{color:rgba(255,255,255,.5)}
@@ -439,25 +436,35 @@ footer .fin b{color:var(--ink);font-weight:600}
 .stg .pain{border-color:var(--ink);background:var(--ph)}
 .stg h4{font-size:.95rem;margin-bottom:4px}
 .stg p{font-size:13px;color:var(--mid);line-height:1.45}
-.fl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.flbox{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,34px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.flbox .kicker+.fl{margin-top:0}
+.flbox .fl+.kicker{margin-top:26px}
+.fl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .fl .st{border:1px solid var(--line);border-radius:100px;padding:8px 16px;font-family:var(--disp);font-weight:600;font-size:14px;background:var(--card)}
 .fl .st.bad{border-color:var(--faint);background:var(--ph);color:var(--mid)}
 .fl .st.good{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .fl .ar{color:var(--faint)}
-.flbox{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,34px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
 .wfgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px)}
-.wf{border:2px dashed var(--faint);border-radius:var(--r);padding:18px;background:var(--card);min-width:0}
-.wf .tt{font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-bottom:12px}
-.wf .bar{height:9px;border-radius:5px;background:var(--ph);margin-bottom:8px}
+.wf{border-radius:14px;padding:18px;background:#efefef;min-width:0}
+.wf .tt{font-family:var(--disp);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:12px}
+.wf .bar{height:8px;border-radius:4px;background:#d9d9d9;margin-bottom:8px}
 .wf .w80{width:80%}.wf .w60{width:60%}.wf .w40{width:40%}
-.wf .kp{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
-.wf .kp i{display:block;height:40px;border-radius:8px;background:var(--ph)}
-.wf .row{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line-soft);padding:8px 0}
-.wf .row .bar{flex:1;margin:0}
-.wf .pill{font-size:10px;font-family:var(--disp);font-weight:700;padding:2px 8px;border-radius:100px;border:1px solid var(--faint);color:var(--mid)}
-.wf .pill.on{background:var(--ink);border-color:var(--ink);color:#fff}
-.wf .b{display:block;text-align:center;font-family:var(--disp);font-size:12px;font-weight:700;padding:9px;border-radius:100px;background:var(--ink);color:#fff;margin-top:10px}
-.wf .b.alt{background:none;color:var(--ink);border:1px solid var(--faint)}
+.wf .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.wf .c{font-family:var(--disp);font-size:11px;font-weight:600;padding:3px 10px;border:1px solid #cfcfcf;border-radius:100px;color:var(--mid)}
+.wf .c.on{background:#3a3a3a;color:#fff;border-color:#3a3a3a}
+.wf .mc{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.wf .mi{background:#f7f7f7;border-radius:8px;padding:6px}
+.wf .mi i{display:block;height:48px;border-radius:5px;margin-bottom:6px;background-color:#fff;background-image:linear-gradient(to top right,transparent calc(50% - .6px),#d6d6d6 calc(50% - .6px),#d6d6d6 calc(50% + .6px),transparent calc(50% + .6px)),linear-gradient(to top left,transparent calc(50% - .6px),#d6d6d6 calc(50% - .6px),#d6d6d6 calc(50% + .6px),transparent calc(50% + .6px))}
+.wf .b{display:block;text-align:center;font-family:var(--disp);font-size:12px;font-weight:700;padding:9px;border-radius:100px;background:#3a3a3a;color:#fff;margin-top:10px}
+.wf .b.alt{background:none;color:#3a3a3a;border:1px solid #cfcfcf}
+.wfhi{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;background:#f9f9f9;border-radius:var(--r);padding:clamp(10px,2vw,24px) clamp(22px,4vw,52px) clamp(10px,2vw,24px) clamp(10px,2vw,24px);margin-top:clamp(14px,2vw,22px)}
+.wfhi img{width:100%;display:block;aspect-ratio:1/1}
+.wfhi h3{font-family:var(--disp);font-size:clamp(1.3rem,2vw,1.6rem);font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:6px 0 12px}
+.wfhi p{color:var(--mid);line-height:1.6}
+.wfhi ul{list-style:none;margin-top:22px;border-top:1px solid var(--line-soft)}
+.wfhi li{padding:14px 0;border-bottom:1px solid var(--line-soft);font-family:var(--disp);font-weight:600;font-size:.95rem;line-height:1.4}
+.wfhi li .lbl{margin-bottom:4px}
+@media(max-width:760px){.wfhi{grid-template-columns:1fr;padding:10px 10px 26px}.wfhi>div:last-child{padding:0 14px}}
 .tbl{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);box-shadow:var(--sh);padding:8px;overflow-x:auto}
 .tbl table{width:100%;border-collapse:collapse;min-width:560px;font-size:.95rem}
 .tbl th,.tbl td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line-soft);font-variant-numeric:tabular-nums}
@@ -467,12 +474,292 @@ footer .fin b{color:var(--ink);font-weight:600}
 .numcard.sol .ev{color:rgba(255,255,255,.75)}
 .numcard .ev b{font-family:var(--disp);color:#fff}
 @media(max-width:760px){.two-eq,.wfgrid{grid-template-columns:1fr}}
+/* ===== people: personas + test participants ===== */
+.ava{width:52px;height:52px;border-radius:50%;background:var(--ph);color:var(--ink);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.ava svg{width:26px;height:26px}
+.pcardp{display:flex;gap:18px;align-items:flex-start}
+.pcardp .ava{flex:none;margin:0}
+.ppl{display:flex;gap:6px;margin:16px 0 10px}
+.ppl i{width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center}
+.ppl i svg{width:16px;height:16px}
+.ppl i.miss{background:#fff;color:var(--faint);border:1.5px dashed var(--faint)}
+.trow{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-top:14px}
+.trow .ppl{margin:0;gap:3px}
+.trow .ppl i{width:24px;height:24px}
+.trow .ppl i svg{width:13px;height:13px}
+.tres{font-family:var(--disp);font-size:13px;color:var(--mid);white-space:nowrap}
+.tres b{color:var(--ink);font-size:1.05rem;margin-right:2px}
+.tfrom{padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--line-soft)}
+.tfrom .kicker{font-size:10.5px;letter-spacing:.1em;margin-bottom:8px}
+.tfrom p{font-family:var(--disp);font-weight:600;font-size:.98rem;line-height:1.35;color:var(--mid)}
+.tcard{display:flex;flex-direction:column;min-width:0}
+@media(min-width:761px){.tcard .tfrom p{min-height:calc(1.35em*3)}}
+.tcard h3{font-size:1.1rem;letter-spacing:-.015em}
+.who{display:flex;align-items:center;gap:8px}
+.who .mini{width:24px;height:24px;border-radius:50%;background:var(--ph);color:var(--ink);display:flex;align-items:center;justify-content:center;flex:none}
+.who .mini svg{width:13px;height:13px}
+.tlegend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mid);margin-bottom:18px}
+.tlegend span{display:flex;align-items:center;gap:8px}
+.tlegend .ppl{margin:0}
+.tlegend .ppl i{width:22px;height:22px}
+.tlegend .ppl i svg{width:12px;height:12px}
+
+</style>
+<style>
+/* ===== Case study v2: site system + editorial structure ===== */
+:root{--ph:#f5f5f5;--tint:#f5f5f5}
+.ed{padding-top:clamp(110px,15vh,160px)}
+.ed .back{display:inline-flex;margin-bottom:clamp(26px,4vh,40px)}
+.ed .lab{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;display:block}
+.ed .soft{color:var(--mid)}
+.ed u{text-decoration:none;color:var(--ink)}
+.ed h1{font-size:clamp(2.25rem,4.5vw,3.75rem);letter-spacing:-.03em;line-height:1.08;max-width:18ch;margin-bottom:clamp(28px,4vw,44px)}
+.ed h2{font-size:clamp(1.6rem,3.2vw,2.4rem);letter-spacing:-.025em;line-height:1.15;max-width:24ch;margin-bottom:16px}
+.ed h3{font-size:1.1rem;letter-spacing:-.015em;line-height:1.3;margin-bottom:8px}
+.ed p{color:var(--mid);line-height:1.65}
+.ed .body{max-width:60ch;font-size:1.05rem}
+.ed .body p+p{margin-top:14px}
+.ed .body b{color:var(--ink)}
+.esec{padding-top:clamp(48px,7vh,88px);padding-bottom:clamp(48px,7vh,88px)}
+.esec.rule>.inner{padding-top:clamp(48px,7vh,88px)}
+.esec.rule{padding-top:0}
+.band{background:var(--tint);padding:clamp(56px,9vh,100px) 0;margin:clamp(24px,4vh,48px) 0}
+.card{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,32px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+/* hero */
+.ehero{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.ehero .intro{color:var(--mid);font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:1.55}
+.meta{border-top:1px solid var(--line)}
+.meta div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.meta dt{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--mid);font-weight:600;padding-top:3px}
+.meta dd{font-family:var(--disp);font-weight:600;font-size:.98rem;letter-spacing:-.01em;line-height:1.4}
+.cover{margin-top:clamp(40px,6vw,72px);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.cover img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+/* lists */
+.cols{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(14px,2vw,22px);margin-top:clamp(28px,4vw,40px)}
+.cols .lt{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:18px}
+.cols .it{margin-bottom:18px}
+.cols .it:last-child{margin-bottom:0}
+.cols .it h4{font-family:var(--disp);font-weight:700;font-size:1rem;margin-bottom:3px}
+.cols .it p{font-size:.93rem;line-height:1.55}
+.cols .g2{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}
+.cols .g2 .it{margin:0}
+.note{font-size:.88rem;margin-top:18px}
+/* card rows */
+.crow{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(14px,2vw,22px)}
+.crow:first-of-type{margin-top:clamp(24px,3.5vw,36px)}
+.crow.c3{grid-template-columns:repeat(3,1fr)}
+.crow.c2{grid-template-columns:repeat(2,1fr)}
+.crow>div{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,30px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.crow .k{display:block;font-family:var(--disp);font-size:13px;font-weight:700;color:var(--faint);margin-bottom:clamp(16px,3vh,28px)}
+.crow p{font-size:.93rem;line-height:1.6}
+.crow .q{font-family:var(--disp);font-weight:600;color:var(--ink);font-size:1rem;line-height:1.4;margin-bottom:12px}
+.crow .stat{display:inline-block;font-family:var(--disp);font-weight:600;font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.025em;color:var(--ink);line-height:1;border-bottom:2px dashed var(--faint);padding-bottom:4px;margin-bottom:14px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(44px,6vw,72px)}
+.quotes .k,.plain .k{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px}
+.quotes .q{font-family:var(--disp);font-weight:600;color:var(--ink);font-size:clamp(1.15rem,1.8vw,1.4rem);line-height:1.3;letter-spacing:-.015em;margin-bottom:12px}
+.quotes p{font-size:.95rem}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(32px,6vw,96px);margin-top:clamp(44px,6vw,72px)}
+.stats>div{max-width:32ch}
+.stats .stat{display:inline-block;font-family:var(--disp);font-weight:600;font-size:clamp(2.6rem,5vw,3.8rem);letter-spacing:-.04em;line-height:1;color:var(--ink);border-bottom:2px dashed var(--faint);padding-bottom:6px;margin-bottom:14px}
+.stats p{font-size:.95rem}
+.plain{display:grid;gap:clamp(24px,4vw,56px);margin-top:clamp(36px,5vw,56px)}
+.plain.c2{grid-template-columns:1fr 1fr}
+.plain.c3{grid-template-columns:repeat(3,1fr)}
+.plain p{font-size:.95rem}
+@media(max-width:640px){.quotes,.plain.c2,.plain.c3{grid-template-columns:1fr}}
+.personas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px);margin-top:clamp(28px,4vw,44px)}
+.persona{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(24px,3vw,36px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22);display:flex;flex-direction:column;gap:20px}
+.persona .phead{display:flex;align-items:center;gap:16px}
+.pav{width:64px;height:64px;border-radius:50%;background:var(--ph);object-fit:cover;flex:none}
+.pav svg{width:30px;height:30px}
+.persona .pk{display:block;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:6px}
+.persona h3{font-size:1.4rem;margin:0;letter-spacing:-.02em}
+.persona .role{font-size:.93rem;margin-top:2px}
+.persona .ctx{font-size:.95rem}
+.persona blockquote{font-family:var(--disp);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.015em;color:var(--ink);padding-left:16px;border-left:3px solid var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.facts span{background:var(--ph);border-radius:var(--r-sm);padding:12px 14px;font-size:12.5px;color:var(--mid);line-height:1.35}
+.facts b{display:block;font-family:var(--disp);font-size:1.05rem;color:var(--ink);letter-spacing:-.01em;margin-bottom:2px}
+.gf{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.gf ul{list-style:none}
+.gf li{position:relative;padding-left:18px;font-size:.93rem;color:var(--ink);line-height:1.45;margin-bottom:7px}
+.gf li:before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.gf .neg li:before{background:none;border:1.5px solid var(--faint)}
+.traits{display:grid;gap:10px;margin-top:auto}
+.tr{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:12px;font-size:12.5px;color:var(--mid)}
+.tr .bar{height:6px;border-radius:3px;background:var(--ph);overflow:hidden}
+.tr .bar i{display:block;height:100%;background:var(--ink);border-radius:3px}
+@media(max-width:860px){.personas{grid-template-columns:1fr}}
+@media(max-width:480px){.gf{grid-template-columns:1fr}.tr{grid-template-columns:120px 1fr}.facts{grid-template-columns:1fr 1fr 1fr}}
+/* journey */
+.jr{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(28px,4vw,44px)}
+.jr .ln{position:relative;height:14px;margin-bottom:18px}
+.jr .ln:before{content:"";position:absolute;left:0;right:0;top:6px;height:2px;background:var(--ink)}
+.jr .ln:after{content:"";position:absolute;left:0;top:1px;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.jr .tag{display:inline-block;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--card);border-radius:100px;padding:6px 12px;margin-bottom:18px}
+.jr h3{font-size:1.2rem;margin-bottom:4px}
+.jr .st{margin-bottom:20px}
+.jr p{font-size:.93rem}
+.pain{display:inline-block;font-family:var(--disp);font-size:11px;font-weight:700;color:#fff;background:var(--ink);border-radius:100px;padding:3px 10px;margin-top:8px}
+/* process */
+.proc{margin-top:clamp(24px,3.5vw,36px);border-top:1px solid var(--line)}
+.proc>div{display:grid;grid-template-columns:44px 1fr 1fr;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.proc .n{font-family:var(--disp);font-size:13px;font-weight:700;color:var(--faint)}
+.proc h3{font-size:1.2rem;margin:0}
+.proc p{font-size:.95rem}
+/* deep dive */
+.dd{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(28px,5vw,80px);margin-top:8px}
+.gcd .lb{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin:22px 0 5px}
+.gcd .lb:first-child{margin-top:0}
+.gcd p{color:var(--ink);font-size:1.02rem;line-height:1.55}
+.prin .lt{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);padding-bottom:12px;border-bottom:1px solid var(--line)}
+.prin li{list-style:none;padding:11px 0;border-bottom:1px solid var(--line);font-family:var(--disp);font-weight:600;font-size:.95rem}
+.panel{margin-top:clamp(28px,4vw,44px);background:var(--tint);border-radius:var(--r);padding:clamp(18px,3.5vw,44px);overflow:hidden}
+.panel img{display:block;width:100%;border-radius:var(--r-sm)}
+.panel.flush{padding:0;background:none;box-shadow:var(--sh)}
+.panel.flush img{border-radius:0}
+.panel .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,24px)}
+.fcap{text-align:center;font-size:.88rem;color:var(--mid);max-width:60ch;margin:14px auto 0}
+.phd{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;aspect-ratio:16/8;border:2px dashed var(--faint);border-radius:var(--r-sm);color:var(--mid);font-family:var(--disp);font-size:13px;font-weight:600;padding:20px;background:var(--card)}
+.phd small{display:block;font-weight:500;font-family:var(--sans);margin-top:6px;color:var(--faint)}
+.fl2{display:grid;gap:18px}
+.frow{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.frow .k{width:62px;padding-top:11px;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+.frow .st{display:flex;flex-direction:column;gap:6px}
+.frow .p{display:inline-flex;align-items:center;gap:8px;font-family:var(--disp);font-size:13.5px;font-weight:600;padding:7px 14px 7px 7px;border-radius:100px;background:var(--card);border:1px solid var(--line-soft)}
+.frow .p i,.plab i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ph);font-style:normal;font-size:11px;font-weight:700}
+.frow .st.hl .p{background:var(--ink);color:#fff;border-color:var(--ink)}
+.frow .st.hl .p i{background:rgba(255,255,255,.18);color:#fff}
+.frow .st.warn .p{border:1.5px dashed var(--faint);background:none;color:var(--mid)}
+.frow .st.mv .p{border-color:var(--ink)}
+.frow em{font-style:normal;font-size:12px;color:var(--mid);padding-left:8px}
+.frow .a{color:var(--faint);padding-top:9px}
+.plab{display:flex;align-items:center;gap:8px;font-family:var(--disp);font-size:13px;font-weight:700;margin:clamp(28px,4vw,44px) 0 14px}
+.plab i{background:var(--ink);color:#fff}
+.flow{display:grid;gap:14px}
+.flow .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.flow .k{width:62px;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+.flow .s{font-family:var(--disp);font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:100px;background:var(--card);border:1px solid var(--line-soft)}
+.flow .s.x{color:var(--mid);text-decoration:line-through;text-decoration-color:var(--faint)}
+.flow .s.y{background:var(--ink);color:#fff;border-color:var(--ink)}
+.flow .a{color:var(--faint)}
+.tline{display:flex;align-items:center;gap:14px;margin-top:clamp(14px,2vw,22px);padding:16px 22px;border:1px solid var(--line-soft);border-radius:var(--r);background:var(--card);box-shadow:0 14px 38px -26px rgba(18,18,18,.22);font-size:.93rem;color:var(--mid);flex-wrap:wrap}
+.tline b{font-family:var(--disp);color:var(--ink);font-size:1.05rem}
+.dots{display:flex;gap:4px}
+.dots i{width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.dots i.o{background:none;border:1.5px dashed var(--faint)}
+/* principles band */
+.prl{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(28px,4vw,44px)}
+.prl>div{background:var(--card);border-radius:var(--r);padding:clamp(20px,2.4vw,26px)}
+.prl .n{display:block;font-family:var(--disp);font-size:13px;color:var(--faint);font-weight:700;margin-bottom:clamp(16px,3vh,28px)}
+.prl p{font-size:.9rem}
+/* impact */
+.imp{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(24px,3.5vw,36px)}
+.imp>div{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,32px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.imp .v{display:inline-block;font-family:var(--disp);font-weight:600;font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.025em;line-height:1.1;color:var(--ink);border-bottom:2px dashed var(--faint);padding-bottom:4px;margin-bottom:14px}
+.imp p{font-size:.88rem}
+.after{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:clamp(36px,5vw,56px)}
+.after>div{padding:0}
+.after .k{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:10px}
+.after h3{color:var(--ink)}
+.after p{font-size:.95rem}
+/* learnings */
+.learn{margin-top:clamp(24px,3.5vw,36px);border-top:1px solid var(--line)}
+.learn>div{display:grid;grid-template-columns:44px 1fr 1.3fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.learn .n{font-family:var(--disp);font-size:13px;font-weight:700;color:var(--faint)}
+.learn h3{font-size:1.1rem;margin:0}
+.learn p{font-size:.95rem}
+.ed .thanks h2{max-width:none;font-size:clamp(1.8rem,4.4vw,3.2rem);letter-spacing:-.028em;margin-bottom:34px}
+.ed .close{font-family:var(--disp);font-weight:700;font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:-.025em;line-height:1.18;max-width:26ch;margin-top:clamp(48px,7vw,80px);color:var(--ink)}
+@media(max-width:960px){
+  .ehero,.cols,.dd{grid-template-columns:1fr}
+  .crow,.crow.c3{grid-template-columns:1fr 1fr}
+  .prl{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .crow,.crow.c3,.crow.c2,.jr,.imp,.after,.cols .g2,.panel .duo,.prl{grid-template-columns:1fr}
+  .proc>div,.learn>div{grid-template-columns:32px 1fr}
+  .proc>div p,.learn>div p{grid-column:2}
+  .meta div{grid-template-columns:96px 1fr}
+}
+/* ---------- Meal card anatomy ---------- */
+.mcx{background:var(--ph);border-radius:var(--r);padding:48px 44px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:start;margin-top:8px}
+.mcx-stage{display:flex;flex-direction:column;align-items:center;min-width:0}
+.mcr{width:var(--w,340px);max-width:100%;position:relative;height:30px;margin-bottom:10px}
+.mcr::before{content:"";position:absolute;left:0;right:0;top:20px;border-top:1px solid var(--faint)}
+.mcr::after{content:"";position:absolute;left:0;right:0;top:15px;height:10px;border-left:1px solid var(--faint);border-right:1px solid var(--faint)}
+.mcr span{position:absolute;left:50%;top:14px;transform:translateX(-50%);background:var(--ph);padding:0 8px;font:600 11.5px/1 var(--disp);color:var(--mid);white-space:nowrap}
+.mcr span em{font-style:normal;color:var(--mid);font-weight:500}
+.mcr .pin{left:-10px;top:10px}
+.mc{width:var(--w,340px);max-width:100%;background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(18,18,18,.06),0 12px 32px -12px rgba(18,18,18,.18);position:relative;text-align:left}
+.mc [data-p]{transition:outline-color .2s ease;outline:2px solid transparent;outline-offset:3px}
+.mcx[data-on="1"] .mc,.mcx[data-on="2"] .mc [data-p="2"],.mcx[data-on="3"] .mc [data-p="3"],.mcx[data-on="4"] .mc [data-p="4"],.mcx[data-on="5"] .mc [data-p="5"],.mcx[data-on="6"] .mc [data-p="6"],.mcx[data-on="7"] .mc [data-p="7"]{outline:2px solid var(--ink);outline-offset:3px}
+.mcx[data-on="1"] .mcr::before,.mcx[data-on="1"] .mcr::after{border-color:var(--ink)}
+.mc-ph{position:relative;aspect-ratio:1.32/1;border-radius:16px 16px 0 0;background:#f8f8f7}
+.mc-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:16px 16px 0 0}
+.mc-tag{position:absolute;left:14px;top:14px;background:#3d3d3d;color:#fff;font:800 10.5px/1 var(--disp);letter-spacing:.04em;text-transform:uppercase;padding:6px 8px;border-radius:6px;display:inline-flex;gap:4px;align-items:center}
+.mc-tag.y{background:#ffd84d;color:var(--ink)}
+.mc-tag[hidden]{display:none}
+.mc-fav{position:absolute;right:12px;top:12px;width:34px;height:34px;border:0;border-radius:50%;background:transparent;display:grid;place-items:center;cursor:pointer;color:var(--ink);padding:0}
+.mc-fav svg{width:22px;height:22px;transition:transform .2s ease}
+.mc-fav:active svg{transform:scale(.85)}
+.mc-fav path{fill:transparent;transition:fill .2s ease}
+.mc-fav[aria-pressed="true"] path{fill:var(--ink)}
+.mc-chips{position:absolute;left:12px;bottom:12px;display:flex;gap:5px;align-items:center;border-radius:9px}
+.mc-chip{position:relative;height:28px;min-width:28px;padding:0 8px;background:#fff;border:1px solid var(--line);border-radius:8px;display:inline-flex;align-items:center;gap:4px;font:700 11.5px/1 var(--disp);color:var(--ink);white-space:nowrap;cursor:default}
+.mc-chip small{font-weight:500;color:var(--mid);font-size:11px}
+.mc-chip.ic{padding:0;width:28px;justify-content:center}
+.mc-chip.ic b{width:18px;height:18px;border:1.4px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:9px;font-weight:800}
+.mc-chip.al{background:#fff4e5;border-color:#f0c58a;color:#9a5b00}
+.mc-chip[hidden]{display:none}
+.mc-chip[data-tip]::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 9px);left:50%;transform:translate(-50%,4px);background:#3d3d3d;color:#fff;font:600 11px/1.25 var(--sans);padding:7px 10px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s ease,transform .15s ease;z-index:3}
+.mc-chip[data-tip]::before{content:"";position:absolute;bottom:calc(100% + 4px);left:50%;transform:translate(-50%,4px);border:5px solid transparent;border-top-color:#3d3d3d;border-bottom:0;opacity:0;transition:opacity .15s ease,transform .15s ease;z-index:3}
+.mc-chip[data-tip]:hover::after,.mc-chip[data-tip]:hover::before,.mc-chip[data-tip]:focus::after,.mc-chip[data-tip]:focus::before{opacity:1;transform:translate(-50%,0)}
+.mc-dots{position:absolute;right:16px;bottom:52px;display:flex;gap:4px}
+.mc-dots i{width:6px;height:6px;border-radius:50%;background:#d6d5d0}
+.mc-dots i:first-child{background:var(--ink)}
+.mc-bd{position:relative;padding:16px 18px 18px;border-top:1px solid var(--line-soft);border-radius:0 0 16px 16px}
+.mc-nm{font:800 17px/1.25 var(--disp);color:var(--ink);margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;border-radius:4px}
+.mc-ds{font:400 13px/1.4 var(--sans);color:var(--mid);margin:3px 0 0;white-space:nowrap;overflow:hidden}
+.mc-ft{display:flex;align-items:center;gap:9px;margin-top:14px}
+.mc-av{width:30px;height:30px;border-radius:50%;object-fit:cover;flex:none;background:var(--ph)}
+.mc-chef{font:600 12px/1.3 var(--sans);color:var(--ink);text-decoration:underline;text-underline-offset:2px;flex:1;min-width:0}
+.mc-buy{display:flex;align-items:center;gap:10px;border-radius:20px;flex:none}
+.mc-pr{font:800 14px/1 var(--disp);color:var(--ink);white-space:nowrap}
+.mc-buy{position:relative}
+.mc-buy.open .mc-pr{visibility:hidden}
+.mc-add{appearance:none;border:0;padding:0;cursor:pointer;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:400 22px/1 var(--sans);transition:background .2s ease}
+.mc-add.sel{background:#1fa463;font:800 14px/1 var(--disp)}
+.mc-step{position:absolute;right:0;top:50%;transform:translateY(-50%);height:34px;display:flex;align-items:center;background:#fff;border:1px solid #d6d5d0;border-radius:999px;padding:0 3px;box-shadow:0 4px 12px -4px rgba(18,18,18,.15);animation:mcIn .18s ease}
+.mc-step[hidden]{display:none}
+.mc-step button{appearance:none;border:0;background:transparent;width:28px;height:28px;border-radius:50%;cursor:pointer;font:500 18px/1 var(--sans);color:var(--ink);display:grid;place-items:center}
+.mc-step button:hover{background:var(--ph)}
+.mc-step b{min-width:22px;text-align:center;font:800 14px/1 var(--disp);color:var(--ink)}
+@keyframes mcIn{from{opacity:0;transform:translateY(-50%) scale(.9)}to{opacity:1;transform:translateY(-50%) scale(1)}}
+.mc .pin,.mcr .pin{position:absolute;z-index:2}
+.pin{width:20px;height:20px;border-radius:50%;background:var(--ink);color:#fff;font:800 10.5px/20px var(--disp);text-align:center;box-shadow:0 0 0 2px #fff;pointer-events:none;transition:transform .2s ease}
+.mcx[data-on] .pin{opacity:.35}
+.mcx[data-on="1"] .pin.p1,.mcx[data-on="2"] .pin.p2,.mcx[data-on="3"] .pin.p3,.mcx[data-on="4"] .pin.p4,.mcx[data-on="5"] .pin.p5,.mcx[data-on="6"] .pin.p6,.mcx[data-on="7"] .pin.p7{opacity:1;transform:scale(1.15)}
+.pin.p2{left:-10px;top:18px}.pin.p3{right:-10px;top:19px}.pin.p4{left:50%;top:-10px;margin-left:-10px}.pin.p5{left:-10px;bottom:16px}.pin.p6{left:-10px;top:18px}.pin.p7{right:-10px;bottom:25px}
+.mcc{margin-top:22px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.mcc button{appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 12px/1 var(--sans);padding:8px 12px;border-radius:999px;cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.mcc button:hover{border-color:var(--ink)}
+.mcc button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mcs{list-style:none;margin:0;padding:0;display:grid;gap:0;align-self:center}
+.mcs li{display:grid;grid-template-columns:20px 1fr;column-gap:14px;align-items:baseline;padding:10px 12px;border-radius:var(--r-sm);transition:background .2s ease}
+.mcs li.on{background:#fff}
+.mcs li .pin{position:static;box-shadow:none;grid-row:span 2;align-self:start;margin-top:1px}
+.mcs h4{margin:0;font:700 14px/1.3 var(--disp);color:var(--ink)}
+.mcs p{margin:2px 0 0;font-size:13px;line-height:1.45;color:var(--mid)}
+@media(max-width:960px){.mcx{grid-template-columns:minmax(0,1fr);padding:32px 24px;gap:36px}}
+@media(max-width:480px){.mcx{padding:28px 14px}.mcs li{padding:10px 8px}}
+/* ---------- Ruta0 v2 additions ---------- */
+.imp .v.up{color:#1a8f4c}
+.ed .note{font-size:.85rem;color:var(--mid);margin-top:16px}
 </style>
 </head>
 <body id="top">
-
 <div class="progress" aria-hidden="true"><div class="pb" id="pb"></div></div>
-
 <header id="hd">
   <div class="wrap nav">
     <a class="logo" href="index.html"><img class="mark" src="ga-logo.png" alt="GA"><span class="lname">Guido Avogadro</span></a>
@@ -484,186 +771,165 @@ footer .fin b{color:var(--ink);font-weight:600}
     <a class="btn dark sm" href="index.html#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup">Get in touch</span></span></a>
   </div>
 </header>
-
-<main>
+<main class="ed">
 
   <!-- HERO -->
-  <section class="phero wrap">
+  <section class="wrap">
     <a class="btn ghost sm back" href="index.html#work"><span class="lw"><span class="l">&larr; All projects</span><span class="l dup">&larr; All projects</span></span></a>
-    <h1 class="rv">Modernizing a trusted road travel product</h1>
-    <p class="lede rv d1">Ruta0 has helped people plan road trips in Argentina since 1999, with route calculations, community-reported road conditions and accommodation information. I led the UX/UI redesign of its core web and mobile experience. The challenge was to make the product feel current without disrupting the familiar tasks its existing audience relied on.</p>
-    <div class="pfacts rv d2">
-      <div class="f"><div class="k">Client</div><div class="v">Ruta0</div></div>
-      <div class="f"><div class="k">Industry</div><div class="v">Travel &amp; Mobility</div></div>
-      <div class="f"><div class="k">Year</div><div class="v">2024</div></div>
-      <div class="f"><div class="k">Role</div><div class="v">Lead Product Designer</div></div>
+    <span class="lab rv" style="margin-top:0">Case study &middot; Travel &middot; Road trips</span>
+    <h1 class="rv">Ruta0: updating a road trip planner <span class="soft">people have trusted since 1999.</span></h1>
+    <div class="ehero">
+      <p class="intro rv d1">Ruta0 helps people in Argentina plan road trips: routes, road conditions shared by other travelers, and places to stay. I led the redesign of the web and mobile product. The hard part: <u>make it feel current without changing what regular users relied on</u>.</p>
+      <dl class="meta rv d2">
+        <div><dt>Role</dt><dd>Lead Product Designer</dd></div>
+        <div><dt>Company</dt><dd>Ruta0</dd></div>
+        <div><dt>Scope</dt><dd>Route search, destinations and mobile</dd></div>
+        <div><dt>Year</dt><dd>2024</dd></div>
+        <div><dt>Platforms</dt><dd>Web and mobile</dd></div>
+        <div><dt>Users</dt><dd>1M+ a month</dd></div>
+      </dl>
+    </div>
+    <div class="cover rv"><img src="rt-hero-opt.jpg" alt="Ruta0 redesign on a laptop and a phone, on a car dashboard"></div>
+  </section>
+
+  <!-- THE PROBLEM -->
+  <section class="esec wrap">
+    <span class="lab rv">The problem</span>
+    <h2 class="rv">Useful information, <span class="soft">in a product that looked its age.</span></h2>
+    <div class="body rv d1">
+      <p>Years of small additions had made the experience uneven. The information was still good, but the product looked older than the service. Search was the only way in, so people without a set destination had nowhere to start. And on phones, Ruta0 was <u>the desktop site, just smaller</u>.</p>
+    </div>
+    <div class="plain c3 rv">
+      <div><span class="k">Goal 01</span><h3>Look current, feel familiar</h3><p>A new look, with the structure regulars already know.</p></div>
+      <div><span class="k">Goal 02</span><h3>Add a way to explore</h3><p>For people who don&rsquo;t know where to go yet.</p></div>
+      <div><span class="k">Goal 03</span><h3>Build mobile for the road</h3><p>Road status, places to stay and directions first.</p></div>
     </div>
   </section>
 
-  <!-- HERO IMAGE -->
-  <section class="wrap rv">
-    <div class="pimg tall"><img src="rt-hero.png" alt="Ruta0 redesign: route search and destination pages on web and mobile"></div>
-  </section>
-
-  <!-- BIG STATEMENT -->
-  <section class="pstmt wrap">
-    <h2 class="rv">The product’s history was an asset, not something to erase. <span class="soft">My goal was to update the experience while preserving the familiar structure and reliable information that returning users expected.</span></h2>
-  </section>
-
-  <!-- DETAIL IMAGE -->
-  <section class="wrap rv">
-    <div class="two rv d2">
-      <div class="pimg"><img src="rt-detail-1.png" alt="Ruta0 route search interface"></div>
-      <div class="pimg"><img src="rt-detail-2.png" alt="Ruta0 destination and accommodation detail"></div>
+  <!-- RESEARCH -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">Research</span>
+    <h2 class="rv">What travelers <span class="soft">told us.</span></h2>
+    <div class="body rv d1">
+      <p>I talked with returning and new users and went through the analytics. Three things kept coming up.</p>
     </div>
-  </section>
-
-  <!-- EMPATHIZE -->
-  <section class="psec wrap" id="empathize">
-    <span class="kicker rv">1 &middot; Empathize</span>
-    <h2 class="rv">What travelers told us</h2>
-    <p class="desc rv d1">Research and analytics with returning and new users. The findings map to the three problems below.</p>
-    <div class="numgrid">
-      <div class="numcard rv"><p class="quote">&ldquo;I have used it for years. I do not want to relearn it.&rdquo;</p><div class="who">Returning user</div><div class="finding"><b>Finding</b> Familiarity was an asset.</div></div>
-      <div class="numcard rv d1"><p class="quote">&ldquo;I know I want to travel this weekend. I do not know where.&rdquo;</p><div class="who">Traveler choosing a destination</div><div class="finding"><b>Finding</b> Search was the only way in.</div></div>
-      <div class="numcard rv d2"><p class="quote">&ldquo;On the road I just need to know if the route is open and where to sleep.&rdquo;</p><div class="who">Traveler on a trip</div><div class="finding"><b>Finding</b> Mobile ignored common travel moments.</div></div>
+    <div class="quotes rv">
+      <div><span class="k">Finding 01</span><p class="q">&ldquo;I&rsquo;ve used it for years. I don&rsquo;t want to relearn it.&rdquo;</p><p>Familiarity was worth keeping.</p></div>
+      <div><span class="k">Finding 02</span><p class="q">&ldquo;I know I want to travel this weekend. I don&rsquo;t know where.&rdquo;</p><p>Search was the only way in.</p></div>
+      <div><span class="k">Finding 03</span><p class="q">&ldquo;On the road I just need to know if the route is open and where to sleep.&rdquo;</p><p>Mobile ignored the moments on the road.</p></div>
     </div>
-  </section>
-
-  <!-- DEFINE -->
-  <section class="psec wrap" id="define">
-    <span class="kicker rv">2 &middot; Define</span>
-    <h2 class="rv">Two travelers, one goal, one trip</h2>
-    <div class="two-eq" style="margin-top:clamp(24px,3.5vh,36px)">
-      <div class="numcard rv"><span class="kicker">Persona</span><h3>Returning planner</h3><p>Knows Ruta0 well. Plans routes and checks road conditions. Wants it to look current without changing how it works.</p></div>
-      <div class="numcard rv d1"><span class="kicker">Persona</span><h3>Weekend explorer</h3><p>Has no fixed destination. Browses regions and compares options before choosing a route.</p></div>
+    <div class="plain c2 rv">
+      <div><span class="k">Persona</span><h3>Returning planner</h3><p>Knows Ruta0 well. Plans routes and checks road conditions. Wants it to look current without changing how it works.</p></div>
+      <div><span class="k">Persona</span><h3>Weekend explorer</h3><p>Has no fixed destination. Browses regions and compares options before picking a route.</p></div>
     </div>
-    <div class="goal rv"><span class="kicker">Project goal</span><p>Make the product feel current without disrupting the familiar tasks returning users rely on.</p></div>
-    <h3 class="sub3 rv">Journey map</h3>
-    <p class="desc rv" style="margin-bottom:20px">Where effort peaked across a road trip.</p>
-    <div class="scrollx rv"><div class="journey">
-      <svg viewBox="0 0 760 170" role="img" aria-label="Emotion curve across five stages, lowest at exploring, choosing a stay and being on the road">
-        <line x1="0" y1="85" x2="760" y2="85" stroke="#b6b5af" stroke-dasharray="4 4"/>
-        <polyline points="76,50 228,134 380,118 532,142 684,70" fill="none" stroke="#121212" stroke-width="3" stroke-linejoin="round"/>
-        <g fill="#121212"><circle cx="76" cy="50" r="7"/><circle cx="228" cy="134" r="7"/><circle cx="380" cy="118" r="7"/><circle cx="532" cy="142" r="7"/><circle cx="684" cy="70" r="7"/></g>
-        <text x="4" y="14" font-size="11" fill="#6f6e68" font-family="Lato,sans-serif">Positive</text>
-        <text x="4" y="164" font-size="11" fill="#6f6e68" font-family="Lato,sans-serif">Frustrated</text>
-      </svg>
-      <div class="stg">
-        <div><h4>Plan a route</h4><p>Familiar and reliable.</p></div>
-        <div class="pain"><h4>Explore</h4><p>No path without a destination.</p></div>
-        <div class="pain"><h4>Find a stay</h4><p>Separate from the route.</p></div>
-        <div class="pain"><h4>On the road</h4><p>Desktop structure on a phone.</p></div>
-        <div><h4>Back to directions</h4><p>Route is one tap away.</p></div>
+  </div></section>
+
+  <!-- JOURNEY BAND -->
+  <section class="band">
+    <div class="wrap">
+      <span class="lab rv">The journey</span>
+      <h2 class="rv">Where a road trip got hard.</h2>
+      <div class="jr">
+        <div class="rv"><div class="ln"></div><span class="tag">Before the trip</span>
+          <div class="st"><h3>Plan a route</h3><p>Familiar and reliable.</p></div>
+          <div class="st"><h3>Explore</h3><p>No way to start without a destination.</p><span class="pain">No starting point</span></div>
+        </div>
+        <div class="rv d1 on"><div class="ln"></div><span class="tag">Choosing</span>
+          <div class="st"><h3>Find a stay</h3><p>Searched apart from the route.</p><span class="pain">Disconnected</span></div>
+        </div>
+        <div class="rv d2"><div class="ln"></div><span class="tag">During the trip</span>
+          <div class="st"><h3>On the road</h3><p>The desktop layout on a phone.</p><span class="pain">Hard to use</span></div>
+          <div class="st"><h3>Back to directions</h3><p>Gets the route again.</p></div>
+        </div>
       </div>
-    </div></div>
-  </section>
-
-  <!-- IDEATE -->
-  <section class="psec wrap" id="ideate">
-    <span class="kicker rv">3 &middot; Ideate</span>
-    <h2 class="rv">Add a way in without removing the old one</h2>
-    <p class="desc rv d1">Route search stays. Discovery joins it, and destination pages connect the rest.</p>
-    <div class="flbox rv d2">
-      <span class="kicker">Before</span>
-      <div class="fl"><span class="st">Open Ruta0</span><span class="ar">&rarr;</span><span class="st bad">Enter origin and destination</span><span class="ar">&rarr;</span><span class="st">View route</span><span class="ar">&rarr;</span><span class="st bad">Search stays separately</span></div>
-      <span class="kicker" style="margin-top:26px">After</span>
-      <div class="fl"><span class="st good">Search or browse</span><span class="ar">&rarr;</span><span class="st good">Destination page</span><span class="ar">&rarr;</span><span class="st">Route, stay and road status</span></div>
-    </div>
-    <h3 class="sub3 rv">App architecture</h3>
-    <div class="numgrid">
-      <div class="numcard rv"><h3>Search</h3><p>Origin, destination, route.</p></div>
-      <div class="numcard rv d1"><h3>Destinations</h3><p>Regions, destination pages, stays.</p></div>
-      <div class="numcard rv d2"><h3>Mobile</h3><p>Road status, stays, directions.</p></div>
     </div>
   </section>
 
-  <!-- PROBLEMS -->
-  <section class="psec wrap">
-    <h2 class="rv">What got in the way</h2>
-    <p class="desc rv d1">Years of incremental additions had created an uneven experience. Research and analytics pointed to three problems: an outdated visual system, limited discovery paths and a mobile experience that did not reflect how people travel.</p>
-    <div class="numgrid">
-      <div class="numcard rv"><div class="n">01</div><h3>Outdated visual language</h3><p>The interface had accumulated visual inconsistencies. The information remained useful, but the presentation made the product feel older than the service it provided.</p></div>
-      <div class="numcard rv d1"><div class="n">02</div><h3>Search was the only entry point</h3><p>Route search served people who already knew where they wanted to go, but gave less support to people still choosing a destination or region.</p></div>
-      <div class="numcard rv d2"><div class="n">03</div><h3>Mobile was a scaled-down afterthought</h3><p>The mobile experience largely carried over the desktop structure instead of prioritizing common travel moments, such as checking road conditions or finding accommodation during a trip.</p></div>
+  <!-- 01 -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">01 &middot; Look and feel</span>
+    <h2 class="rv">A new look, <span class="soft">the same structure.</span></h2>
+    <div class="dd">
+      <div class="gcd rv d1">
+        <span class="lb">Goal</span><p>Make Ruta0 feel current.</p>
+        <span class="lb">Problem</span><p>Regular users knew where everything was. A big change would make them relearn the product.</p>
+        <span class="lb">What I did</span><p>I updated type, color and hierarchy, but <u>kept the layout and the amount of information on each page</u>, so regulars still find things where they expect them.</p>
+      </div>
     </div>
-  </section>
+    <div class="panel flush rv"><img src="rt-detail-5-opt.jpg" alt="Ruta0 home page: grey wireframe next to the final design"></div>
+  </div></section>
 
-  <!-- SOLUTIONS -->
-  <section class="psec wrap">
-    <h2 class="rv">The decisions</h2>
-    <div class="numgrid">
-      <div class="numcard sol rv"><div class="n">01</div><h3>Modern design, familiar structure</h3><p>I updated typography, color and page hierarchy while preserving the information density familiar to returning users. The decision was to modernize the presentation without forcing people to relearn the product.</p><p class="ev"><b>Evidence</b> Returning users expected familiar structure and reliable information.</p><p class="ev"><b>Result</b> Information density preserved for returning users.</p></div>
-      <div class="numcard sol rv d1"><div class="n">02</div><h3>Discovery alongside search</h3><p>I gave destination and region browsing a clearer place alongside route search. This created a path for people who were exploring options rather than arriving with a fixed origin and destination.</p><p class="ev"><b>Evidence</b> Search served people who already knew where to go.</p><p class="ev"><b>Result</b> Destination page views +29%.</p></div>
-      <div class="numcard sol rv d2"><div class="n">03</div><h3>Mobile built for the road</h3><p>I reorganized mobile around the tasks people need during a trip: checking road status, finding accommodation and opening route information without searching through unrelated menus.</p><p class="ev"><b>Evidence</b> Mobile carried over the desktop structure.</p><p class="ev"><b>Result</b> Mobile session duration +43%.</p></div>
+  <!-- 02 -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">02 &middot; Discovery</span>
+    <h2 class="rv">A way in for people <span class="soft">who don&rsquo;t know where to go.</span></h2>
+    <div class="dd">
+      <div class="gcd rv d1">
+        <span class="lb">Goal</span><p>Help people pick a destination, not just a route.</p>
+        <span class="lb">Problem</span><p>Search only worked if you already had an origin and a destination.</p>
+        <span class="lb">What I did</span><p>Browsing by region and destination now sits <u>next to route search</u>, which stays where it was. Destination pages bring together routes, places to stay and road conditions.</p>
+      </div>
     </div>
-  </section>
-
-  <!-- DESIGN: WIREFRAMES -->
-  <section class="psec wrap" id="design">
-    <span class="kicker rv">4 &middot; Design</span>
-    <h2 class="rv">Low fidelity first</h2>
-    <p class="desc rv d1">Wireframes for the three moments that changed most.</p>
-    <div class="wfgrid rv d2">
-      <div class="wf"><div class="tt">Search and discovery</div><div class="bar w80"></div><div class="kp"><i></i><i></i><i></i><i></i></div><div class="row"><span class="bar w60"></span></div></div>
-      <div class="wf"><div class="tt">Destination page</div><div class="kp" style="grid-template-columns:1fr"><i style="height:56px"></i></div><div class="row"><span class="pill on">Route</span><span class="bar"></span></div><div class="row"><span class="pill">Stay</span><span class="bar"></span></div><div class="row"><span class="pill">Road status</span><span class="bar"></span></div></div>
-      <div class="wf"><div class="tt">Mobile on the road</div><div class="row"><span class="pill on">Route open</span><span class="bar"></span></div><div class="bar w80" style="margin-top:8px"></div><div class="bar w60"></div><span class="b">Find a stay</span><span class="b alt">Directions</span></div>
+    <div class="panel rv">
+      <div class="fl2">
+        <div class="frow"><span class="k">Before</span>
+          <div class="st"><span class="p"><i>1</i>Open Ruta0</span></div><span class="a">&rarr;</span>
+          <div class="st warn"><span class="p"><i>2</i>Enter origin and destination</span><em>The only way in</em></div><span class="a">&rarr;</span>
+          <div class="st"><span class="p"><i>3</i>View route</span></div><span class="a">&rarr;</span>
+          <div class="st warn"><span class="p"><i>4</i>Search stays</span><em>Somewhere else</em></div>
+        </div>
+        <div class="frow"><span class="k">After</span>
+          <div class="st hl"><span class="p"><i>1</i>Search or browse</span><em>New way in</em></div><span class="a">&rarr;</span>
+          <div class="st"><span class="p"><i>2</i>Destination page</span></div><span class="a">&rarr;</span>
+          <div class="st mv"><span class="p"><i>3</i>Route, stays and road status</span><em>All in one place</em></div>
+        </div>
+      </div>
+      <div class="duo" style="margin-top:clamp(28px,4vw,44px)"><img src="rt-home-opt.jpg" alt="Ruta0 mobile home with route search and recent searches"><img src="rt-detail-4-opt.jpg" alt="Ruta0 destination page for Bariloche with the weather forecast"></div>
     </div>
-  </section>
+    <div class="tline rv"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i class="o"></i></span><span>In usability tests, <b>5 of 6</b> participants found a destination without a set route. Before the redesign, 2 of 6 did.</span></div>
+  </div></section>
 
-  <!-- WEB -->
-  <section class="psec wrap">
-    <h2 class="rv">Web experience</h2>
-    <p class="desc rv d1">The web experience brings route search, destination discovery and community road information into a more coherent structure. Destination pages connect accommodation, route options and road conditions so users can move from planning to useful details with less navigation.</p>
-    <div class="pimg tall"><img src="rt-detail-5.png" alt="Ruta0 web redesign: destination page with route options and accommodation"></div>
-  </section>
-
-  <!-- MOBILE -->
-  <section class="psec wrap">
-    <h2 class="rv">Mobile experience</h2>
-    <p class="desc rv d1">The mobile experience prioritizes the tasks most likely to happen on the road: checking a route, finding somewhere to stay and returning to directions. The hierarchy puts these actions closer to the surface instead of treating mobile as a smaller desktop layout.</p>
-    <div class="two rv d2">
-      <div class="pimg"><img src="rt-detail-6.png" alt="Ruta0 mobile route and map view"></div>
-      <div class="pimg"><img src="rt-detail-7.png" alt="Ruta0 mobile accommodation search"></div>
+  <!-- 03 -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">03 &middot; Mobile</span>
+    <h2 class="rv">Mobile, <span class="soft">built for the road.</span></h2>
+    <div class="dd">
+      <div class="gcd rv d1">
+        <span class="lb">Goal</span><p>Put trip tasks first on the phone.</p>
+        <span class="lb">Problem</span><p>The mobile site copied the desktop, so checking a road or finding a hotel meant digging through menus.</p>
+        <span class="lb">What I did</span><p>I reorganized mobile around <u>checking the route, finding a place to stay and getting back to directions</u>, each one close to the surface.</p>
+      </div>
     </div>
-  </section>
-
-  <!-- TEST -->
-  <section class="psec wrap" id="test">
-    <span class="kicker rv">5 &middot; Test</span>
-    <h2 class="rv">Usability testing</h2>
-    <p class="desc rv d1">Task completion compared with the previous interface.</p>
-    <div class="tbl rv d2"><table>
-      <thead><tr><th>Task</th><th>Previous</th><th>Redesign</th></tr></thead>
-      <tbody>
-        <tr><td>Find a destination without a fixed route</td><td>2 of 6</td><td>5 of 6</td></tr>
-        <tr><td>Check road status on mobile</td><td>3 of 6</td><td>6 of 6</td></tr>
-        <tr><td>Find a place to stay</td><td>3 of 6</td><td>5 of 6</td></tr>
-      </tbody></table></div>
-  </section>
-
-  <!-- IMPLEMENT -->
-  <section class="psec wrap" id="implement">
-    <span class="kicker rv">6 &middot; Implement</span>
-    <h2 class="rv">From wireframe to release</h2>
-    <div class="numgrid" style="margin-top:clamp(24px,3.5vh,36px)">
-      <div class="numcard rv"><h3>Handoff</h3><p>Components and states documented in Figma.</p></div>
-      <div class="numcard rv d1"><h3>Release</h3><p>Web and mobile, with the familiar structure kept in place.</p></div>
-      <div class="numcard rv d2"><h3>Measurement</h3><p>Mobile session duration and destination page views against pre-redesign baselines over 60 days.</p></div>
+    <div class="panel rv">
+      <div class="duo"><img src="rt-detail-6-opt.jpg" alt="Ruta0 mobile route options from Buenos Aires to Misiones"><img src="rt-detail-7-opt.jpg" alt="Ruta0 mobile route map and trip summary"></div>
+      <div class="plab"><i>+</i>Places to stay</div>
+      <div class="duo"><img src="rt-detail-3-opt.jpg" alt="Ruta0 mobile list of places to stay in C&oacute;rdoba"><img src="rt-detail-2-opt.jpg" alt="Ruta0 mobile hotel card with rating, price and contact options"></div>
     </div>
+    <div class="tline rv"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></span><span>In usability tests, <b>6 of 6</b> participants checked road status on their phone (before: 3 of 6), and <b>5 of 6</b> found a place to stay (before: 3 of 6).</span></div>
+  </div></section>
+
+  <!-- RESULTS -->
+  <section class="esec wrap">
+    <span class="lab rv">Results</span>
+    <h2 class="rv">What changed.</h2>
+    <div class="imp">
+      <div class="rv"><div class="v up">+43%</div><p>time spent on mobile per visit.</p></div>
+      <div class="rv d1"><div class="v up">+29%</div><p>destination page views.</p></div>
+      <div class="rv d2"><div class="v">1M+</div><p>people use Ruta0 every month.</p></div>
+    </div>
+    <p class="note rv">Measured over 60 days after launch, compared with before the redesign.</p>
   </section>
 
-  <!-- IMPACT -->
-  <section class="psec wrap">
-    <h2 class="rv">What changed</h2>
-    <p class="desc rv d1">The redesign aimed to modernize a long-established platform without disrupting familiar behaviors. The metrics below report changes in mobile session duration and destination page views after launch.</p>
-    <div class="metrics">
-      <div class="metric rv"><span class="mv">+43%</span><div class="ml">Mobile session duration post-redesign</div></div>
-      <div class="metric rv d1"><span class="mv">+29%</span><div class="ml">Destination page views (discovery flow)</div></div>
-      <div class="metric rv d2"><span class="mv">1M+</span><div class="ml">Monthly active users on the platform</div></div>
+  <!-- LEARNINGS -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">Learnings</span>
+    <h2 class="rv">What I learned.</h2>
+    <div class="learn rv">
+      <div><span class="n">01</span><h3>History can be an asset.</h3><p>People trusted Ruta0 because it felt familiar. Keeping the structure made the new look easier to accept.</p></div>
+      <div><span class="n">02</span><h3>Grow without risking what already works.</h3><p>Discovery opened the product to people without a destination yet, and destination page views grew 29%. Route search, what regular users came for, stayed untouched.</p></div>
+      <div><span class="n">03</span><h3>Design mobile for where people are.</h3><p>On a trip, people need a few things fast. Putting those first did more than shrinking the desktop.</p></div>
     </div>
-    <p class="mnote">Session and page view metrics reflect changes measured against pre-redesign baselines over a 60-day post-launch window.</p>
-  </section>
+  </div></section>
 
   <!-- THANKS + NEXT -->
   <section class="thanks wrap">
@@ -671,13 +937,12 @@ footer .fin b{color:var(--ink);font-weight:600}
     <h2 class="rv d1">Thank you for viewing!</h2>
     <a class="pcard wide rv d2" href="project-1.html">
       <div class="media">
-        <div class="inner"><img src="cu-home.png" alt="Ruta0 route planning interface"></div>
+        <div class="inner"><img src="cu-home-opt.jpg" alt="CookUnity weekly meal menu interface"></div>
         <span class="arrow">&rarr;</span>
       </div>
-      <div class="cap"><span class="t">CookUnity</span><span class="m">Foodtech Subscription &middot; 2021</span></div>
+      <div class="cap"><span class="t">CookUnity</span><span class="m">Subscription &middot; 2019&ndash;2021</span></div>
     </a>
   </section>
-
 </main>
 
 <footer>
@@ -686,7 +951,6 @@ footer .fin b{color:var(--ink);font-weight:600}
     <span>Designed &amp; coded by me in Buenos Aires</span>
   </div>
 </footer>
-
 <script>
 var hd=document.getElementById('hd'),pb=document.getElementById('pb');
 addEventListener('scroll',function(){

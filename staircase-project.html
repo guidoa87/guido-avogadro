@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Staircase — Designing clearer workflows for complex mortgage operations · Guido Avogadro</title>
-<meta name="description" content="Product design for Staircase’s mortgage operations platform, focused on complex workflows, pipeline visibility, documentation and integrations.">
+<title>Staircase — Mortgage operations teams can read at a glance · Guido Avogadro</title>
+<meta name="description" content="Product design for Staircase’s mortgage operations platform: pipeline visibility, status, integrations and mobile.">
+<meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <script>if(!sessionStorage.getItem('auth'))window.location.href='index.html#work';</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -328,8 +329,6 @@ footer .fin b{color:var(--ink);font-weight:600}
 
 .pimg{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
 .pimg img{width:100%;height:100%;object-fit:cover;display:block}
-.pimg.artifact{background:#fff}
-.pimg.artifact img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;display:block}
 .pimg.tall img{aspect-ratio:16/10}
 .pimg .ph{aspect-ratio:16/9}
 .pimg.tall .ph{aspect-ratio:16/10}
@@ -370,13 +369,6 @@ footer .fin b{color:var(--ink);font-weight:600}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .rv.in{opacity:1;transform:none}
 .rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
-
-
-.mnote{max-width:78ch;line-height:1.6}
-.psec .ph{min-height:280px;padding:28px;text-align:center}
-.two .pimg .ph{min-height:260px}
-.psec .ph .pl{font-size:clamp(1rem,2vw,1.35rem);text-align:center}
-@media(max-width:560px){.psec .ph{min-height:210px;padding:20px}.two .pimg .ph{min-height:210px}}
 
 /* ===== responsive ===== */
 @media(max-width:960px){
@@ -426,6 +418,346 @@ footer .fin b{color:var(--ink);font-weight:600}
   .contact h2{font-size:clamp(2rem,9vw,2.8rem)}
 }
 
+/* ===== research blocks ===== */
+.kicker{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;display:block}
+.quote{font-family:var(--disp);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.015em;margin-bottom:10px}
+.who{font-size:13px;color:var(--mid)}
+.finding{margin-top:18px;padding-top:16px;border-top:1px solid var(--line-soft);font-family:var(--disp);font-weight:600;font-size:.98rem;line-height:1.4;color:var(--ink)}
+.finding b,.lbl{display:block;font-family:var(--disp);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:6px}
+.two-eq{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px)}
+.goal{background:var(--ink);color:var(--bg);border-radius:var(--r);padding:clamp(24px,3.4vw,40px);margin-top:clamp(14px,2vw,22px)}
+.goal .kicker{color:rgba(255,255,255,.5)}
+.goal p{font-family:var(--disp);font-weight:600;font-size:clamp(1.2rem,2.4vw,1.7rem);line-height:1.3;letter-spacing:-.02em;max-width:34ch}
+.sub3{font-size:1.25rem;margin:clamp(36px,5vh,56px) 0 8px}
+.scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.journey{min-width:760px}
+.journey svg{width:100%;height:auto;display:block;margin-bottom:8px}
+.stg{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.stg div{border:1px solid var(--line-soft);border-radius:var(--r-sm);padding:14px;background:var(--card)}
+.stg .pain{border-color:var(--ink);background:var(--ph)}
+.stg h4{font-size:.95rem;margin-bottom:4px}
+.stg p{font-size:13px;color:var(--mid);line-height:1.45}
+.flbox{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,34px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.flbox .kicker+.fl{margin-top:0}
+.flbox .fl+.kicker{margin-top:26px}
+.fl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fl .st{border:1px solid var(--line);border-radius:100px;padding:8px 16px;font-family:var(--disp);font-weight:600;font-size:14px;background:var(--card)}
+.fl .st.bad{border-color:var(--faint);background:var(--ph);color:var(--mid)}
+.fl .st.good{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fl .ar{color:var(--faint)}
+.wfgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px)}
+.wf{border-radius:14px;padding:18px;background:#efefef;min-width:0}
+.wf .tt{font-family:var(--disp);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:12px}
+.wf .bar{height:8px;border-radius:4px;background:#d9d9d9;margin-bottom:8px}
+.wf .w80{width:80%}.wf .w60{width:60%}.wf .w40{width:40%}
+.wf .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.wf .c{font-family:var(--disp);font-size:11px;font-weight:600;padding:3px 10px;border:1px solid #cfcfcf;border-radius:100px;color:var(--mid)}
+.wf .c.on{background:#3a3a3a;color:#fff;border-color:#3a3a3a}
+.wf .mc{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.wf .mi{background:#f7f7f7;border-radius:8px;padding:6px}
+.wf .mi i{display:block;height:48px;border-radius:5px;margin-bottom:6px;background-color:#fff;background-image:linear-gradient(to top right,transparent calc(50% - .6px),#d6d6d6 calc(50% - .6px),#d6d6d6 calc(50% + .6px),transparent calc(50% + .6px)),linear-gradient(to top left,transparent calc(50% - .6px),#d6d6d6 calc(50% - .6px),#d6d6d6 calc(50% + .6px),transparent calc(50% + .6px))}
+.wf .b{display:block;text-align:center;font-family:var(--disp);font-size:12px;font-weight:700;padding:9px;border-radius:100px;background:#3a3a3a;color:#fff;margin-top:10px}
+.wf .b.alt{background:none;color:#3a3a3a;border:1px solid #cfcfcf}
+.wfhi{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;background:#f9f9f9;border-radius:var(--r);padding:clamp(10px,2vw,24px) clamp(22px,4vw,52px) clamp(10px,2vw,24px) clamp(10px,2vw,24px);margin-top:clamp(14px,2vw,22px)}
+.wfhi img{width:100%;display:block;aspect-ratio:1/1}
+.wfhi h3{font-family:var(--disp);font-size:clamp(1.3rem,2vw,1.6rem);font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:6px 0 12px}
+.wfhi p{color:var(--mid);line-height:1.6}
+.wfhi ul{list-style:none;margin-top:22px;border-top:1px solid var(--line-soft)}
+.wfhi li{padding:14px 0;border-bottom:1px solid var(--line-soft);font-family:var(--disp);font-weight:600;font-size:.95rem;line-height:1.4}
+.wfhi li .lbl{margin-bottom:4px}
+@media(max-width:760px){.wfhi{grid-template-columns:1fr;padding:10px 10px 26px}.wfhi>div:last-child{padding:0 14px}}
+.tbl{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);box-shadow:var(--sh);padding:8px;overflow-x:auto}
+.tbl table{width:100%;border-collapse:collapse;min-width:560px;font-size:.95rem}
+.tbl th,.tbl td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line-soft);font-variant-numeric:tabular-nums}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{font-family:var(--disp);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);font-weight:600}
+.numcard .ev{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.18);font-size:.88rem}
+.numcard.sol .ev{color:rgba(255,255,255,.75)}
+.numcard .ev b{font-family:var(--disp);color:#fff}
+@media(max-width:760px){.two-eq,.wfgrid{grid-template-columns:1fr}}
+/* ===== people: personas + test participants ===== */
+.ava{width:52px;height:52px;border-radius:50%;background:var(--ph);color:var(--ink);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.ava svg{width:26px;height:26px}
+.pcardp{display:flex;gap:18px;align-items:flex-start}
+.pcardp .ava{flex:none;margin:0}
+.ppl{display:flex;gap:6px;margin:16px 0 10px}
+.ppl i{width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center}
+.ppl i svg{width:16px;height:16px}
+.ppl i.miss{background:#fff;color:var(--faint);border:1.5px dashed var(--faint)}
+.trow{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-top:14px}
+.trow .ppl{margin:0;gap:3px}
+.trow .ppl i{width:24px;height:24px}
+.trow .ppl i svg{width:13px;height:13px}
+.tres{font-family:var(--disp);font-size:13px;color:var(--mid);white-space:nowrap}
+.tres b{color:var(--ink);font-size:1.05rem;margin-right:2px}
+.tfrom{padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--line-soft)}
+.tfrom .kicker{font-size:10.5px;letter-spacing:.1em;margin-bottom:8px}
+.tfrom p{font-family:var(--disp);font-weight:600;font-size:.98rem;line-height:1.35;color:var(--mid)}
+.tcard{display:flex;flex-direction:column;min-width:0}
+@media(min-width:761px){.tcard .tfrom p{min-height:calc(1.35em*3)}}
+.tcard h3{font-size:1.1rem;letter-spacing:-.015em}
+.who{display:flex;align-items:center;gap:8px}
+.who .mini{width:24px;height:24px;border-radius:50%;background:var(--ph);color:var(--ink);display:flex;align-items:center;justify-content:center;flex:none}
+.who .mini svg{width:13px;height:13px}
+.tlegend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mid);margin-bottom:18px}
+.tlegend span{display:flex;align-items:center;gap:8px}
+.tlegend .ppl{margin:0}
+.tlegend .ppl i{width:22px;height:22px}
+.tlegend .ppl i svg{width:12px;height:12px}
+
+</style>
+<style>
+/* ===== Case study v2: site system + editorial structure ===== */
+:root{--ph:#f5f5f5;--tint:#f5f5f5}
+.ed{padding-top:clamp(110px,15vh,160px)}
+.ed .back{display:inline-flex;margin-bottom:clamp(26px,4vh,40px)}
+.ed .lab{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;display:block}
+.ed .soft{color:var(--mid)}
+.ed u{text-decoration:none;color:var(--ink)}
+.ed h1{font-size:clamp(2.25rem,4.5vw,3.75rem);letter-spacing:-.03em;line-height:1.08;max-width:18ch;margin-bottom:clamp(28px,4vw,44px)}
+.ed h2{font-size:clamp(1.6rem,3.2vw,2.4rem);letter-spacing:-.025em;line-height:1.15;max-width:24ch;margin-bottom:16px}
+.ed h3{font-size:1.1rem;letter-spacing:-.015em;line-height:1.3;margin-bottom:8px}
+.ed p{color:var(--mid);line-height:1.65}
+.ed .body{max-width:60ch;font-size:1.05rem}
+.ed .body p+p{margin-top:14px}
+.ed .body b{color:var(--ink)}
+.esec{padding-top:clamp(48px,7vh,88px);padding-bottom:clamp(48px,7vh,88px)}
+.esec.rule>.inner{padding-top:clamp(48px,7vh,88px)}
+.esec.rule{padding-top:0}
+.band{background:var(--tint);padding:clamp(56px,9vh,100px) 0;margin:clamp(24px,4vh,48px) 0}
+.card{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,32px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+/* hero */
+.ehero{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.ehero .intro{color:var(--mid);font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:1.55}
+.meta{border-top:1px solid var(--line)}
+.meta div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.meta dt{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--mid);font-weight:600;padding-top:3px}
+.meta dd{font-family:var(--disp);font-weight:600;font-size:.98rem;letter-spacing:-.01em;line-height:1.4}
+.cover{margin-top:clamp(40px,6vw,72px);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.cover img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+/* lists */
+.cols{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(14px,2vw,22px);margin-top:clamp(28px,4vw,40px)}
+.cols .lt{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:18px}
+.cols .it{margin-bottom:18px}
+.cols .it:last-child{margin-bottom:0}
+.cols .it h4{font-family:var(--disp);font-weight:700;font-size:1rem;margin-bottom:3px}
+.cols .it p{font-size:.93rem;line-height:1.55}
+.cols .g2{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}
+.cols .g2 .it{margin:0}
+.note{font-size:.88rem;margin-top:18px}
+/* card rows */
+.crow{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(14px,2vw,22px)}
+.crow:first-of-type{margin-top:clamp(24px,3.5vw,36px)}
+.crow.c3{grid-template-columns:repeat(3,1fr)}
+.crow.c2{grid-template-columns:repeat(2,1fr)}
+.crow>div{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,30px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.crow .k{display:block;font-family:var(--disp);font-size:13px;font-weight:700;color:var(--faint);margin-bottom:clamp(16px,3vh,28px)}
+.crow p{font-size:.93rem;line-height:1.6}
+.crow .q{font-family:var(--disp);font-weight:600;color:var(--ink);font-size:1rem;line-height:1.4;margin-bottom:12px}
+.crow .stat{display:inline-block;font-family:var(--disp);font-weight:600;font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.025em;color:var(--ink);line-height:1;border-bottom:2px dashed var(--faint);padding-bottom:4px;margin-bottom:14px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(44px,6vw,72px)}
+.quotes .k,.plain .k{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:12px}
+.quotes .q{font-family:var(--disp);font-weight:600;color:var(--ink);font-size:clamp(1.15rem,1.8vw,1.4rem);line-height:1.3;letter-spacing:-.015em;margin-bottom:12px}
+.quotes p{font-size:.95rem}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(32px,6vw,96px);margin-top:clamp(44px,6vw,72px)}
+.stats>div{max-width:32ch}
+.stats .stat{display:inline-block;font-family:var(--disp);font-weight:600;font-size:clamp(2.6rem,5vw,3.8rem);letter-spacing:-.04em;line-height:1;color:var(--ink);border-bottom:2px dashed var(--faint);padding-bottom:6px;margin-bottom:14px}
+.stats p{font-size:.95rem}
+.plain{display:grid;gap:clamp(24px,4vw,56px);margin-top:clamp(36px,5vw,56px)}
+.plain.c2{grid-template-columns:1fr 1fr}
+.plain.c3{grid-template-columns:repeat(3,1fr)}
+.plain p{font-size:.95rem}
+@media(max-width:640px){.quotes,.plain.c2,.plain.c3{grid-template-columns:1fr}}
+.personas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px);margin-top:clamp(28px,4vw,44px)}
+.persona{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(24px,3vw,36px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22);display:flex;flex-direction:column;gap:20px}
+.persona .phead{display:flex;align-items:center;gap:16px}
+.pav{width:64px;height:64px;border-radius:50%;background:var(--ph);object-fit:cover;flex:none}
+.pav svg{width:30px;height:30px}
+.persona .pk{display:block;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:6px}
+.persona h3{font-size:1.4rem;margin:0;letter-spacing:-.02em}
+.persona .role{font-size:.93rem;margin-top:2px}
+.persona .ctx{font-size:.95rem}
+.persona blockquote{font-family:var(--disp);font-weight:600;font-size:1.15rem;line-height:1.35;letter-spacing:-.015em;color:var(--ink);padding-left:16px;border-left:3px solid var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.facts span{background:var(--ph);border-radius:var(--r-sm);padding:12px 14px;font-size:12.5px;color:var(--mid);line-height:1.35}
+.facts b{display:block;font-family:var(--disp);font-size:1.05rem;color:var(--ink);letter-spacing:-.01em;margin-bottom:2px}
+.gf{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.gf ul{list-style:none}
+.gf li{position:relative;padding-left:18px;font-size:.93rem;color:var(--ink);line-height:1.45;margin-bottom:7px}
+.gf li:before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.gf .neg li:before{background:none;border:1.5px solid var(--faint)}
+.traits{display:grid;gap:10px;margin-top:auto}
+.tr{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:12px;font-size:12.5px;color:var(--mid)}
+.tr .bar{height:6px;border-radius:3px;background:var(--ph);overflow:hidden}
+.tr .bar i{display:block;height:100%;background:var(--ink);border-radius:3px}
+@media(max-width:860px){.personas{grid-template-columns:1fr}}
+@media(max-width:480px){.gf{grid-template-columns:1fr}.tr{grid-template-columns:120px 1fr}.facts{grid-template-columns:1fr 1fr 1fr}}
+/* journey */
+.jr{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(28px,4vw,44px)}
+.jr .ln{position:relative;height:14px;margin-bottom:18px}
+.jr .ln:before{content:"";position:absolute;left:0;right:0;top:6px;height:2px;background:var(--ink)}
+.jr .ln:after{content:"";position:absolute;left:0;top:1px;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.jr .tag{display:inline-block;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--card);border-radius:100px;padding:6px 12px;margin-bottom:18px}
+.jr h3{font-size:1.2rem;margin-bottom:4px}
+.jr .st{margin-bottom:20px}
+.jr p{font-size:.93rem}
+.pain{display:inline-block;font-family:var(--disp);font-size:11px;font-weight:700;color:#fff;background:var(--ink);border-radius:100px;padding:3px 10px;margin-top:8px}
+/* process */
+.proc{margin-top:clamp(24px,3.5vw,36px);border-top:1px solid var(--line)}
+.proc>div{display:grid;grid-template-columns:44px 1fr 1fr;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.proc .n{font-family:var(--disp);font-size:13px;font-weight:700;color:var(--faint)}
+.proc h3{font-size:1.2rem;margin:0}
+.proc p{font-size:.95rem}
+/* deep dive */
+.dd{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(28px,5vw,80px);margin-top:8px}
+.gcd .lb{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin:22px 0 5px}
+.gcd .lb:first-child{margin-top:0}
+.gcd p{color:var(--ink);font-size:1.02rem;line-height:1.55}
+.prin .lt{font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);padding-bottom:12px;border-bottom:1px solid var(--line)}
+.prin li{list-style:none;padding:11px 0;border-bottom:1px solid var(--line);font-family:var(--disp);font-weight:600;font-size:.95rem}
+.panel{margin-top:clamp(28px,4vw,44px);background:var(--tint);border-radius:var(--r);padding:clamp(18px,3.5vw,44px);overflow:hidden}
+.panel img{display:block;width:100%;border-radius:var(--r-sm)}
+.panel.flush{padding:0;background:none;box-shadow:var(--sh)}
+.panel.flush img{border-radius:0}
+.panel .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,24px)}
+.fcap{text-align:center;font-size:.88rem;color:var(--mid);max-width:60ch;margin:14px auto 0}
+.phd{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;aspect-ratio:16/8;border:2px dashed var(--faint);border-radius:var(--r-sm);color:var(--mid);font-family:var(--disp);font-size:13px;font-weight:600;padding:20px;background:var(--card)}
+.phd small{display:block;font-weight:500;font-family:var(--sans);margin-top:6px;color:var(--faint)}
+.fl2{display:grid;gap:18px}
+.frow{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.frow .k{width:62px;padding-top:11px;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+.frow .st{display:flex;flex-direction:column;gap:6px}
+.frow .p{display:inline-flex;align-items:center;gap:8px;font-family:var(--disp);font-size:13.5px;font-weight:600;padding:7px 14px 7px 7px;border-radius:100px;background:var(--card);border:1px solid var(--line-soft)}
+.frow .p i,.plab i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ph);font-style:normal;font-size:11px;font-weight:700}
+.frow .st.hl .p{background:var(--ink);color:#fff;border-color:var(--ink)}
+.frow .st.hl .p i{background:rgba(255,255,255,.18);color:#fff}
+.frow .st.warn .p{border:1.5px dashed var(--faint);background:none;color:var(--mid)}
+.frow .st.mv .p{border-color:var(--ink)}
+.frow em{font-style:normal;font-size:12px;color:var(--mid);padding-left:8px}
+.frow .a{color:var(--faint);padding-top:9px}
+.plab{display:flex;align-items:center;gap:8px;font-family:var(--disp);font-size:13px;font-weight:700;margin:clamp(28px,4vw,44px) 0 14px}
+.plab i{background:var(--ink);color:#fff}
+.flow{display:grid;gap:14px}
+.flow .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.flow .k{width:62px;font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+.flow .s{font-family:var(--disp);font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:100px;background:var(--card);border:1px solid var(--line-soft)}
+.flow .s.x{color:var(--mid);text-decoration:line-through;text-decoration-color:var(--faint)}
+.flow .s.y{background:var(--ink);color:#fff;border-color:var(--ink)}
+.flow .a{color:var(--faint)}
+.tline{display:flex;align-items:center;gap:14px;margin-top:clamp(14px,2vw,22px);padding:16px 22px;border:1px solid var(--line-soft);border-radius:var(--r);background:var(--card);box-shadow:0 14px 38px -26px rgba(18,18,18,.22);font-size:.93rem;color:var(--mid);flex-wrap:wrap}
+.tline b{font-family:var(--disp);color:var(--ink);font-size:1.05rem}
+.dots{display:flex;gap:4px}
+.dots i{width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.dots i.o{background:none;border:1.5px dashed var(--faint)}
+/* principles band */
+.prl{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(28px,4vw,44px)}
+.prl>div{background:var(--card);border-radius:var(--r);padding:clamp(20px,2.4vw,26px)}
+.prl .n{display:block;font-family:var(--disp);font-size:13px;color:var(--faint);font-weight:700;margin-bottom:clamp(16px,3vh,28px)}
+.prl p{font-size:.9rem}
+/* impact */
+.imp{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(24px,3.5vw,36px)}
+.imp>div{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r);padding:clamp(22px,3vw,32px);box-shadow:0 14px 38px -26px rgba(18,18,18,.22)}
+.imp .v{display:inline-block;font-family:var(--disp);font-weight:600;font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.025em;line-height:1.1;color:var(--ink);border-bottom:2px dashed var(--faint);padding-bottom:4px;margin-bottom:14px}
+.imp p{font-size:.88rem}
+.after{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:clamp(36px,5vw,56px)}
+.after>div{padding:0}
+.after .k{display:block;font-family:var(--disp);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:10px}
+.after h3{color:var(--ink)}
+.after p{font-size:.95rem}
+/* learnings */
+.learn{margin-top:clamp(24px,3.5vw,36px);border-top:1px solid var(--line)}
+.learn>div{display:grid;grid-template-columns:44px 1fr 1.3fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.learn .n{font-family:var(--disp);font-size:13px;font-weight:700;color:var(--faint)}
+.learn h3{font-size:1.1rem;margin:0}
+.learn p{font-size:.95rem}
+.ed .thanks h2{max-width:none;font-size:clamp(1.8rem,4.4vw,3.2rem);letter-spacing:-.028em;margin-bottom:34px}
+.ed .close{font-family:var(--disp);font-weight:700;font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:-.025em;line-height:1.18;max-width:26ch;margin-top:clamp(48px,7vw,80px);color:var(--ink)}
+@media(max-width:960px){
+  .ehero,.cols,.dd{grid-template-columns:1fr}
+  .crow,.crow.c3{grid-template-columns:1fr 1fr}
+  .prl{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .crow,.crow.c3,.crow.c2,.jr,.imp,.after,.cols .g2,.panel .duo,.prl{grid-template-columns:1fr}
+  .proc>div,.learn>div{grid-template-columns:32px 1fr}
+  .proc>div p,.learn>div p{grid-column:2}
+  .meta div{grid-template-columns:96px 1fr}
+}
+/* ---------- Meal card anatomy ---------- */
+.mcx{background:var(--ph);border-radius:var(--r);padding:48px 44px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:start;margin-top:8px}
+.mcx-stage{display:flex;flex-direction:column;align-items:center;min-width:0}
+.mcr{width:var(--w,340px);max-width:100%;position:relative;height:30px;margin-bottom:10px}
+.mcr::before{content:"";position:absolute;left:0;right:0;top:20px;border-top:1px solid var(--faint)}
+.mcr::after{content:"";position:absolute;left:0;right:0;top:15px;height:10px;border-left:1px solid var(--faint);border-right:1px solid var(--faint)}
+.mcr span{position:absolute;left:50%;top:14px;transform:translateX(-50%);background:var(--ph);padding:0 8px;font:600 11.5px/1 var(--disp);color:var(--mid);white-space:nowrap}
+.mcr span em{font-style:normal;color:var(--mid);font-weight:500}
+.mcr .pin{left:-10px;top:10px}
+.mc{width:var(--w,340px);max-width:100%;background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(18,18,18,.06),0 12px 32px -12px rgba(18,18,18,.18);position:relative;text-align:left}
+.mc [data-p]{transition:outline-color .2s ease;outline:2px solid transparent;outline-offset:3px}
+.mcx[data-on="1"] .mc,.mcx[data-on="2"] .mc [data-p="2"],.mcx[data-on="3"] .mc [data-p="3"],.mcx[data-on="4"] .mc [data-p="4"],.mcx[data-on="5"] .mc [data-p="5"],.mcx[data-on="6"] .mc [data-p="6"],.mcx[data-on="7"] .mc [data-p="7"]{outline:2px solid var(--ink);outline-offset:3px}
+.mcx[data-on="1"] .mcr::before,.mcx[data-on="1"] .mcr::after{border-color:var(--ink)}
+.mc-ph{position:relative;aspect-ratio:1.32/1;border-radius:16px 16px 0 0;background:#f8f8f7}
+.mc-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:16px 16px 0 0}
+.mc-tag{position:absolute;left:14px;top:14px;background:#3d3d3d;color:#fff;font:800 10.5px/1 var(--disp);letter-spacing:.04em;text-transform:uppercase;padding:6px 8px;border-radius:6px;display:inline-flex;gap:4px;align-items:center}
+.mc-tag.y{background:#ffd84d;color:var(--ink)}
+.mc-tag[hidden]{display:none}
+.mc-fav{position:absolute;right:12px;top:12px;width:34px;height:34px;border:0;border-radius:50%;background:transparent;display:grid;place-items:center;cursor:pointer;color:var(--ink);padding:0}
+.mc-fav svg{width:22px;height:22px;transition:transform .2s ease}
+.mc-fav:active svg{transform:scale(.85)}
+.mc-fav path{fill:transparent;transition:fill .2s ease}
+.mc-fav[aria-pressed="true"] path{fill:var(--ink)}
+.mc-chips{position:absolute;left:12px;bottom:12px;display:flex;gap:5px;align-items:center;border-radius:9px}
+.mc-chip{position:relative;height:28px;min-width:28px;padding:0 8px;background:#fff;border:1px solid var(--line);border-radius:8px;display:inline-flex;align-items:center;gap:4px;font:700 11.5px/1 var(--disp);color:var(--ink);white-space:nowrap;cursor:default}
+.mc-chip small{font-weight:500;color:var(--mid);font-size:11px}
+.mc-chip.ic{padding:0;width:28px;justify-content:center}
+.mc-chip.ic b{width:18px;height:18px;border:1.4px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:9px;font-weight:800}
+.mc-chip.al{background:#fff4e5;border-color:#f0c58a;color:#9a5b00}
+.mc-chip[hidden]{display:none}
+.mc-chip[data-tip]::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 9px);left:50%;transform:translate(-50%,4px);background:#3d3d3d;color:#fff;font:600 11px/1.25 var(--sans);padding:7px 10px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s ease,transform .15s ease;z-index:3}
+.mc-chip[data-tip]::before{content:"";position:absolute;bottom:calc(100% + 4px);left:50%;transform:translate(-50%,4px);border:5px solid transparent;border-top-color:#3d3d3d;border-bottom:0;opacity:0;transition:opacity .15s ease,transform .15s ease;z-index:3}
+.mc-chip[data-tip]:hover::after,.mc-chip[data-tip]:hover::before,.mc-chip[data-tip]:focus::after,.mc-chip[data-tip]:focus::before{opacity:1;transform:translate(-50%,0)}
+.mc-dots{position:absolute;right:16px;bottom:52px;display:flex;gap:4px}
+.mc-dots i{width:6px;height:6px;border-radius:50%;background:#d6d5d0}
+.mc-dots i:first-child{background:var(--ink)}
+.mc-bd{position:relative;padding:16px 18px 18px;border-top:1px solid var(--line-soft);border-radius:0 0 16px 16px}
+.mc-nm{font:800 17px/1.25 var(--disp);color:var(--ink);margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;border-radius:4px}
+.mc-ds{font:400 13px/1.4 var(--sans);color:var(--mid);margin:3px 0 0;white-space:nowrap;overflow:hidden}
+.mc-ft{display:flex;align-items:center;gap:9px;margin-top:14px}
+.mc-av{width:30px;height:30px;border-radius:50%;object-fit:cover;flex:none;background:var(--ph)}
+.mc-chef{font:600 12px/1.3 var(--sans);color:var(--ink);text-decoration:underline;text-underline-offset:2px;flex:1;min-width:0}
+.mc-buy{display:flex;align-items:center;gap:10px;border-radius:20px;flex:none}
+.mc-pr{font:800 14px/1 var(--disp);color:var(--ink);white-space:nowrap}
+.mc-buy{position:relative}
+.mc-buy.open .mc-pr{visibility:hidden}
+.mc-add{appearance:none;border:0;padding:0;cursor:pointer;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:400 22px/1 var(--sans);transition:background .2s ease}
+.mc-add.sel{background:#1fa463;font:800 14px/1 var(--disp)}
+.mc-step{position:absolute;right:0;top:50%;transform:translateY(-50%);height:34px;display:flex;align-items:center;background:#fff;border:1px solid #d6d5d0;border-radius:999px;padding:0 3px;box-shadow:0 4px 12px -4px rgba(18,18,18,.15);animation:mcIn .18s ease}
+.mc-step[hidden]{display:none}
+.mc-step button{appearance:none;border:0;background:transparent;width:28px;height:28px;border-radius:50%;cursor:pointer;font:500 18px/1 var(--sans);color:var(--ink);display:grid;place-items:center}
+.mc-step button:hover{background:var(--ph)}
+.mc-step b{min-width:22px;text-align:center;font:800 14px/1 var(--disp);color:var(--ink)}
+@keyframes mcIn{from{opacity:0;transform:translateY(-50%) scale(.9)}to{opacity:1;transform:translateY(-50%) scale(1)}}
+.mc .pin,.mcr .pin{position:absolute;z-index:2}
+.pin{width:20px;height:20px;border-radius:50%;background:var(--ink);color:#fff;font:800 10.5px/20px var(--disp);text-align:center;box-shadow:0 0 0 2px #fff;pointer-events:none;transition:transform .2s ease}
+.mcx[data-on] .pin{opacity:.35}
+.mcx[data-on="1"] .pin.p1,.mcx[data-on="2"] .pin.p2,.mcx[data-on="3"] .pin.p3,.mcx[data-on="4"] .pin.p4,.mcx[data-on="5"] .pin.p5,.mcx[data-on="6"] .pin.p6,.mcx[data-on="7"] .pin.p7{opacity:1;transform:scale(1.15)}
+.pin.p2{left:-10px;top:18px}.pin.p3{right:-10px;top:19px}.pin.p4{left:50%;top:-10px;margin-left:-10px}.pin.p5{left:-10px;bottom:16px}.pin.p6{left:-10px;top:18px}.pin.p7{right:-10px;bottom:25px}
+.mcc{margin-top:22px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.mcc button{appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 12px/1 var(--sans);padding:8px 12px;border-radius:999px;cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.mcc button:hover{border-color:var(--ink)}
+.mcc button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mcs{list-style:none;margin:0;padding:0;display:grid;gap:0;align-self:center}
+.mcs li{display:grid;grid-template-columns:20px 1fr;column-gap:14px;align-items:baseline;padding:10px 12px;border-radius:var(--r-sm);transition:background .2s ease}
+.mcs li.on{background:#fff}
+.mcs li .pin{position:static;box-shadow:none;grid-row:span 2;align-self:start;margin-top:1px}
+.mcs h4{margin:0;font:700 14px/1.3 var(--disp);color:var(--ink)}
+.mcs p{margin:2px 0 0;font-size:13px;line-height:1.45;color:var(--mid)}
+@media(max-width:960px){.mcx{grid-template-columns:minmax(0,1fr);padding:32px 24px;gap:36px}}
+@media(max-width:480px){.mcx{padding:28px 14px}.mcs li{padding:10px 8px}}
+/* ---------- Staircase v2 additions ---------- */
+.imp .v.up{color:#1a8f4c}
+.ed .note{font-size:.85rem;color:var(--mid);margin-top:16px}
+.ba{margin-top:clamp(40px,6vw,72px)}
 /* before / after: drag only */
 .ba{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);--pos:50%;user-select:none;-webkit-user-select:none}
 .ba>img{width:100%;display:block}
@@ -443,12 +775,10 @@ footer .fin b{color:var(--ink);font-weight:600}
 </style>
 </head>
 <body id="top">
-
 <div class="progress" aria-hidden="true"><div class="pb" id="pb"></div></div>
-
 <header id="hd">
   <div class="wrap nav">
-    <a class="logo" href="index.html"><img class="mark" src="ga-logo.png" alt="GA" loading="lazy" decoding="async"><span class="lname">Guido Avogadro</span></a>
+    <a class="logo" href="index.html"><img class="mark" src="ga-logo.png" alt="GA"><span class="lname">Guido Avogadro</span></a>
     <nav class="links">
       <a href="index.html#work">Work</a>
       <a href="index.html#about">About</a>
@@ -457,25 +787,24 @@ footer .fin b{color:var(--ink);font-weight:600}
     <a class="btn dark sm" href="index.html#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup">Get in touch</span></span></a>
   </div>
 </header>
-
-<main>
+<main class="ed">
 
   <!-- HERO -->
-  <section class="phero wrap">
+  <section class="wrap">
     <a class="btn ghost sm back" href="index.html#work"><span class="lw"><span class="l">&larr; All projects</span><span class="l dup">&larr; All projects</span></span></a>
-    <h1 class="rv">Designing clearer workflows for complex mortgage operations</h1>
-    <p class="lede rv d1">Staircase is a B2B fintech platform supporting mortgage operations. As one of two designers, I worked across complex mortgage services, integrations and documentation, helping turn operational complexity into workflows that teams could understand, monitor and act on.</p>
-    <div class="pfacts rv d2">
-      <div class="f"><div class="k">Client</div><div class="v">Staircase</div></div>
-      <div class="f"><div class="k">Industry</div><div class="v">FinTech</div></div>
-      <div class="f"><div class="k">Year</div><div class="v">2023</div></div>
-      <div class="f"><div class="k">Role</div><div class="v">Product Designer · 1 of 2</div></div>
+    <span class="lab rv" style="margin-top:0">Case study &middot; Fintech &middot; B2B</span>
+    <h1 class="rv">Staircase: mortgage operations <span class="soft">teams can read at a glance.</span></h1>
+    <div class="ehero">
+      <p class="intro rv d1">Staircase is a B2B platform for mortgage operations. As one of two designers, I worked on the loan pipeline, integrations and mobile, turning a dense operational tool into <u>workflows teams could understand, check and act on</u>.</p>
+      <dl class="meta rv d2">
+        <div><dt>Role</dt><dd>Product Designer, one of two</dd></div>
+        <div><dt>Company</dt><dd>Staircase</dd></div>
+        <div><dt>Scope</dt><dd>Loan pipeline, integrations, mobile, design system</dd></div>
+        <div><dt>Year</dt><dd>2023</dd></div>
+        <div><dt>Platforms</dt><dd>Web and mobile</dd></div>
+        <div><dt>Volume</dt><dd>1.8M requests managed</dd></div>
+      </dl>
     </div>
-    <p class="mnote">Scope: product design across mortgage workflows, integrations and documentation, working as one of two designers on the product team.</p>
-  </section>
-
-  <!-- BEFORE / AFTER -->
-  <section class="psec wrap" id="compare">
     <div class="ba rv" id="ba">
       <img src="st-after.png" alt="Redesigned Staircase operations dashboard with pipeline summary, system status and volume">
       <div class="ba-before"><img src="st-before.png" alt="Previous Staircase loan pipeline: a dense table where every loan has the same status"></div>
@@ -486,110 +815,130 @@ footer .fin b{color:var(--ink);font-weight:600}
     </div>
   </section>
 
-  <!-- BIG STATEMENT -->
-  <section class="pstmt wrap">
-    <h2 class="rv">The challenge was not simply displaying more mortgage data. <span class="soft">It was making connected workflows, documentation and pipeline status easier to understand, while helping teams identify what needed attention next.</span></h2>
-  </section>
-
-  <!-- DETAIL IMAGE -->
-  <section class="wrap rv">
-    <div class="two rv d2">
-      <div class="pimg"><img src="st-detail-1.png" alt="Staircase loan metrics dashboard" loading="lazy" decoding="async"></div>
-      <div class="pimg"><img src="st-detail-2.png" alt="Staircase pipeline detail view" loading="lazy" decoding="async"></div>
+  <!-- THE PROBLEM -->
+  <section class="esec wrap">
+    <span class="lab rv">The problem</span>
+    <h2 class="rv">Lots of data, <span class="soft">no clear next step.</span></h2>
+    <div class="body rv d1">
+      <p>Loan officers and operations teams worked from a dense table where every loan looked the same. They couldn&rsquo;t see the state of the pipeline without opening records, couldn&rsquo;t tell routine progress from <u>cases that needed help</u>, and on a phone they got the desktop, squeezed.</p>
+    </div>
+    <div class="plain c3 rv">
+      <div><span class="k">Goal 01</span><h3>See the whole pipeline</h3><p>Know how things are going without opening every loan.</p></div>
+      <div><span class="k">Goal 02</span><h3>Spot what needs attention</h3><p>Make problem cases stand out from routine ones.</p></div>
+      <div><span class="k">Goal 03</span><h3>Check a loan on the go</h3><p>Status and borrower details, fast, on a phone.</p></div>
     </div>
   </section>
 
-  <!-- PROBLEMS -->
-  <section class="psec wrap">
-    <h2 class="rv">What got in the way</h2>
-    <p class="desc rv d1">I conducted 8 interviews with loan officers and operations team members to understand how they monitored mortgage cases, found relevant information and handled follow-up work. I combined those conversations with the product context to identify recurring friction across the pipeline and individual loan records.</p>
-    <div class="numgrid">
-      <div class="numcard rv"><div class="n">01</div><h3>No at-a-glance pipeline view</h3><p>Pipeline signals and case-level information were not always easy to understand together. Users needed a quick read on overall activity without losing the context of an individual loan.</p></div>
-      <div class="numcard rv d1"><div class="n">02</div><h3>Data without hierarchy</h3><p>Different statuses, missing information and follow-up needs competed for attention. Without a clear hierarchy, it was harder to distinguish routine progress from cases that needed intervention.</p></div>
-      <div class="numcard rv d2"><div class="n">03</div><h3>Mobile was an afterthought</h3><p>The experience needed to support both detailed desktop work and quick mobile checks, without simply shrinking a dense desktop interface onto a smaller screen.</p></div>
+  <!-- RESEARCH -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">Research</span>
+    <h2 class="rv">How a loan <span class="soft">really moves.</span></h2>
+    <div class="body rv d1">
+      <p>I interviewed <b>8 loan officers and operations team members</b> about how they track cases, find information and follow up. Before drawing screens, I mapped how a loan moves through the process, who touches it and which systems are involved.</p>
+    </div>
+    <div class="panel flush rv"><img src="mortgage-workflow-map.png" alt="Mortgage workflow map: intake, qualification, processing, underwriting and closing, with the teams and systems involved"></div>
+    <div class="plain c3 rv">
+      <div><span class="k">Theme 01</span><h3>Pipeline visibility</h3><p>&ldquo;What&rsquo;s happening overall?&rdquo; had no quick answer.</p></div>
+      <div><span class="k">Theme 02</span><h3>Prioritization</h3><p>Missing info and follow-ups were mixed with routine work.</p></div>
+      <div><span class="k">Theme 03</span><h3>Continuity</h3><p>Work started at the desk and continued in meetings and on the road.</p></div>
+    </div>
+  </div></section>
+
+  <!-- JOURNEY BAND -->
+  <section class="band">
+    <div class="wrap">
+      <span class="lab rv">The journey</span>
+      <h2 class="rv">A loan officer&rsquo;s day.</h2>
+      <div class="jr">
+        <div class="rv"><div class="ln"></div><span class="tag">Start of day</span>
+          <div class="st"><h3>Check the pipeline</h3><p>Opens a table where every loan looks the same.</p><span class="pain">No overview</span></div>
+        </div>
+        <div class="rv d1 on"><div class="ln"></div><span class="tag">During the day</span>
+          <div class="st"><h3>Find what needs action</h3><p>Scans dozens of rows for missing info.</p><span class="pain">No hierarchy</span></div>
+          <div class="st"><h3>Follow up</h3><p>Jumps between CRM, documents and other tools.</p></div>
+        </div>
+        <div class="rv d2"><div class="ln"></div><span class="tag">Away from the desk</span>
+          <div class="st"><h3>Check a loan</h3><p>The desktop layout on a phone.</p><span class="pain">Hard to use</span></div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- DISCOVERY / DOMAIN UNDERSTANDING -->
-  <section class="psec wrap">
-    <h2 class="rv">First, understand the operating model</h2>
-    <p class="desc rv d1">Before defining screens, I looked at the product as an operational system: how mortgage cases move through the process, where information is created or collected, and where teams need to coordinate across services, documents and integrations.</p>
-    <div class="pimg tall rv d2"><img src="staircase-workflow-map.png" alt="Mortgage workflow map showing the loan lifecycle, team handoffs and connected systems" loading="lazy" decoding="async"></div>
-    <p class="mnote">A synthesized view of the mortgage lifecycle, key handoffs and systems involved in moving a case forward.</p>
-  </section>
-
-  <!-- SYNTHESIS -->
-  <section class="psec wrap">
-    <h2 class="rv">From complexity to design opportunities</h2>
-    <p class="desc rv d1">Across the 8 interviews, three needs became especially relevant to the experience: understanding pipeline health without opening individual records, distinguishing routine progress from cases that needed attention, and accessing essential loan context when away from a desktop. I translated these themes into design opportunities rather than treating each request as an isolated feature.</p>
-    <div class="numgrid">
-      <div class="numcard rv"><div class="n">01 · VISIBILITY</div><h3>What is happening across the pipeline?</h3><p>Give users a reliable overview of volume and progress, while keeping the underlying loan record accessible.</p></div>
-      <div class="numcard rv d1"><div class="n">02 · PRIORITIZATION</div><h3>What needs attention now?</h3><p>Make status, missing information and follow-up needs easier to distinguish from routine activity.</p></div>
-      <div class="numcard rv d2"><div class="n">03 · CONTINUITY</div><h3>How does work continue across contexts?</h3><p>Support detailed desktop workflows and quick mobile checks without losing the context of a case.</p></div>
+  <!-- 01 -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">01 &middot; Overview</span>
+    <h2 class="rv">A summary first, <span class="soft">the pipeline right below.</span></h2>
+    <div class="dd">
+      <div class="gcd rv d1">
+        <span class="lb">Goal</span><p>Show pipeline health without opening records.</p>
+        <span class="lb">Problem</span><p>A metrics-only dashboard hides the work. A table-only view hides the big picture.</p>
+        <span class="lb">What I did</span><p>I compared a metrics dashboard, a task list and a mix of both against what users needed. The final layout puts <u>a short summary on top and the working pipeline right below</u>.</p>
+      </div>
     </div>
-    <div class="pimg artifact gap rv d2"><img src="staircase_project_assets/staircase-interview-synthesis.webp" alt="Interview synthesis and interaction model evaluation based on loan officer workflows" loading="lazy" decoding="async"></div>
-    <div class="pimg artifact gap rv d2"><img src="staircase_project_assets/staircase-opportunity-map.webp" alt="Opportunity mapping from research themes to visibility, prioritization and continuity" loading="lazy" decoding="async"></div>
-    <p class="mnote">These visuals summarize the research themes and design opportunities. They are synthesized artifacts, not verbatim interview notes or usability test results.</p>
-  </section>
+    <div class="panel flush rv"><img src="task-analysis-concept-evaluation-opt.jpg" alt="Key loan officer workflows and a comparison of a KPI dashboard, a task-oriented view and the combined final approach"></div>
+  </div></section>
 
-  <!-- IDEATION -->
-  <section class="psec wrap">
-    <h2 class="rv">Exploring the right interaction model</h2>
-    <p class="desc rv d1">The interviews helped frame a central design tension: users needed to understand the health of the overall pipeline, but their day to day work still depended on resolving individual cases. I explored different ways to balance those two modes, while considering how much information should appear by default and what belonged deeper in the workflow.</p>
-    <div class="numgrid">
-      <div class="numcard rv"><div class="n">01 · OVERVIEW</div><h3>Metrics first or work first?</h3><p>A KPI-heavy landing view gives a quick business snapshot. A task-oriented view brings actionable cases forward. The chosen direction combines a concise summary with the operational pipeline below it.</p></div>
-      <div class="numcard rv d1"><div class="n">02 · INFORMATION</div><h3>One dense table or progressive detail?</h3><p>Showing every field at once increases scanning effort. A clearer hierarchy lets users scan key signals first and open the case details when they need deeper context.</p></div>
-      <div class="numcard rv d2"><div class="n">03 · RESPONSIVENESS</div><h3>Responsive desktop or mobile-specific tasks?</h3><p>Compressing the desktop interface would preserve too much density. The mobile experience instead prioritizes status checks, borrower details and time-sensitive actions.</p></div>
+  <!-- 02 -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">02 &middot; Status</span>
+    <h2 class="rv">Status that tells you <span class="soft">what to do.</span></h2>
+    <div class="dd">
+      <div class="gcd rv d1">
+        <span class="lb">Goal</span><p>Help teams spot the cases and services that need action.</p>
+        <span class="lb">Problem</span><p>Statuses, missing info and follow-ups all looked the same, and connected services gave no sign of trouble.</p>
+        <span class="lb">What I did</span><p>Status and priority got <u>their own visual weight</u>, so the eye lands on problems first. Integrations work the same way: each service shows whether it&rsquo;s working, how fast it responds and when it last synced.</p>
+      </div>
     </div>
-    <div class="pimg artifact gap rv d2"><img src="staircase_project_assets/staircase-interaction-models.webp" alt="Comparison of KPI dashboard, task-oriented and combined interaction models against key user needs" loading="lazy" decoding="async"></div>
-    <p class="mnote">This is a conceptual reconstruction of the design rationale, not a claim that these exact wireframes were tested or presented during the original project. The final product screens remain the source of truth for the chosen structure.</p>
-  </section>
+    <div class="panel flush rv"><img src="st-detail-5-opt.jpg" alt="Staircase integrations dashboard with summary metrics and the status of each connected service"></div>
+  </div></section>
 
-  <!-- SOLUTIONS -->
-  <section class="psec wrap">
-    <h2 class="rv">The decisions</h2>
-    <div class="numgrid">
-      <div class="numcard sol rv"><div class="n">01</div><h3>Command center dashboard</h3><p>I brought the key pipeline signals into a compact summary and kept the operational records immediately available below. This creates two levels of use: understand overall activity first, then move into the cases that require follow-up.</p></div>
-      <div class="numcard sol rv d1"><div class="n">02</div><h3>Status-driven data tables</h3><p>I used status and priority cues to create a clearer scanning order. Rather than removing operational detail, the interface gives the most decision-relevant information stronger visual weight and preserves deeper case context.</p></div>
-      <div class="numcard sol rv d2"><div class="n">03</div><h3>Mobile-first field experience</h3><p>I treated mobile as a focused companion to the desktop workflow. The view prioritizes checking a loan’s status and reviewing borrower information, rather than reproducing every dashboard function at a smaller scale.</p></div>
+  <!-- 03 -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">03 &middot; Mobile</span>
+    <h2 class="rv">Mobile, <span class="soft">for quick checks.</span></h2>
+    <div class="dd">
+      <div class="gcd rv d1">
+        <span class="lb">Goal</span><p>Let people check a loan away from their desk.</p>
+        <span class="lb">Problem</span><p>The mobile view tried to fit the whole desktop dashboard.</p>
+        <span class="lb">What I did</span><p>I treated mobile as a companion: <u>loan status, borrower details and time-sensitive actions</u> first. Everything else stays on desktop.</p>
+      </div>
     </div>
-  </section>
-
-  <section class="psec wrap">
-    <h2 class="rv">Building consistency into the experience</h2>
-    <p class="desc rv d1">A complex operational product benefits from predictable patterns. The interface relies on reusable structures for data presentation, status communication and navigation, helping users recognize familiar interactions across different parts of the product.</p>
-    <div class="two rv d2">
-      <div class="pimg artifact"><img src="staircase_project_assets/staircase-design-system.webp" alt="Staircase design system with typography, color tokens, buttons, form controls, spacing and iconography" loading="lazy" decoding="async"></div>
-      <div class="pimg artifact"><img src="staircase_project_assets/staircase-component-states.webp" alt="Staircase status and data patterns with badges, table states, loading, empty and error components" loading="lazy" decoding="async"></div>
+    <div class="panel rv">
+      <div class="duo"><img src="st-detail-3-opt.jpg" alt="Staircase mobile list of applications with key numbers"><img src="st-detail-4-opt.jpg" alt="Staircase mobile application summary for a lender"></div>
     </div>
-    <p class="mnote">A selection of reusable foundations and interface patterns used to keep the experience consistent across operational workflows.</p>
-  </section>
+  </div></section>
 
-  <section class="psec wrap">
-    <h2 class="rv">Integrations &amp; platform health</h2>
-    <p class="desc rv d1">The integrations view brings connected services into one place. Summary metrics make overall platform health easy to scan, while service-level details help teams understand connection status, response times, success rates and recent sync activity.</p>
-    <div class="pimg tall"><img src="staircase_project_assets/staircase-integrations-dashboard.webp" alt="Staircase integrations dashboard with summary metrics and connected service details" loading="lazy" decoding="async"></div>
-  </section>
+  <!-- DESIGN SYSTEM -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">Design system</span>
+    <h2 class="rv">Patterns teams <span class="soft">can recognize.</span></h2>
+    <div class="body rv d1"><p>A dense product needs predictable patterns. I built reusable foundations for type, color, components and status, so tables, badges and empty, loading and error states work the same everywhere.</p></div>
+    <div class="panel rv">
+      <div class="duo"><img src="staircase-design-system-opt.jpg" alt="Staircase design system: typography, color tokens, buttons, form controls, spacing and icons"><img src="staircase-status-data-patterns-opt.jpg" alt="Staircase status badges, table states and empty, loading and error components"></div>
+    </div>
+  </div></section>
 
-  <section class="psec wrap">
-    <h2 class="rv">Mobile experience</h2>
-    <p class="desc rv d1">The mobile view prioritizes quick status checks and borrower context instead of reproducing the full desktop dashboard. The goal is to make essential information accessible with less navigation.</p>
-    <div class="two rv d2">
-      <div class="pimg"><img src="st-detail-6.png" alt="Staircase mobile loan status view" loading="lazy" decoding="async"></div>
-      <div class="pimg"><img src="st-detail-7.png" alt="Staircase mobile borrower detail" loading="lazy" decoding="async"></div>
+  <!-- RESULTS -->
+  <section class="esec wrap">
+    <span class="lab rv">Results</span>
+    <h2 class="rv">What changed.</h2>
+    <div class="imp">
+      <div class="rv"><div class="v up">41%</div><p>improvement in task completion when checking approval rates.</p></div>
+      <div class="rv d1"><div class="v up">+34%</div><p>mobile session time after launch.</p></div>
+      <div class="rv d2"><div class="v">1.8M</div><p>requests managed through the platform.</p></div>
     </div>
   </section>
 
-  <section class="psec wrap">
-    <h2 class="rv">What changed</h2>
-    <p class="desc rv d1">The redesign focused on making pipeline status easier to understand, helping teams identify the work that needed attention and supporting mobile engagement. The following figures reflect the reported outcomes and platform scale during the engagement.</p>
-    <div class="metrics">
-      <div class="metric rv"><span class="mv">68%</span><div class="ml">Approval rate visibility improvement (task completion)</div></div>
-      <div class="metric rv d1"><span class="mv">2.8M</span><div class="ml">Requests managed through the platform during the engagement</div></div>
-      <div class="metric rv d2"><span class="mv">+41%</span><div class="ml">Increase in mobile session time after launch</div></div>
+  <!-- LEARNINGS -->
+  <section class="esec wrap rule"><div class="inner">
+    <span class="lab rv">Learnings</span>
+    <h2 class="rv">What I learned.</h2>
+    <div class="learn rv">
+      <div><span class="n">01</span><h3>Understand the operation before the screens.</h3><p>Mapping how a loan moves between people and systems showed the problem was hierarchy, not missing data.</p></div>
+      <div><span class="n">02</span><h3>In B2B, clarity is a business feature.</h3><p>Every minute spent scanning a table is a minute not spent moving loans forward. Clear status gives that time back.</p></div>
+      <div><span class="n">03</span><h3>Mobile is a companion, not a copy.</h3><p>People check things on their phone; they do the heavy work at a desk. Designing for that kept mobile simple.</p></div>
     </div>
-    <p class="mnote">The 68% figure reflects the reported task completion measure. The 2.8M figure communicates platform request volume, while the 41% increase reflects mobile session time after launch. These metrics describe different dimensions of impact and should not be presented as directly comparable measures.</p>
-  </section>
+  </div></section>
 
   <!-- THANKS + NEXT -->
   <section class="thanks wrap">
@@ -597,13 +946,12 @@ footer .fin b{color:var(--ink);font-weight:600}
     <h2 class="rv d1">Thank you for viewing!</h2>
     <a class="pcard wide rv d2" href="project-1.html">
       <div class="media">
-        <div class="inner"><img src="cu-home.png" alt="CookUnity weekly meal menu interface" loading="lazy" decoding="async"></div>
+        <div class="inner"><img src="cu-home-opt.jpg" alt="CookUnity weekly meal menu interface"></div>
         <span class="arrow">&rarr;</span>
       </div>
-      <div class="cap"><span class="t">CookUnity</span><span class="m">Foodtech Subscription &middot; 2021</span></div>
+      <div class="cap"><span class="t">CookUnity</span><span class="m">Subscription &middot; 2019&ndash;2021</span></div>
     </a>
   </section>
-
 </main>
 
 <footer>
@@ -612,7 +960,6 @@ footer .fin b{color:var(--ink);font-weight:600}
     <span>Designed &amp; coded by me in Buenos Aires</span>
   </div>
 </footer>
-
 <script>
 var hd=document.getElementById('hd'),pb=document.getElementById('pb');
 addEventListener('scroll',function(){
@@ -622,7 +969,6 @@ addEventListener('scroll',function(){
 },{passive:true});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-
 /* before / after */
 (function(){
   var ba=document.getElementById('ba'),r=document.getElementById('baRange'),anim;
