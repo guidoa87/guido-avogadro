@@ -772,6 +772,49 @@ footer .fin b{color:var(--ink);font-weight:600}
 .ba-tag.b{left:14px;background:rgba(18,18,18,.82);color:#fff}
 .ba-tag.a{right:14px;background:#fff;color:var(--ink);box-shadow:0 4px 14px rgba(18,18,18,.18)}
 @media(max-width:560px){.ba-tag{font-size:9px;padding:4px 7px;top:8px}.ba-tag.b{left:8px}.ba-tag.a{right:8px}.ba-knob{width:34px;height:34px;margin:-17px 0 0 -17px}}
+
+/* Mobile section: equal cropped images on the shared grey section background */
+.mobile-showcase{
+  padding:clamp(18px,2.8vw,30px);
+  background:var(--tint);
+  border-radius:var(--r);
+  box-shadow:none;
+  overflow:hidden;
+}
+.mobile-showcase .duo{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(16px,2.4vw,28px);
+  align-items:stretch;
+}
+.mobile-showcase .duo img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:4 / 5;
+  object-fit:cover;
+  object-position:center;
+  padding:0;
+  margin:0;
+  border:0;
+  border-radius:var(--r-sm);
+  box-shadow:none;
+  background:none;
+}
+@media(max-width:760px){
+  .mobile-showcase{
+    padding:16px;
+    border-radius:var(--r);
+  }
+  .mobile-showcase .duo{
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+  }
+  .mobile-showcase .duo img{
+    aspect-ratio:4 / 5;
+    border-radius:var(--r-sm);
+  }
+}
 </style>
 </head>
 <body id="top">
@@ -903,7 +946,7 @@ footer .fin b{color:var(--ink);font-weight:600}
         <span class="lb">What I did</span><p>I treated mobile as a companion: <u>loan status, borrower details and time-sensitive actions</u> first. Everything else stays on desktop.</p>
       </div>
     </div>
-    <div class="panel rv">
+    <div class="panel rv mobile-showcase">
       <div class="duo"><img src="st-detail-3-opt.jpg" alt="Staircase mobile list of applications with key numbers"><img src="st-detail-4-opt.jpg" alt="Staircase mobile application summary for a lender"></div>
     </div>
   </div></section>
