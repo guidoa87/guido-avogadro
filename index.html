@@ -415,16 +415,27 @@ footer .fin b{color:var(--ink);font-weight:600}
   .about .grid{grid-template-columns:1fr}
   .about .pic{max-width:420px}
   .nav .links{display:none}
+  .nav .logo .lname{display:none}
+  .nav .logo .mark{height:24px}
   .plist{grid-template-columns:1fr}
   .pcard .media{aspect-ratio:4/3.1}
   .pcard.wide .media{aspect-ratio:16/9}
   .exp .ico{width:42px;height:42px;border-radius:11px}
   .exp .yr{font-size:12px}
 }
+@media(max-width:600px){
+  .exp .row{grid-template-columns:auto 1fr;column-gap:16px;row-gap:6px;align-items:start}
+  .exp .ico{grid-row:1 / span 2}
+  .exp .who{grid-column:2}
+  .exp .yr{grid-column:2;white-space:normal}
+  .exp .desc{grid-column:1 / -1;margin-top:8px}
+}
 @media(max-width:560px){
   .xgrid,.numgrid,.metrics,.two{grid-template-columns:1fr}
   .pfacts{grid-template-columns:1fr 1fr}
-  .contact .mailrow{border-radius:var(--r);flex-direction:column;align-items:stretch;padding:16px}
+  .contact .mailrow{flex-wrap:nowrap;gap:10px;padding:6px 6px 6px 20px;max-width:100%}
+  .contact .mail{font-size:15px;white-space:nowrap}
+  .contact .copybtn{padding:11px 18px;flex:none}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto}
@@ -440,7 +451,7 @@ footer .fin b{color:var(--ink);font-weight:600}
 /* never let any media or card exceed the padded container */
 .wrap img,.wrap .ph,.wrap .pimg,.wrap .pcard,.wrap .skills{max-width:100%}
 @media(max-width:760px){
-  .hero{padding-top:clamp(104px,14vh,130px)}
+  .hero{padding-top:96px;padding-bottom:48px}
   .hero .ctas .btn{flex:1;justify-content:center;min-width:150px}
   .sec{padding-top:clamp(56px,8vh,80px);padding-bottom:clamp(56px,8vh,80px)}
   .skills{padding:22px}
@@ -451,65 +462,50 @@ footer .fin b{color:var(--ink);font-weight:600}
 }
 
 
-/* ===== floating WhatsApp contact ===== */
-.whatsapp-float{
-  position:fixed;
-  right:24px;
-  bottom:24px;
-  z-index:100;
-  width:58px;
-  height:58px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  border-radius:50%;
-  background:#25D366;
-  color:#fff;
-  box-shadow:0 10px 28px rgba(18,18,18,.20);
-  transition:transform .25s var(--ease),box-shadow .25s var(--ease);
-}
-.whatsapp-float:hover{
-  transform:translateY(-3px);
-  box-shadow:0 14px 34px rgba(18,18,18,.25);
-}
-.whatsapp-float:active{transform:scale(.95)}
-.whatsapp-float svg{width:29px;height:29px;display:block}
-.whatsapp-float .wa-label{
-  position:absolute;
-  right:70px;
-  top:50%;
-  transform:translateY(-50%) translateX(6px);
-  background:var(--ink);
-  color:#fff;
-  border-radius:10px;
-  padding:8px 11px;
-  font-family:var(--disp);
-  font-size:12px;
-  font-weight:600;
-  white-space:nowrap;
-  opacity:0;
-  pointer-events:none;
-  transition:opacity .2s,transform .2s;
-}
-.whatsapp-float:hover .wa-label,
-.whatsapp-float:focus-visible .wa-label{
-  opacity:1;
-  transform:translateY(-50%) translateX(0);
-}
-@media(max-width:560px){
-  .whatsapp-float{
-    right:18px;
-    bottom:18px;
-    width:54px;
-    height:54px;
-  }
-  .whatsapp-float svg{width:27px;height:27px}
-  .whatsapp-float .wa-label{display:none}
-}
-@media(prefers-reduced-motion:reduce){
-  .whatsapp-float{transition:none}
-}
+.nav .logo .mark{height:21px;width:auto;fill:currentColor}
 
+/* ===== redesign: about + how I work in one section ===== */
+.about .grid{grid-template-columns:5fr 7fr;gap:clamp(40px,7vw,120px);align-items:start}
+.about .pic{aspect-ratio:4/5}
+.about h2{margin-bottom:24px}
+.about .langs{display:block;margin-top:24px;font-family:var(--disp);font-size:14px;font-weight:600;color:var(--ink)}
+.about .grid{align-items:center}
+.hgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(40px,5vw,64px) clamp(28px,4vw,56px)}
+.hw{border-top:1px solid var(--ink);padding-top:22px}
+.hw .n{display:block;font-family:var(--disp);font-size:13px;font-weight:700;color:var(--mid);margin-bottom:28px;font-variant-numeric:tabular-nums}
+.hw h3{font-size:1.2rem;letter-spacing:-.015em;line-height:1.3;margin-bottom:10px}
+.hw p{color:var(--mid);font-size:15px;line-height:1.6;max-width:34ch}
+@media(max-width:960px){.hgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.about .grid{grid-template-columns:1fr}}
+@media(max-width:560px){.hgrid{grid-template-columns:1fr;gap:32px}.hw .n{margin-bottom:14px}}
+
+/* ===== redesign: dark footer with the GA mark ===== */
+footer.ft{background:#111111;color:#8a8a8a;border-top:0;overflow:hidden}
+.ft .marks{padding-top:clamp(64px,10vw,128px);padding-bottom:clamp(40px,6vw,72px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.ft .track{display:flex;gap:clamp(28px,4vw,64px);width:max-content;animation:ftmarq 60s linear infinite}
+.ft .marks:hover .track{animation-play-state:paused}
+.ft .m{height:clamp(96px,16vw,220px);width:auto;flex:none;fill:transparent;stroke:rgba(255,255,255,.22);stroke-width:1.1;transition:fill .5s var(--ease),stroke .5s var(--ease)}
+.ft .m.solid{fill:#ffffff;stroke:#ffffff}
+.ft .m:not(.solid):hover{stroke:#ffffff}
+@keyframes ftmarq{to{transform:translateX(-50%)}}
+footer.ft .fin{border-top:1px solid rgba(255,255,255,.14);color:#8a8a8a}
+footer.ft .fin b{color:#ffffff}
+@media(prefers-reduced-motion:reduce){.ft .track{animation:none}}
+
+/* ===== redesign: contact on black, joined with the footer ===== */
+.contact-band{background:#111111;color:#ffffff}
+.contact-band .contact .sub,.contact-band .contact .note{color:#9a9a9a}
+.contact-band .contact .mailrow{background:#1c1c1c;border-color:rgba(255,255,255,.12);box-shadow:none}
+.contact-band .btn.dark{background:#ffffff;color:#111111}
+.contact-band .btn.dark:hover{background:#e4e4e4}
+.contact-band .contact .copybtn .ok{background:#ffffff;color:#111111}
+.ft .marks{padding-top:clamp(24px,4vw,48px)}
+.contact .wa{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:12px 20px;border:1px solid rgba(255,255,255,.18);border-radius:100px;font-family:var(--disp);font-size:14px;font-weight:600;color:#ffffff;transition:border-color .3s,background .3s}
+.contact .wa svg{width:18px;height:18px;flex:none}
+.contact .wa .arr{width:14px;height:14px;opacity:.6;transition:transform .3s var(--ease),opacity .3s}
+.contact .wa:hover{border-color:#ffffff;background:rgba(255,255,255,.06)}
+.contact .wa:hover .arr{transform:translate(2px,-2px);opacity:1}
+.contact .note{margin-top:24px}
 </style>
 
 
@@ -532,11 +528,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <header id="hd">
   <div class="wrap nav">
-    <a class="logo" href="#top"><img class="mark" src="ga-logo.png" alt="GA"><span class="lname">Guido Avogadro</span></a>
+    <a class="logo" href="#top"><svg class="mark" viewBox="695.9 262.4 282.9 164.6" role="img" aria-label="GA"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><span class="lname">Guido Avogadro</span></a>
     <nav class="links">
       <a href="#work">Work</a>
       <a href="#about">About</a>
-      <a href="#competencies">Competencies</a>
       <a href="#experience">Experience</a>
     </nav>
     <a class="btn dark sm" href="#contact"><span class="lw"><span class="l">Get in touch</span><span class="l dup" aria-hidden="true">Get in touch</span></span></a>
@@ -637,82 +632,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- ABOUT -->
+  <!-- ABOUT + HOW I WORK -->
   <section class="sec wrap about" id="about">
     <div class="grid">
-      <div class="pic rv">
-        <img src="photo-about.jpg" alt="Guido Avogadro in front of the Taiko-bashi bridge in Osaka, Japan">
-      </div>
-      <div class="rv d1">
-        <h2>Nice to meet you, I&rsquo;m Guido</h2>
-        <p>I’m a product designer with 13+ years of experience across travel, fintech, SaaS and ecommerce.</p>
-          <p>I enjoy figuring out messy problems, challenging assumptions and finding simpler ways to make products work better for people and businesses. My background in advertising and web development helps me connect the message, the interaction and the implementation.</p>
-        <div class="langs">
-          <span class="chip"><span class="em">&#127466;&#127480;</span>Hablo espa&ntilde;ol</span>
-          <span class="chip"><span class="em">&#127468;&#127463;</span>I speak English</span>
-          <span class="chip"><span class="em">&#127463;&#127479;</span>Falo portugu&ecirc;s</span>
-        </div>
+      <div class="pic rv"><img src="photo-about.jpg" alt="Guido Avogadro in front of the Taiko-bashi bridge in Osaka, Japan" loading="lazy"></div>
+      <div>
+        <h2 class="rv">Nice to meet you, I&rsquo;m Guido.</h2>
+        <p class="rv d1">I enjoy figuring out messy problems, challenging assumptions and finding simpler ways to make products work better for people and businesses.</p>
+        <p class="rv d1">My background in advertising and web development helps me connect the message, the interaction and the implementation.</p>
+        <p class="langs rv d1">Español &middot; English &middot; Português</p>
       </div>
     </div>
   </section>
 
-  <!-- EXPERTISE -->
-  <section class="sec wrap" id="competencies">
+  <!-- HOW I WORK -->
+  <section class="sec wrap" id="how">
     <div class="sec-head rv">
       <h2>How I work</h2>
     </div>
-    <div class="xgrid">
-      <div class="xcard rv"><h3>Conversion &amp; CRO</h3><p>I look for where people hesitate or drop off, then focus the design on the behavior that needs to change.</p></div>
-      <div class="xcard rv d1"><h3>End-to-end product design</h3><p>I connect problem framing, user flows, interface design and delivery, staying close to the problem through implementation.</p></div>
-      <div class="xcard rv d2"><h3>Design systems</h3><p>I build shared patterns when repeated decisions slow a team down or make the product inconsistent.</p></div>
-      <div class="xcard rv"><h3>Research &amp; framing</h3><p>I use research, analytics and behavioral signals to understand the problem before committing to a solution.</p></div>
-      <div class="xcard rv d1"><h3>Data-dense UX</h3><p>I prioritize the information people need to act, especially when every row or metric seems equally important.</p></div>
-      <div class="xcard rv d2"><h3>Front-end fluency</h3><p>I understand implementation constraints and use prototypes to make interactions concrete before handoff.</p></div>
-    </div>
-  </section>
-
-  <!-- SKILLS — typographic index, no pills -->
-  <section class="sec wrap" id="skills">
-    <div class="sec-head rv">
-      <h2>Skills</h2>
-      <p class="sub">Tools and methods I use in the work.</p>
-    </div>
-    <div class="skills rv">
-      <div class="cols">
-        <div>
-          <h3>Design</h3>
-          <ol>
-            <li>User experience (UX)</li>
-            <li>User interface (UI)</li>
-            <li>Conversion design (CRO)</li>
-            <li>Design systems</li>
-            <li>Prototyping</li>
-            <li>Wireframing</li>
-            <li>Information architecture</li>
-          </ol>
-        </div>
-        <div>
-          <h3>Process</h3>
-          <ol>
-            <li>User research</li>
-            <li>A/B testing &amp; experimentation</li>
-            <li>Stakeholder communication</li>
-            <li>Cross-functional collaboration</li>
-            <li>Problem framing</li>
-            <li>Design mentorship</li>
-          </ol>
-        </div>
-        <div>
-          <h3>Technical</h3>
-          <ol>
-            <li>Figma</li>
-            <li>HTML &amp; CSS</li>
-            <li>Framer</li>
-            <li>Design tokens</li>
-            <li>Analytics &amp; heatmaps</li>
-          </ol>
-        </div>
-      </div>
+    <div class="hgrid">
+      <div class="hw rv"><span class="n">01</span><h3>Conversion &amp; CRO</h3><p>I find where people hesitate or drop off, then design for the behavior that needs to change.</p></div>
+      <div class="hw rv d1"><span class="n">02</span><h3>End-to-end product design</h3><p>From problem framing and flows to interface and delivery, close to implementation.</p></div>
+      <div class="hw rv d2"><span class="n">03</span><h3>Research &amp; framing</h3><p>Research, analytics and behavioral signals before committing to a solution.</p></div>
+      <div class="hw rv"><span class="n">04</span><h3>Design systems</h3><p>Shared patterns when repeated decisions slow a team down.</p></div>
+      <div class="hw rv d1"><span class="n">05</span><h3>Data-dense UX</h3><p>Prioritizing what people need to act when every metric looks equally important.</p></div>
+      <div class="hw rv d2"><span class="n">06</span><h3>Front-end fluency</h3><p>HTML, CSS and prototypes that make interactions concrete before handoff.</p></div>
     </div>
   </section>
 
@@ -764,6 +708,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <!-- CONTACT -->
+  <div class="contact-band">
   <section class="contact wrap" id="contact">
     <h2 class="rv">Let&rsquo;s collaborate</h2>
     <p class="sub rv d1">Have a project or role in mind? Get in touch.</p>
@@ -774,12 +719,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="ok">Copied!</span>
       </button>
     </div>
+    <a class="wa rv d3" href="https://api.whatsapp.com/send?phone=5491173600120" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3.5a12.45 12.45 0 0 0-10.7 18.8L3.5 28.5l6.4-1.68A12.5 12.5 0 1 0 16 3.5Zm0 22.8a10.3 10.3 0 0 1-5.25-1.43l-.38-.23-3.8 1 1.02-3.7-.25-.4A10.3 10.3 0 1 1 16 26.3Zm5.65-7.7c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.08-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.48.71.3 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+      <span>Or message me on WhatsApp</span>
+      <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
     <p class="note rv d3">Open to senior product design roles and selective freelance projects. Remote, worldwide.</p>
   </section>
+  </div>
 
 </main>
 
-<footer>
+<footer class="ft">
+  <div class="marks" aria-hidden="true"><div class="track"><svg class="m solid" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m solid" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m solid" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m solid" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m solid" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m solid" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m solid" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m solid" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg><svg class="m" viewBox="695.9 262.4 282.9 164.6"><path d="M839.4 285C822.5 270.3 801.5 262.4 779.7 262.4A83.8 82.3 0 0 0 695.9 344.7A83.8 82.3 0 0 0 779.7 427C812 427 838.5 411 854 383.4C859.5 373.5 863 365 865.6 359.5L876.6 333.5H778.6V361.5H830.4C822 382 803 397.2 779.7 397.2A51.1 52.4 0 0 1 728.6 344.7A51.1 52.4 0 0 1 779.7 292.3C794.5 292.3 808.5 298 819.8 308.4ZM875.4 263.7H908.2L978.8 424.4H943.5L927.8 388H864.3L876.6 360.1H916.7L891.3 298.5L881.3 323.2H848.8Z"/></svg></div></div>
   <div class="wrap fin">
     <span>&copy; 2026 <b>Guido Avogadro</b></span>
     <span>Designed &amp; coded by me in Buenos Aires</span>
@@ -948,25 +900,6 @@ btn.addEventListener('click',function(){
   overlay.addEventListener('click',function(e){if(e.target===overlay)overlay.classList.remove('show')});
 })();
 </script>
-
-<!-- Floating WhatsApp contact -->
-<a
-  class="whatsapp-float"
-  href="https://api.whatsapp.com/send?phone=5491173600120"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Chat with Guido on WhatsApp"
->
-  <span class="wa-label" aria-hidden="true">Chat on WhatsApp</span>
-  <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-    <path fill="currentColor" d="M16 3.5a12.45 12.45 0 0 0-10.7 18.8L3.5 28.5l6.4-1.68A12.5 12.5 0 1 0 16 3.5Zm0 22.8a10.3 10.3 0 0 1-5.25-1.43l-.38-.23-3.8 1 1.02-3.7-.25-.4A10.3 10.3 0 1 1 16 26.3Zm5.65-7.7c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.08-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.48.71.3 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
-  </svg>
-</a>
-
-
-
-
-
 
 </body>
 </html>
