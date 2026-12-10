@@ -500,12 +500,23 @@ footer.ft .fin b{color:#ffffff}
 .contact-band .btn.dark:hover{background:#e4e4e4}
 .contact-band .contact .copybtn .ok{background:#ffffff;color:#111111}
 .ft .marks{padding-top:clamp(24px,4vw,48px)}
-.contact .wa{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:12px 20px;border:1px solid rgba(255,255,255,.18);border-radius:100px;font-family:var(--disp);font-size:14px;font-weight:600;color:#ffffff;transition:border-color .3s,background .3s}
-.contact .wa svg{width:18px;height:18px;flex:none}
-.contact .wa .arr{width:14px;height:14px;opacity:.6;transition:transform .3s var(--ease),opacity .3s}
-.contact .wa:hover{border-color:#ffffff;background:rgba(255,255,255,.06)}
-.contact .wa:hover .arr{transform:translate(2px,-2px);opacity:1}
-.contact .note{margin-top:24px}
+.contact .wa{display:flex;width:fit-content;align-items:center;gap:8px;margin:20px auto 0;font-size:14px;color:#9a9a9a;text-decoration:underline;text-decoration-color:rgba(255,255,255,.2);text-underline-offset:4px;transition:color .25s,text-decoration-color .25s}
+.contact .wa svg{width:15px;height:15px;flex:none}
+.contact .wa .arr{width:12px;height:12px;transition:transform .3s var(--ease)}
+.contact .wa:hover{color:#ffffff;text-decoration-color:#ffffff}
+.contact .wa:hover .arr{transform:translate(2px,-2px)}
+.contact .note{margin-top:28px}
+
+/* ===== redesign: about on black ===== */
+.about-band{position:relative;background:#111111;color:#ffffff;overflow:hidden;isolation:isolate}
+.about-band .about h2{color:#ffffff}
+.about-band .about p{color:#a3a3a3}
+.about-band .about .lead{font-family:var(--disp);font-size:clamp(1.3rem,2.1vw,1.7rem);line-height:1.35;letter-spacing:-.015em;font-weight:500;color:#ffffff;max-width:30ch;margin-bottom:24px}
+.about-band .about .lead+p{margin-top:0}
+.about-band .about p b{color:#ffffff;font-weight:700}
+.about-band .about .langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.about-band .about .langs span{font-family:var(--disp);font-size:13px;font-weight:600;color:#ffffff;padding:7px 14px;border:1px solid rgba(255,255,255,.18);border-radius:100px}
+.about-band .about .pic{box-shadow:0 30px 80px -30px rgba(0,0,0,.7)}
 </style>
 
 
@@ -633,17 +644,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <!-- ABOUT + HOW I WORK -->
+  <div class="about-band">
   <section class="sec wrap about" id="about">
     <div class="grid">
       <div class="pic rv"><img src="photo-about.jpg" alt="Guido Avogadro in front of the Taiko-bashi bridge in Osaka, Japan" loading="lazy"></div>
       <div>
         <h2 class="rv">Nice to meet you, I&rsquo;m Guido.</h2>
-        <p class="rv d1">I enjoy figuring out messy problems, challenging assumptions and finding simpler ways to make products work better for people and businesses.</p>
-        <p class="rv d1">My background in advertising and web development helps me connect the message, the interaction and the implementation.</p>
-        <p class="langs rv d1">Español &middot; English &middot; Português</p>
+        <p class="lead rv d1">I enjoy figuring out messy problems, challenging assumptions and finding simpler ways to make products work better for people and businesses.</p>
+        <p class="rv d1">My background in <b>advertising</b> and <b>web development</b> helps me connect the message, the interaction and the implementation.</p>
+        <p class="langs rv d1"><span>Español</span><span>English</span><span>Português</span></p>
       </div>
     </div>
   </section>
+  </div>
 
   <!-- HOW I WORK -->
   <section class="sec wrap" id="how">
