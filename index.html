@@ -7,13 +7,31 @@
 <meta name="description" content="Senior product designer crafting products that feel obvious and convert better. 13+ years across travel, fintech, enterprise and DTC.">
 
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-EMPK6W0F9X"></script>
 <script>
+  // Analytics scripts download once the page has loaded, so they don't compete with the content.
+  function afterLoad(fn){
+    if(document.readyState==='complete')setTimeout(fn,0);
+    else addEventListener('load',function(){setTimeout(fn,0)});
+  }
+  // Analytics (Tag Manager, Hotjar, PostHog) download on the first interaction, or 10s after load.
+  // To load one of them right after the page instead, change its onEngage() to afterLoad().
+  var onEngage=(function(){
+    var q=[],done=false,ev=['scroll','pointerdown','pointermove','touchstart','keydown'];
+    function go(){
+      if(done)return;done=true;
+      ev.forEach(function(e){removeEventListener(e,go,true)});
+      q.forEach(function(fn){setTimeout(fn,0)});
+    }
+    ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});
+    afterLoad(function(){setTimeout(go,10000)});
+    return function(fn){if(done)setTimeout(fn,0);else q.push(fn)};
+  })();
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
   gtag('config', 'G-EMPK6W0F9X');
+  // gtag.js itself is loaded by Tag Manager (GTM-KSC5NS3Q) below; loading it here too downloaded it twice.
 </script>
 
 <!-- Hotjar Tracking Code for guidoavogadro.com -->
@@ -24,7 +42,7 @@
         a=o.getElementsByTagName('head')[0];
         r=o.createElement('script');r.async=1;
         r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
-        a.appendChild(r);
+        onEngage(function(){a.appendChild(r)});
     })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
 </script>
 
@@ -32,16 +50,19 @@
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;onEngage(function(){f.parentNode.insertBefore(j,f)});
 })(window,document,'script','dataLayer','GTM-KSC5NS3Q');</script>
 <!-- End Google Tag Manager -->
 
 <script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" type="image/x-icon" href="favicon-gja.ico">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" type="image/webp" href="img/photo-1-800.webp" imagesrcset="img/photo-1-480.webp 480w, img/photo-1-800.webp 800w, img/photo-1-1124.webp 1124w" imagesizes="(max-width:476px) calc(100vw - 56px), (max-width:760px) 420px, 33vw" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/manrope.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/lato-400.woff2" crossorigin>
 <style>
+@font-face{font-family:'Manrope';font-style:normal;font-weight:500 800;font-display:swap;src:url(fonts/manrope.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Lato';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/lato-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Lato';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/lato-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 /* ============================================================
    Guido Avogadro — Portfolio v3 (ngulak-inspired)
    Warm paper ground, big rounded cards, label-slide buttons.
@@ -184,6 +205,7 @@ header.scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(14px);box-
 .pcard .media{position:relative;aspect-ratio:4/3.1;overflow:hidden;background:var(--ph);border-radius:var(--r);box-shadow:var(--sh)}
 .pcard .media .inner{position:absolute;inset:-6% 0;will-change:transform}
 .pcard .media .ph{height:100%;border-radius:0}
+.pcard .media .ph img{width:100%;height:auto}
 .pcard .media,.pcard .media .inner{transition:transform .8s var(--ease)}
 .pcard:hover .media .inner .ph .pl{transform:scale(1.03)}
 .pcard .media .ph .pl{font-size:clamp(1.2rem,2.4vw,1.9rem);transition:transform .8s var(--ease)}
@@ -399,6 +421,8 @@ footer .fin b{color:var(--ink);font-weight:600}
 .rv{transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .js .rv{opacity:0;transform:translateY(26px)}
 .js .rv.in{opacity:1;transform:none}
+/* hero is above the fold: slide in, but never start invisible (keeps LCP fast) */
+.js .hero .rv{opacity:1}
 .rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
 
 /* ===== responsive ===== */
@@ -522,7 +546,7 @@ footer.ft .fin b{color:#ffffff}
 
 <!-- PostHog Analytics -->
 <script>
-    !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}p||((p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",p.onerror=function(){p=null},(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r));var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="mu yu bu Su init Vu Gu zu Uu Ku il Wu Yu ju rh oh ah uh hh dh capture getExtension Zu pu gh calculateEventProperties ph register register_once register_for_session unregister unregister_for_session Hu mh getFeatureFlag getFeatureFlagPayload getFeatureFlagResult getAllFeatureFlags isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSurveysLoaded getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync identify setPersonProperties unsetPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset kh shutdown setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty yh ih createPersonProfile bh xu Cu opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing th debug nl Os getPageViewId captureTraceFeedback captureTraceMetric Du".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}p||((p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",p.onerror=function(){p=null},r=t.getElementsByTagName("script")[0],onEngage(function(){r.parentNode.insertBefore(p,r)}));var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="mu yu bu Su init Vu Gu zu Uu Ku il Wu Yu ju rh oh ah uh hh dh capture getExtension Zu pu gh calculateEventProperties ph register register_once register_for_session unregister unregister_for_session Hu mh getFeatureFlag getFeatureFlagPayload getFeatureFlagResult getAllFeatureFlags isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSurveysLoaded getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync identify setPersonProperties unsetPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset kh shutdown setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty yh ih createPersonProfile bh xu Cu opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing th debug nl Os getPageViewId captureTraceFeedback captureTraceMetric Du".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
     posthog.init('phc_wF5ULq4XNw9PDAbhKwC5ZGouNMBgZuhS93oWx6D2HeEt', {
         api_host: 'https://us.i.posthog.com',
         defaults: '2026-05-30',
@@ -567,8 +591,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="pcardio rv d2">
       <div class="photo">
-        <img id="hero-photo" src="photo-1.jpg" alt="Guido Avogadro, smiling in front of the Perito Moreno glacier">
-        <img class="alt2" src="photo-2.jpg" alt="" aria-hidden="true">
+        <img id="hero-photo" src="img/photo-1-800.webp" srcset="img/photo-1-480.webp 480w, img/photo-1-800.webp 800w, img/photo-1-1124.webp 1124w" sizes="(max-width:476px) calc(100vw - 56px), (max-width:760px) 420px, 33vw" width="1124" height="1399" fetchpriority="high" alt="Guido Avogadro, smiling in front of the Perito Moreno glacier">
+        <img class="alt2" src="img/photo-2-800.webp" srcset="img/photo-2-480.webp 480w, img/photo-2-800.webp 800w, img/photo-2-1125.webp 1125w" sizes="(max-width:476px) calc(100vw - 56px), (max-width:760px) 420px, 33vw" width="1125" height="1398" fetchpriority="low" alt="" aria-hidden="true">
       </div>
     </div>
   </div>
@@ -580,35 +604,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
        see how many are live. Both sets must stay identical for the seamless loop. -->
   <div class="lmq wrap" role="region" aria-label="Companies I have worked with">
     <div class="track">
-      <span class="li"><img src="logos/brands/cookunity.svg" alt="CookUnity" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'CookUnity',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/despegar.png" alt="Despegar" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Despegar',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/thomson-reuters.svg" alt="Thomson Reuters" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Thomson Reuters',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/designlab.svg" alt="Designlab" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Designlab',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/vaio.svg" alt="VAIO" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'VAIO',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/nokia.svg" alt="Nokia" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Nokia',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/movebuddha.png" alt="moveBuddha" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'moveBuddha',className:'fb'}))"></span>
-      <span class="li"><img src="logos/brands/ruta0.png" alt="Ruta 0" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Ruta 0',className:'fb'}))"></span>
-      <span class="li" aria-hidden="true"><img src="logos/brands/cookunity.svg" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'CookUnity',className:'fb'}))"></span>
-      <span class="li" aria-hidden="true"><img src="logos/brands/despegar.png" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Despegar',className:'fb'}))"></span>
-      <span class="li" aria-hidden="true"><img src="logos/brands/thomson-reuters.svg" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Thomson Reuters',className:'fb'}))"></span>
-      <span class="li" aria-hidden="true"><img src="logos/brands/designlab.svg" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Designlab',className:'fb'}))"></span>
-      <span class="li" aria-hidden="true"><img src="logos/brands/vaio.svg" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'VAIO',className:'fb'}))"></span>
-      <span class="li" aria-hidden="true"><img src="logos/brands/nokia.svg" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Nokia',className:'fb'}))"></span>
-      <span class="li" aria-hidden="true"><img src="logos/brands/movebuddha.png" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'moveBuddha',className:'fb'}))"></span>
-      <span class="li" aria-hidden="true"><img src="logos/brands/ruta0.png" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Ruta 0',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/cookunity.svg" width="131" height="28" alt="CookUnity" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'CookUnity',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/despegar.png" width="960" height="279" alt="Despegar" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Despegar',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/thomson-reuters.svg" width="194" height="26" alt="Thomson Reuters" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Thomson Reuters',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/designlab.svg" width="183" height="40" alt="Designlab" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Designlab',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/vaio.svg" width="598" height="139" alt="VAIO" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'VAIO',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/nokia.svg" width="1280" height="301" alt="Nokia" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Nokia',className:'fb'}))"></span>
+      <span class="li"><img src="img/movebuddha-logo-400.webp" width="400" height="58" alt="moveBuddha" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'moveBuddha',className:'fb'}))"></span>
+      <span class="li"><img src="logos/brands/ruta0.png" width="362" height="105" alt="Ruta 0" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Ruta 0',className:'fb'}))"></span>
+      <span class="li" aria-hidden="true"><img src="logos/brands/cookunity.svg" width="131" height="28" alt="" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'CookUnity',className:'fb'}))"></span>
+      <span class="li" aria-hidden="true"><img src="logos/brands/despegar.png" width="960" height="279" alt="" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Despegar',className:'fb'}))"></span>
+      <span class="li" aria-hidden="true"><img src="logos/brands/thomson-reuters.svg" width="194" height="26" alt="" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Thomson Reuters',className:'fb'}))"></span>
+      <span class="li" aria-hidden="true"><img src="logos/brands/designlab.svg" width="183" height="40" alt="" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Designlab',className:'fb'}))"></span>
+      <span class="li" aria-hidden="true"><img src="logos/brands/vaio.svg" width="598" height="139" alt="" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'VAIO',className:'fb'}))"></span>
+      <span class="li" aria-hidden="true"><img src="logos/brands/nokia.svg" width="1280" height="301" alt="" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Nokia',className:'fb'}))"></span>
+      <span class="li" aria-hidden="true"><img src="img/movebuddha-logo-400.webp" width="400" height="58" alt="" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'moveBuddha',className:'fb'}))"></span>
+      <span class="li" aria-hidden="true"><img src="logos/brands/ruta0.png" width="362" height="105" alt="" fetchpriority="low" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Ruta 0',className:'fb'}))"></span>
     </div>
   </div>
 
   <!-- WORK -->
   <section class="sec wrap" id="work">
-    <div class="sec-head rv">
+    <div class="sec-head">
       <h2>Featured projects</h2>
     </div>
     <div class="plist">
 
       <a class="pcard rv" href="project-1.html">
         <div class="media">
-          <div class="inner"><div class="ph"><img src="cu-home.png" alt="CookUnity weekly meal menu interface">
+          <div class="inner"><div class="ph"><img src="img/cu-home-1080.webp" srcset="img/cu-home-480.webp 480w, img/cu-home-720.webp 720w, img/cu-home-1080.webp 1080w, img/cu-home-1402.webp 1402w" sizes="(max-width:760px) calc(100vw - 56px), (max-width:1240px) 45vw, 520px" width="1402" height="1122" loading="lazy" alt="CookUnity weekly meal menu interface">
         </div></div>
           <span class="arrow">&rarr;</span>
         </div>
@@ -617,7 +641,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <a class="pcard rv" href="project-2.html">
         <div class="media">
-          <div class="inner"><div class="ph"><img src="mb-home.jpg" alt="moveBuddha mover details and quote flow"></div></div>
+          <div class="inner"><div class="ph"><img src="img/mb-home-1080.webp" srcset="img/mb-home-480.webp 480w, img/mb-home-720.webp 720w, img/mb-home-1080.webp 1080w, img/mb-home-1402.webp 1402w" sizes="(max-width:760px) calc(100vw - 56px), (max-width:1240px) 45vw, 520px" width="1402" height="1122" loading="lazy" alt="moveBuddha mover details and quote flow"></div></div>
           <span class="arrow">&rarr;</span>
         </div>
         <div class="cap"><span class="t">MoveBuddha</span><span class="m">Marketplace &middot; 2026</span></div><p class="pcard-summary">Clarifying trust, pricing and the next step on mobile.</p>
@@ -625,7 +649,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <a class="pcard rv" href="staircase-project.html" data-protected="true">
         <div class="media">
-          <div class="inner"><div class="ph"><img src="st-home.png" alt="Staircase mortgage operations dashboard"></div></div>
+          <div class="inner"><div class="ph"><img src="img/st-home-1080.webp" srcset="img/st-home-480.webp 480w, img/st-home-720.webp 720w, img/st-home-1080.webp 1080w, img/st-home-1254.webp 1254w" sizes="(max-width:760px) calc(100vw - 56px), (max-width:1240px) 45vw, 520px" width="1254" height="1254" loading="lazy" alt="Staircase mortgage operations dashboard"></div></div>
           <span class="arrow">&rarr;</span>
         </div>
         <div class="cap"><span class="t">Staircase</span><span class="m">Fintech &middot; 2021–2023</span></div><p class="pcard-summary">Helping loan officers see what needs attention first.</p>
@@ -634,7 +658,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <a class="pcard rv" href="project-4.html">
         <div class="media">
-          <div class="inner"><div class="ph"><img src="rt-home.png" alt="Ruta0 road trip planning interface"></div></div>
+          <div class="inner"><div class="ph"><img src="img/rt-home-1080.webp" srcset="img/rt-home-480.webp 480w, img/rt-home-720.webp 720w, img/rt-home-1080.webp 1080w, img/rt-home-1254.webp 1254w" sizes="(max-width:760px) calc(100vw - 56px), (max-width:1240px) 45vw, 520px" width="1254" height="1254" loading="lazy" alt="Ruta0 road trip planning interface"></div></div>
           <span class="arrow">&rarr;</span>
         </div>
         <div class="cap"><span class="t">Ruta 0</span><span class="m">Travel &middot; 2024</span></div><p class="pcard-summary">Modernizing route planning without disrupting familiar habits.</p>
@@ -647,7 +671,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="about-band">
   <section class="sec wrap about" id="about">
     <div class="grid">
-      <div class="pic rv"><img src="photo-about.jpg" alt="Guido Avogadro in front of the Taiko-bashi bridge in Osaka, Japan" loading="lazy"></div>
+      <div class="pic rv"><img src="img/photo-about-800.webp" srcset="img/photo-about-480.webp 480w, img/photo-about-640.webp 640w, img/photo-about-800.webp 800w, img/photo-about-1023.webp 1023w" sizes="(max-width:476px) calc(100vw - 56px), (max-width:760px) 420px, 33vw" width="1023" height="1537" alt="Guido Avogadro in front of the Taiko-bashi bridge in Osaka, Japan" loading="lazy"></div>
       <div>
         <h2 class="rv">Nice to meet you, I&rsquo;m Guido.</h2>
         <p class="lead rv d1">I enjoy figuring out messy problems, challenging assumptions and finding simpler ways to make products work better for people and businesses.</p>
@@ -683,31 +707,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- Company logos live in /logos/companies/ as <name>.png (256x256).
            Missing files fall back to initials. -->
       <div class="row now">
-        <span class="ico"><img src="logos/companies/purple-fire.png" alt="PurpleFire logo" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'PF',className:'ini'}))"></span>
+        <span class="ico"><img src="logos/companies/purple-fire.png" width="256" height="256" alt="PurpleFire logo" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'PF',className:'ini'}))"></span>
         <span class="who"><span class="co">PurpleFire</span><span class="rl">Lead UX/UI Designer</span></span>
         <span class="yr">Dec 2023 &ndash; Present</span>
         <span class="desc">Designed landing pages and digital experiences for 60+ clients, identifying conversion friction and translating business goals into clearer page structures and user journeys.</span>
       </div>
       <div class="row">
-        <span class="ico"><img src="logos/companies/staircase.png" alt="Staircase logo" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'St',className:'ini'}))"></span>
+        <span class="ico"><img src="logos/companies/staircase.png" width="120" height="120" alt="Staircase logo" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'St',className:'ini'}))"></span>
         <span class="who"><span class="co">Staircase</span><span class="rl">Senior Product Designer</span></span>
         <span class="yr">Jun 2021 &ndash; Mar 2023</span>
         <span class="desc">One of two designers at a pre-Series A startup, designing workflows for mortgage operations and making complex processes easier to follow.</span>
       </div>
       <div class="row">
-        <span class="ico"><img src="logos/companies/cookunity.png" alt="CookUnity logo" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'CU',className:'ini'}))"></span>
+        <span class="ico"><img src="logos/companies/cookunity.png" width="498" height="498" alt="CookUnity logo" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'CU',className:'ini'}))"></span>
         <span class="who"><span class="co">CookUnity</span><span class="rl">Lead Product Designer</span></span>
         <span class="yr">Jun 2019 &ndash; Apr 2021</span>
         <span class="desc">First product designer, shaping core experiences and establishing the design foundation as the company and team grew.</span>
       </div>
       <div class="row">
-        <span class="ico"><img src="logos/companies/thomson-reuters.png" alt="Thomson Reuters logo" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'TR',className:'ini'}))"></span>
+        <span class="ico"><img src="logos/companies/thomson-reuters.png" width="256" height="256" alt="Thomson Reuters logo" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'TR',className:'ini'}))"></span>
         <span class="who"><span class="co">Thomson Reuters</span><span class="rl">Senior UX Designer</span></span>
         <span class="yr">Aug 2017 &ndash; Dec 2019</span>
         <span class="desc">Designed tax and accounting experiences for professional users, with a focus on clear interactions, usability and accessibility.</span>
       </div>
       <div class="row">
-        <span class="ico"><img src="logos/companies/despegar.png" alt="Despegar logo" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'De',className:'ini'}))"></span>
+        <span class="ico"><img src="logos/companies/despegar.png" width="256" height="256" alt="Despegar logo" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'De',className:'ini'}))"></span>
         <span class="who"><span class="co">Despegar.com</span><span class="rl">UX Designer</span></span>
         <span class="yr">Jun 2013 &ndash; Aug 2017</span>
         <span class="desc">Worked across Flights and Checkout, improving key steps in the booking journey while balancing user needs and commercial goals.</span>
