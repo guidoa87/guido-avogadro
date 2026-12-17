@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case studies · Guido Avogadro</title>
+<meta name="description" content="Four product design stories by Guido Avogadro.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="preload" as="font" type="font/woff2" href="fonts/manrope.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/lato-400.woff2" crossorigin>
+<style>
+@font-face{font-family:'Manrope';font-style:normal;font-weight:500 800;font-display:swap;src:url(fonts/manrope.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Lato';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/lato-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Lato';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/lato-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+section{--ink:#121212;--mid:#6f6e68;--tint:#f5f5f5;--line:#dddcd7;padding:128px;background:#ffffff;color:var(--ink);font-family:'Lato',Arial,sans-serif;font-size:32px;line-height:1.4;display:flex;flex-direction:column}
+section::after{content:attr(data-n);position:absolute;right:128px;bottom:56px;font-size:24px;line-height:1.2;color:var(--mid)}
+.case::after,.last::after{content:""}
+h1,h2,h3{font-family:'Manrope',Arial,sans-serif;font-weight:700}
+h1{font-size:100px;line-height:1.06;letter-spacing:-4px}
+h2{font-size:72px;line-height:1.1;letter-spacing:-2.4px;max-width:1500px}
+h3{font-size:38px;line-height:1.2;letter-spacing:-1px}
+.soft{color:#7d7c76}
+.lab{font-family:'Manrope',Arial,sans-serif;font-size:26px;line-height:1.2;font-weight:700;color:var(--mid);margin-bottom:28px}
+.lead{font-size:38px;line-height:1.35;color:var(--mid);margin-top:36px;max-width:680px}
+.half{position:absolute;left:936px;top:64px;width:920px;height:952px;object-fit:cover;border-radius:32px}
+.left{width:740px}
+.meta{position:absolute;left:128px;bottom:128px;width:740px;font-size:28px;line-height:1.45;color:var(--mid)}
+.sp{justify-content:space-between}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;margin-bottom:64px}
+.col{border-top:3px solid var(--ink);padding-top:28px}
+.col p{color:var(--mid);margin-top:18px}
+.kk{font-size:26px;line-height:1.2;color:var(--mid)}
+.col .kk{margin-top:0;margin-bottom:64px}
+.quote{max-width:1560px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.num{display:flex;flex-direction:column}
+.big{font-family:'Manrope',Arial,sans-serif;font-weight:700;font-size:168px;line-height:1;letter-spacing:-8px}
+.was{font-family:'Manrope',Arial,sans-serif;font-weight:700;font-size:38px;line-height:1.2;color:#7d7c76;margin-bottom:12px}
+.nl{color:var(--mid);margin-top:24px;max-width:460px}
+.learn{font-size:38px;line-height:1.35;max-width:1400px;border-top:3px solid var(--ink);padding-top:28px}
+.src{font-size:26px;color:var(--mid)}
+.jobs{display:flex;flex-direction:column;margin-bottom:24px}
+.job{display:grid;grid-template-columns:1fr 1fr 260px;align-items:center;border-top:2px solid var(--line);padding:24px 0}
+.job p{color:var(--mid)}
+.job .yr{text-align:right}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-bottom:0}
+.card .cat{color:var(--ink);font-size:28px;margin-top:6px;margin-bottom:12px}
+.card p{color:var(--mid);font-size:28px}
+.thumb{display:block;width:392px;height:290px;object-fit:cover;border-radius:24px;margin-bottom:28px}
+.go{font-family:'Manrope',Arial,sans-serif;font-weight:700;text-decoration:underline}
+.card .go{color:var(--ink);font-size:26px;margin-top:14px}
+.back{position:absolute;left:128px;bottom:52px;width:200px;font-family:'Manrope',Arial,sans-serif;font-weight:700;font-size:26px;line-height:1.3;text-decoration:underline;color:#f5f5f5}
+.txt{width:640px}
+.txt h2{margin-bottom:36px}
+.w .txt{width:560px}
+.w h2{font-size:64px}
+.pt{font-size:34px;line-height:1.4;color:var(--mid);margin-bottom:22px}
+.sq{position:absolute;left:848px;top:128px;width:944px;height:824px;object-fit:cover;border-radius:32px}
+.wide{position:absolute;left:744px;top:190px;width:1112px;height:697px;object-fit:cover;border-radius:32px}
+.sq.slim{left:968px;width:824px}
+.proof{position:absolute;left:128px;bottom:128px;width:620px;border-top:3px solid var(--ink);padding-top:24px}
+.pn{font-family:'Manrope',Arial,sans-serif;font-weight:700;font-size:72px;line-height:1.1;letter-spacing:-2.4px}
+.pl{color:var(--mid);margin-top:8px}
+.duo{position:absolute;left:128px;bottom:128px;width:560px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.duo .big{font-size:100px;letter-spacing:-4px}
+.duo .nl{font-size:28px;margin-top:14px}
+.duo .num{justify-content:flex-start}
+
+.band{width:1500px;height:600px;object-fit:cover;border-radius:32px}
+.flow{display:flex;align-items:center;gap:20px}
+.fl{width:140px;font-family:'Manrope',Arial,sans-serif;font-weight:700;font-size:32px;color:var(--mid)}
+.step{background:var(--tint);border-radius:20px;padding:40px 20px;width:290px;box-sizing:border-box;text-align:center;font-family:'Manrope',Arial,sans-serif;font-weight:700;font-size:30px;line-height:1.2;white-space:nowrap}
+.step.pay{background:var(--ink);color:#ffffff}
+.ar{width:52px;height:2px;color:var(--mid);border-width:3px}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.q{background:var(--tint);border-radius:32px;padding:48px}
+.qt{font-family:'Manrope',Arial,sans-serif;font-weight:700;font-size:48px;line-height:1.25;letter-spacing:-1.5px;margin-top:72px}
+.ba{font-size:34px;color:var(--ink)}
+.dark{background:var(--ink);color:#f5f5f5;justify-content:space-between}
+.dark .lab{color:#a8a7a1}
+.dark .soft{color:#a8a7a1}
+.dark::after{color:#a8a7a1}
+.dark .meta{color:#a8a7a1;font-size:38px}
+.menu{display:flex;flex-direction:column;margin-bottom:40px}
+.mi{display:grid;grid-template-columns:100px 1fr 1fr;align-items:center;border-top:2px solid #3a3a3a;padding:34px 0}
+.mi .n{font-family:'Manrope',Arial,sans-serif;font-weight:700;font-size:38px;color:#a8a7a1}
+.mi h3{font-size:44px}
+.mi .d{color:#c4c3be}
+
+*{margin:0;box-sizing:border-box}
+html,body{height:100%;overflow:hidden;background:#fff;transition:background .3s}
+body.ink{background:#121212}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden}
+section{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;outline:none}
+#stage section:not(.on){display:none}
+body.go section.on{animation:in .35s ease both}
+@keyframes in{from{opacity:0}}
+a{color:inherit}
+:focus-visible{outline:4px solid #0050c8;outline-offset:6px;border-radius:8px}
+p,h1,h2,h3{text-wrap:pretty}
+.card{display:block;text-decoration:none}
+.thumb{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.card:hover .thumb{transform:translateY(-8px)}
+.back{width:auto;display:flex;gap:44px;text-decoration:none}
+.back a{padding:8px 0}
+.last .meta a{text-decoration:none}
+.last .meta a:hover{text-decoration:underline}
+.ar{height:20px;flex:none;border:0}
+table{width:100%;border-collapse:collapse;text-align:left}
+th,td{padding:24px 24px 24px 0;border-bottom:2px solid var(--line)}
+th{font:700 28px/1.2 'Manrope',Arial,sans-serif;color:var(--mid);border-bottom-color:var(--ink)}
+td{color:var(--mid)}td b{color:var(--ink)}
+tr:last-child td{border-bottom:0}
+#bar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:4px;padding:5px;border-radius:100px;background:#121212;box-shadow:0 0 0 1px rgba(255,255,255,.22),0 12px 30px -12px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s;z-index:5}
+#bar.show,#bar:focus-within{opacity:1;pointer-events:auto}
+#bar button{width:44px;height:44px;border:0;border-radius:50%;background:none;color:#fff;cursor:pointer;display:grid;place-items:center}
+#bar button:hover{background:#333}
+#bar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#turn{display:none;position:fixed;left:0;right:0;bottom:15%;text-align:center;font:400 16px/1.4 'Lato',Arial,sans-serif;color:#6f6e68}
+body.ink #turn{color:#a8a7a1}
+@media(orientation:portrait) and (max-width:700px){#turn{display:block}}
+dialog{margin:auto;border:0;border-radius:24px;padding:36px;width:min(380px,calc(100vw - 40px));font:400 16px/1.45 'Lato',Arial,sans-serif;color:#121212}
+dialog::backdrop{background:rgba(18,18,18,.55)}
+dialog h2{font:700 22px/1.2 'Manrope',Arial,sans-serif;letter-spacing:-.4px;margin-bottom:6px}
+dialog label{display:block;color:#6f6e68;margin-bottom:18px}
+dialog input{width:100%;border:1px solid #8b8a84;border-radius:12px;padding:13px 16px;font:inherit;margin-top:14px;color:#121212}
+dialog .err{color:#b3261e;min-height:24px;font-size:14px}
+dialog .row{display:flex;gap:10px;margin-top:8px}
+dialog button{flex:1;border:1px solid #121212;border-radius:100px;padding:13px;background:#121212;color:#fff;font:600 15px/1.2 'Manrope',Arial,sans-serif;cursor:pointer}
+dialog button[type=button]{background:#fff;color:#121212}
+@media(prefers-reduced-motion:reduce){body.go section.on{animation:none}.thumb,html,body,#bar{transition:none}}
+@page{size:1920px 1080px;margin:0}
+@media print{html,body{height:auto;overflow:visible;background:#fff!important}#stage{position:static;transform:none!important;width:auto;height:auto;overflow:visible}#stage section,#stage section:not(.on){display:flex;position:relative;break-after:page;animation:none}#stage section:last-child{break-after:auto}#bar,#turn{display:none}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main id="stage">
+<section data-id="cover" data-n="1" tabindex="-1" class="case">
+<img decoding="async" draggable="false" class="half" src="img/photo-1-1124.webp" alt="Guido Avogadro in front of a glacier">
+<div class="left"><p class="lab">Guido Avogadro</p>
+<h1>I make complicated <span class="soft">things click.</span></h1></div>
+<p class="meta">Senior Product Designer. Buenos Aires, working worldwide.</p>
+</section>
+<section data-id="about" data-n="2" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">About me</p>
+<h2>Startups and established companies,<br><span class="soft">over 13 years.</span></h2></div>
+<div class="jobs"><div class="job"><h3>PurpleFire</h3><p>Lead UX/UI Designer</p><p class="yr">2023–present</p></div><div class="job"><h3>Staircase</h3><p>Senior Product Designer</p><p class="yr">2021–2023</p></div><div class="job"><h3>CookUnity</h3><p>Lead Product Designer</p><p class="yr">2019–2021</p></div><div class="job"><h3>Thomson Reuters</h3><p>Senior UX Designer</p><p class="yr">2017–2019</p></div><div class="job"><h3>Despegar</h3><p>UX Designer</p><p class="yr">2013–2017</p></div></div>
+</section>
+<section data-id="projects" data-n="3" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">Projects</p>
+<h2>Four stories.<br><span class="soft">Which one is closest to your work?</span></h2></div>
+<div class="cards"><a class="card" href="#cookunity"><img decoding="async" draggable="false" loading="lazy" class="thumb" src="img/cu-home-1402.webp" alt="CookUnity weekly menu on a phone"><h3>CookUnity</h3><p class="cat">Meal subscription</p><p>Make the weekly cycle easy to repeat</p><p class="go">View case</p></a><a class="card" href="#movebuddha"><img decoding="async" draggable="false" loading="lazy" class="thumb" src="img/mb-home-1402.webp" alt="moveBuddha mover profile on two phones"><h3>moveBuddha</h3><p class="cat">Moving marketplace</p><p>Help people trust a mover and ask for a quote</p><p class="go">View case</p></a><a class="card" href="#staircase"><img decoding="async" draggable="false" loading="lazy" class="thumb" src="img/st-home-1254.webp" alt="Staircase navigation menu on a phone"><h3>Staircase</h3><p class="cat">Mortgage operations</p><p>Show loan teams what needs attention first</p><p class="go">View case</p></a><a class="card" href="#ruta0"><img decoding="async" draggable="false" loading="lazy" class="thumb" src="img/rt-home-1254.webp" alt="Ruta0 mobile home with route search"><h3>Ruta0</h3><p class="cat">Road trip planner</p><p>Modernize without losing regulars</p><p class="go">View case</p></a></div>
+</section>
+<section data-id="cu" data-n="4" tabindex="-1" class="case">
+<img decoding="async" draggable="false" loading="lazy" class="half" src="img/cu-home-1402.webp" alt="CookUnity weekly menu on a phone">
+<div class="left"><p class="lab">CookUnity</p>
+<h1>A weekly subscription <span class="soft">easy to come back to.</span></h1>
+<p class="lead">Meals cooked by independent chefs, delivered every week.</p></div>
+<p class="meta">Founding Product Designer, 2019–2020<br>iOS, Android and web</p>
+</section>
+<section data-id="cu-problem" data-n="5" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">CookUnity</p>
+<h2>The effort was in the moments<br><span class="soft">people repeat every week.</span></h2></div>
+<div class="cols"><div class="col"><p class="kk">Before signing up</p><h3>Pay first, see later</h3><p>New visitors had to pay before seeing a single meal.</p></div><div class="col"><p class="kk">Every week</p><h3>Too much to choose from</h3><p>Members faced 100+ dishes with little help to narrow them down.</p></div><div class="col"><p class="kk">Any week</p><h3>No way to skip alone</h3><p>Skipping a week often meant writing to support.</p></div></div>
+</section>
+<section data-id="cu-insight" data-n="6" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">CookUnity</p>
+<h2 class="quote">“Every week I scroll for twenty minutes and pick the same three things.”</h2></div>
+<div class="nums two"><div class="num"><p class="big">62%</p><p class="nl">of surveyed members said the weekly menu felt overwhelming</p></div><div class="num"><p class="big">41%</p><p class="nl">had contacted support at least once to skip or pause a delivery</p></div></div>
+<p class="src">8 member interviews, 3 stakeholder interviews and a survey of 240 members</p>
+</section>
+<section data-id="cu-order" data-n="7" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">CookUnity</p>
+<h2>Preferences first,<br><span class="soft">payment last.</span></h2></div>
+<div class="flow"><p class="fl">Before</p><p class="step ">Pick a plan</p><svg class="ar" viewBox="0 0 52 20" aria-hidden="true"><path d="M1 10h48M41 2l8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="step pay">Enter payment</p><svg class="ar" viewBox="0 0 52 20" aria-hidden="true"><path d="M1 10h48M41 2l8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="step ">Choose meals</p></div>
+<div class="flow"><p class="fl">After</p><p class="step ">Set preferences</p><svg class="ar" viewBox="0 0 52 20" aria-hidden="true"><path d="M1 10h48M41 2l8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="step ">Pick a plan</p><svg class="ar" viewBox="0 0 52 20" aria-hidden="true"><path d="M1 10h48M41 2l8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="step ">Choose meals</p><svg class="ar" viewBox="0 0 52 20" aria-hidden="true"><path d="M1 10h48M41 2l8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="step pay">Enter payment</p></div>
+<p class="learn">In usability tests, 6 of 6 participants chose their meals before being asked for a card.</p>
+</section>
+<section data-id="cu-menu" data-n="8" tabindex="-1" class="side">
+<div class="txt"><p class="lab">CookUnity</p>
+<h2>A menu that <span class="soft">remembers you.</span></h2>
+<p class="pt">What people pick in onboarding becomes a filter on every weekly menu.</p><p class="pt">A live count shows how many meals match, from the first screen.</p></div>
+<img decoding="async" draggable="false" loading="lazy" class="sq" src="img/cu-detail-4-1254.webp" alt="Onboarding preferences with a live count of matching meals">
+<div class="proof"><p class="pn">5 of 6</p><p class="pl">filtered by high protein in tests, so filters now stay on</p></div>
+</section>
+<section data-id="cu-control" data-n="9" tabindex="-1" class="side">
+<div class="txt"><p class="lab">CookUnity</p>
+<h2>Control without <span class="soft">contacting support.</span></h2>
+<p class="pt">Each delivery is a card with its status, its deadline and its actions.</p><p class="pt">Before confirming, members see what happens to the bill.</p></div>
+<img decoding="async" draggable="false" loading="lazy" class="sq slim" src="img/cu-wireframe-to-ui-1254.webp" alt="Upcoming Deliveries: wireframe next to the final mobile design">
+<div class="proof"><p class="pn">4 of 6</p><p class="pl">skipped a week without help, so we made the confirm step clearer</p></div>
+</section>
+<section data-id="cu-results" data-n="10" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">CookUnity</p>
+<h2>More people finished onboarding,<br><span class="soft">and more stayed.</span></h2></div>
+<div class="nums"><div class="num"><p class="big">+38%</p><p class="nl">onboarding completion after moving payment to the end</p></div><div class="num"><p class="big">+27%</p><p class="nl">week-4 member retention</p></div><div class="num"><p class="big">4.8</p><p class="nl">App Store rating</p></div></div>
+<p class="learn">The biggest gain came from moving one step that already existed.</p>
+</section>
+<section data-id="cu-deeper" data-n="11" tabindex="-1" class="dark">
+<div class="hd"><p class="lab">CookUnity</p>
+<h2>Where would you like <span class="soft">to go deeper?</span></h2></div>
+<div class="menu"><div class="mi"><p class="n">1</p><h3>Asking for payment last</h3><p class="d">Why it looked like a business risk</p></div><div class="mi"><p class="n">2</p><h3>Deadlines and billing</h3><p class="d">Designing around a weekly cutoff</p></div><div class="mi"><p class="n">3</p><h3>The meal card</h3><p class="d">What helps people choose among 100+ dishes</p></div><div class="mi"><p class="n">4</p><h3>The design system</h3><p class="d">From a style guide to a shared foundation</p></div></div>
+<nav class="back" aria-label="Deck"><a href="#projects">All projects</a><a href="#end">Finish</a></nav>
+</section>
+<section data-id="mb" data-n="12" tabindex="-1" class="case">
+<img decoding="async" draggable="false" loading="lazy" class="half" src="img/mb-home-1402.webp" alt="moveBuddha mover profile on two phones">
+<div class="left"><p class="lab">moveBuddha</p>
+<h1>Finding a mover <span class="soft">shouldn’t feel like moving.</span></h1>
+<p class="lead">Compare moving companies and ask for quotes.</p></div>
+<p class="meta">Product Designer, the only one on the project, 2026<br>Mobile and desktop web</p>
+</section>
+<section data-id="mb-problem" data-n="13" tabindex="-1" class="side w">
+<div class="txt"><p class="lab">moveBuddha</p>
+<h2>People opened a mover’s page, <span class="soft">but few asked for a quote.</span></h2>
+</div>
+<div class="duo"><div class="num"><p class="big">2.1%</p><p class="nl">of mobile visits ended in a quote request</p></div><div class="num"><p class="big">54%</p><p class="nl">left the page right away</p></div></div>
+<img decoding="async" draggable="false" loading="lazy" class="wide b" src="img/mb-before-2030.webp" alt="Previous mover profile page">
+</section>
+<section data-id="mb-insight" data-n="14" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">moveBuddha</p>
+<h2>Before reaching out,<br><span class="soft">people need three answers.</span></h2></div>
+<div class="cols"><div class="col"><p class="kk">Trust</p><h3>Can I trust this mover?</h3><p>Ratings and complaints were on the page, but buried and hard to compare.</p></div><div class="col"><p class="kk">Price</p><h3>How much will it cost?</h3><p>Prices sat far below the quote button.</p></div><div class="col"><p class="kk">Next step</p><h3>What do I do now?</h3><p>The ways to get in touch were spread out.</p></div></div>
+</section>
+<section data-id="mb-page" data-n="15" tabindex="-1" class="side w">
+<div class="txt"><p class="lab">moveBuddha</p>
+<h2>Trust and price, <span class="soft">before the button.</span></h2>
+<p class="pt">Three scores: efficiency, pricing and reliability.</p><p class="pt">The top praise and the top complaint, side by side.</p><p class="pt">The state’s average hourly rate, right above Get a Quote.</p></div>
+<img decoding="async" draggable="false" loading="lazy" class="wide" src="img/mb-hero-1586.webp" alt="Redesigned mover profile on a laptop">
+</section>
+<section data-id="mb-call" data-n="16" tabindex="-1" class="side w">
+<div class="txt"><p class="lab">moveBuddha</p>
+<h2>Calling, <span class="soft">without surprises.</span></h2>
+<p class="pt">Tapping Call shows the number and offers to save the mover as a contact.</p><p class="pt">If the mover calls back, their name shows up.</p></div>
+<img decoding="async" draggable="false" loading="lazy" class="wide" src="img/mb-call-flow-1584.webp" alt="Mover profile, call sheet, and the call log with and without a saved contact">
+</section>
+<section data-id="mb-results" data-n="17" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">moveBuddha</p>
+<h2>More quote requests,<br><span class="soft">fewer people leaving.</span></h2></div>
+<div class="nums"><div class="num"><p class="was">from 2.1%</p><p class="big">2.7%</p><p class="nl">quote requests on mobile</p></div><div class="num"><p class="was">from 54%</p><p class="big">48%</p><p class="nl">people leaving right away</p></div><div class="num"><p class="was">from 3.4%</p><p class="big">3.9%</p><p class="nl">taps to call</p></div></div>
+<p class="learn">From a 2.1% base, +0.6 points is almost 30% more quote requests.</p>
+</section>
+<section data-id="mb-deeper" data-n="18" tabindex="-1" class="dark">
+<div class="hd"><p class="lab">moveBuddha</p>
+<h2>Where would you like <span class="soft">to go deeper?</span></h2></div>
+<div class="menu"><div class="mi"><p class="n">1</p><h3>Showing complaints openly</h3><p class="d">On a page that asks for quotes</p></div><div class="mi"><p class="n">2</p><h3>From 120 notes to three questions</h3><p class="d">How I grouped what I saw</p></div><div class="mi"><p class="n">3</p><h3>The call sheet</h3><p class="d">Making it safe to call a stranger</p></div><div class="mi"><p class="n">4</p><h3>A prototype in a day</h3><p class="d">Going from Figma to code with Claude</p></div></div>
+<nav class="back" aria-label="Deck"><a href="#projects">All projects</a><a href="#end">Finish</a></nav>
+</section>
+<template id="locked">
+<section data-id="st" data-n="19" tabindex="-1" class="case">
+<img decoding="async" draggable="false" loading="lazy" class="half" src="img/st-home-1254.webp" alt="Staircase navigation menu on a phone">
+<div class="left"><p class="lab">Staircase</p>
+<h1>Mortgage operations <span class="soft">teams can read at a glance.</span></h1>
+<p class="lead">A B2B platform that had managed 1.8M requests.</p></div>
+<p class="meta">Product Designer, one of two, 2023<br>Web and mobile</p>
+</section>
+<section data-id="st-problem" data-n="20" tabindex="-1" class="side w">
+<div class="txt"><p class="lab">Staircase</p>
+<h2>Lots of data, <span class="soft">no clear next step.</span></h2>
+<p class="pt">Every loan looked the same.</p><p class="pt">Checking the pipeline meant opening records one by one.</p><p class="pt">On a phone, people got the desktop, squeezed.</p></div>
+<img decoding="async" draggable="false" loading="lazy" class="wide" src="img/st-before-2128.webp" alt="Previous loan pipeline: a dense table where every loan has the same status">
+</section>
+<section data-id="st-map" data-n="21" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">Staircase</p>
+<h2>First, how a loan <span class="soft">really moves.</span></h2></div>
+<img decoding="async" draggable="false" loading="lazy" class="band" src="img/mortgage-workflow-map-1774.webp" alt="Mortgage workflow: intake, qualification, processing, underwriting and closing, with the teams and systems involved">
+<p class="src">8 interviews with loan officers and operations team members</p>
+</section>
+<section data-id="st-overview" data-n="22" tabindex="-1" class="side w">
+<div class="txt"><p class="lab">Staircase</p>
+<h2>A summary first, <span class="soft">the pipeline right below.</span></h2>
+<p class="pt">A metrics dashboard hides the work.</p><p class="pt">A table hides the big picture.</p><p class="pt">The mix answers both questions on one screen.</p></div>
+<img decoding="async" draggable="false" loading="lazy" class="wide" src="img/st-after-2128.webp" alt="Redesigned dashboard: pipeline summary, system status and volume">
+</section>
+<section data-id="st-status" data-n="23" tabindex="-1" class="side w">
+<div class="txt"><p class="lab">Staircase</p>
+<h2>Status that tells you <span class="soft">what to do.</span></h2>
+<p class="pt">Status and priority get their own visual weight.</p><p class="pt">Each connected service shows if it’s working, how fast it responds and when it last synced.</p></div>
+<img decoding="async" draggable="false" loading="lazy" class="wide" src="img/st-detail-5-1536.webp" alt="Integrations dashboard with the status of each connected service">
+</section>
+<section data-id="st-results" data-n="24" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">Staircase</p>
+<h2>What changed<br><span class="soft">for loan teams.</span></h2></div>
+<table class="ba"><tr><th style="width:26%">To do this</th><th style="width:34%">Before</th><th style="width:40%">After</th></tr><tr><td>See pipeline health</td><td>Open loans one by one</td><td><b>Read a summary at the top</b></td></tr><tr><td>Spot a problem</td><td>Scan dozens of similar rows</td><td><b>Look for status and priority</b></td></tr><tr><td>Check a loan on the go</td><td>Use the desktop layout on a phone</td><td><b>See status and urgent actions first</b></td></tr></table>
+<p class="learn">The problem was hierarchy. The data was already there.</p>
+</section>
+<section data-id="st-deeper" data-n="25" tabindex="-1" class="dark">
+<div class="hd"><p class="lab">Staircase</p>
+<h2>Where would you like <span class="soft">to go deeper?</span></h2></div>
+<div class="menu"><div class="mi"><p class="n">1</p><h3>Choosing the layout</h3><p class="d">Metrics, tasks or a mix of both</p></div><div class="mi"><p class="n">2</p><h3>Mapping the operation</h3><p class="d">Teams, handoffs and systems</p></div><div class="mi"><p class="n">3</p><h3>Mobile as a companion</h3><p class="d">What I left on the desktop, and why</p></div><div class="mi"><p class="n">4</p><h3>Patterns for dense data</h3><p class="d">Status, tables and error states</p></div></div>
+<nav class="back" aria-label="Deck"><a href="#projects">All projects</a><a href="#end">Finish</a></nav>
+</section>
+</template>
+<section data-id="rt" data-n="26" tabindex="-1" class="case">
+<img decoding="async" draggable="false" loading="lazy" class="half" src="img/rt-home-1254.webp" alt="Ruta0 mobile home with route search">
+<div class="left"><p class="lab">Ruta0</p>
+<h1>Updating a road trip planner <span class="soft">trusted since 1999.</span></h1>
+<p class="lead">Routes, road conditions and places to stay in Argentina.</p></div>
+<p class="meta">Lead Product Designer, 2024<br>Web and mobile, 1M+ users a month</p>
+</section>
+<section data-id="rt-problem" data-n="27" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">Ruta0</p>
+<h2>Useful information,<br><span class="soft">in a product that looked its age.</span></h2></div>
+<div class="cols"><div class="col"><p class="kk">Look</p><h3>Older than the service</h3><p>Years of small additions had made the experience uneven.</p></div><div class="col"><p class="kk">Discovery</p><h3>Search was the only way in</h3><p>Without a destination, people had nowhere to start.</p></div><div class="col"><p class="kk">Mobile</p><h3>The desktop, just smaller</h3><p>Checking a road meant digging through menus.</p></div></div>
+</section>
+<section data-id="rt-insight" data-n="28" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">Ruta0</p>
+<h2>Two kinds of travelers,<br><span class="soft">two different needs.</span></h2></div>
+<div class="qs"><div class="q"><p class="kk">Returning planner</p><p class="qt">“I’ve used it for years. I don’t want to relearn it.”</p></div><div class="q"><p class="kk">Weekend explorer</p><p class="qt">“I know I want to travel this weekend. I don’t know where.”</p></div></div>
+<p class="src">Conversations with returning and new users, plus analytics</p>
+</section>
+<section data-id="rt-look" data-n="29" tabindex="-1" class="side w">
+<div class="txt"><p class="lab">Ruta0</p>
+<h2>A new look, <span class="soft">the same structure.</span></h2>
+<p class="pt">New type, color and hierarchy.</p><p class="pt">Same layout and same amount of information, so regulars find things where they expect them.</p></div>
+<img decoding="async" draggable="false" loading="lazy" class="wide" src="img/rt-detail-5-1584.webp" alt="Ruta0 home page: wireframe next to the final design">
+</section>
+<section data-id="rt-explore" data-n="30" tabindex="-1" class="side">
+<div class="txt"><p class="lab">Ruta0</p>
+<h2>A way in <span class="soft">without a destination.</span></h2>
+<p class="pt">Browsing by region now sits next to route search.</p><p class="pt">Destination pages bring together routes, stays and road conditions.</p></div>
+<img decoding="async" draggable="false" loading="lazy" class="sq" src="img/rt-detail-4-1254.webp" alt="Ruta0 destination page for Bariloche">
+<div class="proof"><p class="pn">5 of 6</p><p class="pl">found a destination without a set route (before: 2 of 6)</p></div>
+</section>
+<section data-id="rt-mobile" data-n="31" tabindex="-1" class="side">
+<div class="txt"><p class="lab">Ruta0</p>
+<h2>Mobile, <span class="soft">built for the road.</span></h2>
+<p class="pt">Three tasks come first: check the route, find a place to stay, get back to directions.</p></div>
+<img decoding="async" draggable="false" loading="lazy" class="sq" src="img/rt-detail-6-1254.webp" alt="Ruta0 mobile route options from Buenos Aires to Misiones">
+<div class="proof"><p class="pn">6 of 6</p><p class="pl">checked road status on their phone (before: 3 of 6)</p></div>
+</section>
+<section data-id="rt-results" data-n="32" tabindex="-1" class="sp">
+<div class="hd"><p class="lab">Ruta0</p>
+<h2>New ways in,<br><span class="soft">and regulars kept theirs.</span></h2></div>
+<div class="nums"><div class="num"><p class="big">+43%</p><p class="nl">time spent on mobile per visit</p></div><div class="num"><p class="big">+29%</p><p class="nl">destination page views</p></div><div class="num"><p class="big">1M+</p><p class="nl">people use Ruta0 every month</p></div></div>
+<p class="learn">Growth measured over 60 days after launch, compared with before the redesign.</p>
+</section>
+<section data-id="rt-deeper" data-n="33" tabindex="-1" class="dark">
+<div class="hd"><p class="lab">Ruta0</p>
+<h2>Where would you like <span class="soft">to go deeper?</span></h2></div>
+<div class="menu"><div class="mi"><p class="n">1</p><h3>What I chose not to change</h3><p class="d">Keeping regulars comfortable</p></div><div class="mi"><p class="n">2</p><h3>Opening up discovery</h3><p class="d">Next to search, without replacing it</p></div><div class="mi"><p class="n">3</p><h3>Designing for the road</h3><p class="d">Three tasks, close to the surface</p></div><div class="mi"><p class="n">4</p><h3>Reading the results</h3><p class="d">What more time on mobile tells us</p></div></div>
+<nav class="back" aria-label="Deck"><a href="#projects">All projects</a><a href="#end">Finish</a></nav>
+</section>
+<section data-id="end" data-n="34" tabindex="-1" class="dark last">
+<h1>Thank you.<br><span class="soft">What would you like to know?</span></h1>
+<p class="meta"><a href="mailto:hi@guidoavogadro.com">hi@guidoavogadro.com</a><br><a href="/">guidoavogadro.com</a></p>
+<nav class="back" aria-label="Deck"><a href="#projects">All projects</a></nav>
+</section>
+</main>
+<p id="turn">Turn your phone sideways to read the slides.</p>
+<div id="bar" role="group" aria-label="Slide controls">
+<button id="p" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button id="n" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+<button id="f" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+</div>
+<dialog id="pw" aria-labelledby="pwt"><form id="pwf"><h2 id="pwt">Case study access</h2><label>Enter the password to view this project.<input id="pwi" type="password" autocomplete="current-password"></label><p class="err" id="err" role="alert"></p><div class="row"><button type="button" id="pwx">Cancel</button><button>View project</button></div></form></dialog>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},stage=$('stage'),tpl=$('locked'),bar=$('bar'),dlg=$('pw'),S=[],cur=null,from='projects',seen={},hold;
+var A={cookunity:'cu',movebuddha:'mb',staircase:'st',ruta0:'rt'},C=['cu','mb','st','rt'],names={};Object.keys(A).forEach(function(k){names[A[k]]=k});
+var HASH='81dcf73d98053ac41c7bb854592ae4b185646f45a3d3ec8276bdec546886b536';
+function store(v){try{if(v)sessionStorage.setItem('auth','1');return sessionStorage.getItem('auth')}catch(e){return null}}
+function list(){S=[].slice.call(stage.querySelectorAll('section'))}
+function unlock(){if(tpl){tpl.replaceWith(tpl.content);tpl=null;list()}}
+function at(id){return S.findIndex(function(s){return s.dataset.id===id})}
+function caseOf(id){return C.find(function(c){return id===c||id.indexOf(c+'-')===0})}
+function fit(){var k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform='scale('+k+') translate(-50%,-50%)'}
+function go(id,push){
+  id=A[id]||id;
+  if(caseOf(id)==='st'&&tpl){if(!cur)go('projects');hold=id;$('err').textContent='';$('pwi').value='';dlg.showModal();return}
+  var i=at(id);if(i<0){if(!cur)go('cover');return}
+  if(cur){if(id==='end'&&cur.dataset.id!=='end')from=cur.dataset.id;cur.classList.remove('on');document.body.classList.add('go')}
+  cur=S[i];cur.classList.add('on');var c=caseOf(id);if(c)seen[c]=1;
+  document.body.classList.toggle('ink',cur.classList.contains('dark'));
+  var h='#'+(names[id]||id);if(location.hash!==h)history[push?'pushState':'replaceState'](null,'',h);
+  cur.focus({preventScroll:true});
+}
+function next(){var id=cur.dataset.id;
+  if(/-deeper$/.test(id))return go('projects');
+  if(id==='projects'){var c=C.find(function(c){return !seen[c]&&!(c==='st'&&tpl)});return go(c||'end')}
+  var n=S[S.indexOf(cur)+1];if(n)go(n.dataset.id)}
+function prev(){var id=cur.dataset.id;
+  if(id==='end')return go(from);if(C.indexOf(id)>=0)return go('projects');
+  var p=S[S.indexOf(cur)-1];if(p)go(p.dataset.id)}
+function full(){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(function(){})}
+list();if(store())unlock();
+fit();addEventListener('resize',fit);
+go(location.hash.slice(1)||'cover');
+addEventListener('popstate',function(){go(location.hash.slice(1)||'cover')});
+addEventListener('keydown',function(e){
+  if(dlg.open||e.metaKey||e.ctrlKey||e.altKey)return;var k=e.key,onCtl=e.target.closest&&e.target.closest('a,button');
+  if((k===' '||k==='Enter')&&onCtl)return;
+  if(k==='ArrowRight'||k==='ArrowDown'||k==='PageDown'||k===' '||k==='Enter'){e.preventDefault();next()}
+  else if(k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp'||k==='Backspace'){e.preventDefault();prev()}
+  else if(k==='Home'){e.preventDefault();go('cover')}
+  else if(k==='End'){e.preventDefault();go('end')}
+  else if(k==='m'||k==='M')go('projects');
+  else if(k==='f'||k==='F')full();
+});
+var sx=null,swiped=0;
+stage.addEventListener('click',function(e){
+  var a=e.target.closest('a');
+  if(a){var h=a.getAttribute('href');if(h[0]==='#'){e.preventDefault();go(h.slice(1),true)}return}
+  if(swiped){swiped=0;return}
+  if(cur.dataset.id==='projects'||String(getSelection()))return;
+  next();
+});
+addEventListener('touchstart',function(e){sx=e.touches.length===1?e.touches[0].clientX:null;swiped=0},{passive:true});
+addEventListener('touchend',function(e){if(sx===null||dlg.open)return;var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50){swiped=1;setTimeout(function(){swiped=0},400);d<0?next():prev()}},{passive:true});
+var t;addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;bar.classList.add('show');clearTimeout(t);t=setTimeout(function(){bar.classList.remove('show')},1800)});
+$('p').onclick=prev;$('n').onclick=next;$('f').onclick=full;
+$('pwx').onclick=function(){dlg.close()};
+$('pwf').addEventListener('submit',function(e){e.preventDefault();
+  crypto.subtle.digest('SHA-256',new TextEncoder().encode($('pwi').value)).then(function(b){
+    var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('');
+    if(h===HASH){store(1);unlock();dlg.close();warm();go(hold,true)}else{$('err').textContent='Incorrect password. Try again.';$('pwi').select()}
+  })});
+function warm(){S.forEach(function(s){s.querySelectorAll('img').forEach(function(m){if(m.loading==='lazy')m.loading='eager'})})}
+addEventListener('load',function(){setTimeout(warm,600)});
+})();
+</script>
+</body>
+</html>
